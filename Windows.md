@@ -2,7 +2,7 @@
 * [Requirements](https://github.com/Proxmark/proxmark3/wiki/Windows#requirements)
 * [Development environment installation](https://github.com/Proxmark/proxmark3/wiki/Windows#development-environment-installation)
 * [PROXMARK DRIVER INSTALLATION](https://github.com/Proxmark/proxmark3/wiki/Windows#proxmark-driver-installation)
-* Testing the Proxmark
+* [Testing the proxmark](https://github.com/Proxmark/proxmark3/wiki/Windows#testing-the-proxmark)
 * Notes
 * Next steps
 
@@ -27,21 +27,24 @@ It is assumed that the reader of this document is the local administrator of a m
 8. Click on the right arrow next to "Proxmark/proxmark3" name and let it sync with the repository; source code will be downloaded here: "C:\Users\*USERNAME*\Documents\GitHub\proxmark3".
 9. Rename the "C:\Users\*USERNAME*\Documents\GitHub\proxmark3" folder to "C:\Users\*USERNAME*\Documents\GitHub\pm3" and copy/ it in the \ProxSpace folder overwriting the existing one.
 10. In the ProxSpace folder there should be a file called "runme.bat". Open this file with a suitable text editor. (N++ is recommended)
-    1. You will need to modify the variable "MYPATH".
-`EXAMPLE: if your ProxSpace folder path is "C:\ProxMark\ProxSpace" you would need to change the "MYPATH" variable to "set MYPATH=%~d0\ProxMark\ProxSpace".`
+    1. You will need to modify the variable "MYPATH".    
+ EXAMPLE:    
+if your ProxSpace folder path is "C:\ProxMark\ProxSpace" you would need to change the "MYPATH" variable to "set MYPATH=%~d0\ProxMark\ProxSpace"
     2. The last line of the batch file might have a forward slash - "msys/msys.bat". You will need to change this to "msys\msys.bat".
     3. Save and close the file.
 11. Test the configuration by running "runme.bat". You should see a Minimalist GNU terminal window.
 12. Type "exit" to close the window.
 
 #PROXMARK DRIVER INSTALLATION
-1. Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list) [if your proxmark has a firmware greater than r654 (old google code naming) you will need the new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link)
+1. Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list)    
+[**NOTE**: if your proxmark has a firmware greater than r654 (old google code naming) you will need the new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link]
 2. Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
 3. Right-click "ProxMark-Driver.7z" and select 7-Zip > Extract Here.
 4. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected:
 ![installing device driver software](http://proxmark3.googlecode.com/svn/wiki/Windows-Installingdevicedriversoftware.jpg)
 
-5. Open the Device Manager:    ` Start > Control Panel > System > Hardware > Device Manager ` - or -
+5. Open the Device Manager:    
+` Start > Control Panel > System > Hardware > Device Manager ` - or -
 `Win + Pause / Break > Hardware > Device Manager`.
     1. Expand out the "Human Interface Devices" and double-click the last "USB Input Device" in the tree.
     2. In the window that appears, verify the device selected is the Proxmark by checking the "Bus reported device description" value under the "Details" tab.
