@@ -56,7 +56,7 @@ If the "Bus reported device description" value does not contain "ProxMark-3 RFID
         2. If you go back in to the Device Manager you should see "ProxMark-3 RFID Instrument" under the "LibUSB-Win32 Devices" node.
 
 ### UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE
-Since r655 (included) proxmark uses the new very fast CDC/Serial interface taht is very fast if compared to old libusb one. Usually proxmark boards bought online has r486 or r650 so you will probably need to update your firmware if you want to use the latest code revisions !
+Since r655 (included) proxmark uses the new very fast CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online has r486 or r650 so you will probably need to update your firmware if you want to use the latest code revisions !
 
 <dl>
 <html>
