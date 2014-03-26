@@ -179,8 +179,6 @@ number !</span></p>
 <p class=MsoNormal><span lang=EN-US>You will now be able to flash bootloader, OS
 image and FPGA without holding down the Proxmark3 button !</span></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
-
 <p class=MsoNormal><b><span lang=EN-US style='font-size:16.0pt;line-height:
 115%;color:#00B050'>WINDOWS PROBLEMS IN RECOGNIZING COM PORT</span></b></p>
 
