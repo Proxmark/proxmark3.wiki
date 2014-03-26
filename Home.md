@@ -1,14 +1,8 @@
-# NOTICE
-(2014-03-17)<br/>
-Moving this repository to GitHub is up for discussion! Please check out the following thread and post your comments...<br/>
-[Move repo to Github](http://www.proxmark.org/forum/viewtopic.php?id=1902)<br/>
-Discussions will close on March 31st.<br/>
-<br/>
 # Introduction
 
 This is the home page of a group of volunteer enthusiasts committed to further enhancing the capabilities of the already awesome Proxmark3, originally developed by Jonathan Westhues and release under the terms of GPL. You are encouraged to [visit his site](http://www.cq.cx/proxmark3.pl) to read his original write up on the build of the proxmark3 as well as take a look at the historical progression from the basic [prox](http://www.cq.cx/prox.pl) to the [markII](http://www.cq.cx/proxmarkii.pl) to the final [proxmark3](http://www.cq.cx/proxmark3.pl). Please bear in mind that any statements on Jonathan's web site relating to the abilities of the board may be little dated now, and the capabilities of the proxmark3 have been (and continue to be) further enhanced, by great enthusiasts, such as [Gerhard de Koning Gans](http://gerhard.dekoninggans.nl/proxmark/software) who added ISO-14443a support and many others who continue to add features in their own time.<br/>
 <br/>
-To further help those new to the proxmark3, we have created a _User's Manual_ where we attempt to document all the commands and their usage. You are welcome to join us on the [proxmark.org](http://proxmark.org/forum) forum, to find out the latest news, ask for help, or to discuss new ideas.<br/>
+To further help those new to the proxmark3, we have this wiki where we attempt to document all the commands and their usage. You are welcome to join us on the [proxmark.org](http://proxmark.org/forum) forum, to find out the latest news, ask for help, or to discuss new ideas.<br/>
 <br/>
 # What is it
 The proxmark3 is a powerful general purpose RFID tool, the size of a deck of cards,  designed to snoop, listen and emulate everything from Low Frequency (125kHz) to High Frequency (13.56MHz) tags.<br/>
@@ -23,7 +17,7 @@ From the [original website](http://www.cq.cx/proxmark3.pl) :<br/>
 <br/>
 It should be pointed out quite early that the proxmark3 is not really for beginners. If you are not already fairly familiar with electronics, embedded programming, some RF design and ISO standards, this device will probably bring you more frustration than anything else ! Users that do not understand the basic principles behind RFID may have difficulty using the device.<br/>
 <br/>
-If you are reasonably hard core, you could build one yourself. The Eagle PCB designs, gerber files, etc are freely available. There is an updated component list which can help you source the components from any of the major suppliers. Alternatively you could buy a ready-made board from somewhere like [proxmark3.com](http://www.proxmark3.com) or [hackable-devices.org](http://hackable-devices.org/products/product/proxmark3/)<br/>
+If you are reasonably hard core, you could build one yourself. The Eagle PCB designs, gerber files, etc are freely available. There is an updated component list which can help you source the components from any of the major suppliers. Alternatively you could buy a ready-made board from somewhere like [proxmark3.com](http://www.proxmark3.com) or [GeZhi Electronic Co., Ltd.](http://www.xfpga.com/)<br/>
 <br/>
 The Proxmark III is a RFID development tool. Typically, an "out of the box" proxmark3 with the latest firmware can run acquisitions in LF and HF mode and output traces, quite useful already, decode a number of different tag types, do some operations in ISO 15693 and ISO 14443 a and b modes, but if you really want to get the most out of this device, you will need to start enhancing the firmware yourself to suit your needs.<br/>
 <br/>
