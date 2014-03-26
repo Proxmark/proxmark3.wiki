@@ -35,22 +35,23 @@ It is assumed that the reader of this document is the local administrator of a m
 12. Type "exit" to close the window.
 
 #PROXMARK DRIVER INSTALLATION
-1. Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list) [if your proxmark has a firmware greater than r650 (old google code naming) you will probably need new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link)
+1. Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list) [if your proxmark has a firmware greater than r654 (old google code naming) you will need the new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link)
 2. Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
 3. Right-click "ProxMark-Driver.7z" and select 7-Zip > Extract Here.
-4. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected.
+4. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected:
+![installing device driver software](http://proxmark3.googlecode.com/svn/wiki/Windows-Installingdevicedriversoftware.jpg)
 
-5. Open the Device Manager.
-    Start > Control Panel > System > Hardware > Device Manager. - or -
-Win + Pause / Break > Hardware > Device Manager.
-Expand out the "Human Interface Devices" and double-click the last "USB Input Device" in the tree.
-In the window that appears, verify the device selected is the Proxmark by checking the "Bus reported device description" value under the "Details" tab.
+5. Open the Device Manager:    ` Start > Control Panel > System > Hardware > Device Manager ` - or -
+`Win + Pause / Break > Hardware > Device Manager`.
+    1. Expand out the "Human Interface Devices" and double-click the last "USB Input Device" in the tree.
+    2. In the window that appears, verify the device selected is the Proxmark by checking the "Bus reported device description" value under the "Details" tab.
 If the "Bus reported device description" value does not contain "ProxMark-3 RFID Instrument", close the window and try another "USB Input Device" in the tree.
-Click Driver > Update Driver... > Browse my computer for driver software > Let me pick from a list of device drivers on my computer > Have Disk... > Browse.
-In the Locate File window, navigate to the Proxmark Driver folder created at step 3. Select "ProxMark-3_RFID_Instrument.inf" then click Open > Ok > Next > Close.
-Installing this driver may require a restart.
-If you go back in to the Device Manager you should see "ProxMark-3 RFID Instrument" under the "LibUSB-Win32 Devices" node.
-Testing the Proxmark
+    3. Click Driver > Update Driver... > Browse my computer for driver software > Let me pick from a list of device drivers on my computer > Have Disk... > Browse.
+    4. In the Locate File window, navigate to the Proxmark Driver folder created at step 3. Select "ProxMark-3_RFID_Instrument.inf" then click Open > Ok > Next > Close.
+        1. Installing this driver may require a restart.
+        2. If you go back in to the Device Manager you should see "ProxMark-3 RFID Instrument" under the "LibUSB-Win32 Devices" node.
+
+# Testing the Proxmark
 You are now at the stage where you should be able to communicate with your Proxmark.
 
 Go in to your Proxmark project folder and run the "runme.bat" file.
