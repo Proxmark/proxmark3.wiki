@@ -2,7 +2,7 @@
 * [Requirements](https://github.com/Proxmark/proxmark3/wiki/Windows#requirements)
 * [Development environment installation](https://github.com/Proxmark/proxmark3/wiki/Windows#development-environment-installation)
 * [PROXMARK DRIVER INSTALLATION](https://github.com/Proxmark/proxmark3/wiki/Windows#proxmark-driver-installation)
-* [UPDATE PROXMARK TO NEW CDC Serial INTERFACE](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-new-cdc-serial-interface)
+* [UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-new-cdc-serial-interface)
 * [Testing the proxmark](https://github.com/Proxmark/proxmark3/wiki/Windows#testing-the-proxmark)
 * [Notes](https://github.com/Proxmark/proxmark3/wiki/Windows#notes)
 * Next steps
@@ -55,7 +55,7 @@ If the "Bus reported device description" value does not contain "ProxMark-3 RFID
         1. Installing this driver may require a restart.
         2. If you go back in to the Device Manager you should see "ProxMark-3 RFID Instrument" under the "LibUSB-Win32 Devices" node.
 
-# UPDATE PROXMARK TO NEW CDC Serial INTERFACE
+# UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE
 
 # Testing the Proxmark
 You are now at the stage where you should be able to communicate with your Proxmark.
