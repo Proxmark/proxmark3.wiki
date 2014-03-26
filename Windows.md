@@ -35,13 +35,13 @@ It is assumed that the reader of this document is the local administrator of a m
 12. Type "exit" to close the window.
 
 #PROXMARK DRIVER INSTALLATION
-Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list)
-Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
-Right-click "ProxMark-Driver.7z" and select 7-Zip > Extract Here.
-Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected.
+1. Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list) [if your proxmark has a firmware greater than r650 (old google code naming) you will probably need new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link)
+2. Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
+3. Right-click "ProxMark-Driver.7z" and select 7-Zip > Extract Here.
+4. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected.
 
-Open the Device Manager.
-Start > Control Panel > System > Hardware > Device Manager. - or -
+5. Open the Device Manager.
+    Start > Control Panel > System > Hardware > Device Manager. - or -
 Win + Pause / Break > Hardware > Device Manager.
 Expand out the "Human Interface Devices" and double-click the last "USB Input Device" in the tree.
 In the window that appears, verify the device selected is the Proxmark by checking the "Bus reported device description" value under the "Details" tab.
