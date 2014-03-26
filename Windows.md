@@ -294,12 +294,12 @@ You might have noticed when you executed the command "hw version" there was a "-
 * Unclean builds have local changes versus the subversion revision.    
 * Suspect builds cannot be compared against the subversion revision.   
 
-Older Google Code updates were named with the letter **r** followed by a **progressive number** (ex. r786).    
-    
 Newer GitHub updates will be named using [**Semanthic Versioning**](http://semver.org/); to sum it up if you have, for example, version **3.1.7**:    
 **3** = MAJOR version when you make incompatible API changes,    
 **1** = MINOR version when you add functionality in a backwards-compatible manner, and    
 **7** = PATCH version when you make backwards-compatible bug fixes.   
+
+Older Google Code updates were named with the letter **r** followed by a **progressive number** (ex. r786).    
  
 ### Next steps
 From here on in the rest is up to you. You might want to confirm that the firmware you're running is the latest. In addition to this you might want to begin reading through the Proxmark source code and making changes of your own.
