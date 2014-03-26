@@ -10,14 +10,14 @@
 ###Getting started
 It is assumed that the reader of this document is the local administrator of a machine running Windows 7 (anyway proxmark3 can be also used under XP, Vista and Windows 8). This document is intended as a guide only. Group policies and custom configurations are outside the scope of this document. This guide has not been tested against the "Home" or "Starter" editions of Windows 7.
 
-#Requirements
+###Requirements
 * A computer running Windows 7 with an available USB port.
 * An [USB Mini-B cable](http://img.misco.eu/resources/images/products/106/CTG/81/81580//81580_1600x1600.jpg).
 * A [Proxmark 3](http://proxmark.org/images/proxmark/proxmark3.jpg).
 * HF and / or LF antenna for the Proxmark.
 * A technical understanding of the Proxmark III is not required for the  **installation process.
 
-#Development environment installation
+###Development environment installation
 1. Download (and install) 7-ZIP from here: [http://www.7-zip.org/download.html](http://www.7-zip.org/download.html)
 2. Download (and install) GitHub for Windows from here: [http://windows.github.com/](http://windows.github.com/)
 3. Download "ProxSpace-20100226-r390.7z" from: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list)
@@ -36,7 +36,7 @@ if your ProxSpace folder path is "C:\ProxMark\ProxSpace" you would need to chang
 11. Test the configuration by running "runme.bat". You should see a Minimalist GNU terminal window.
 12. Type "exit" to close the window.
 
-#PROXMARK DRIVER INSTALLATION
+###PROXMARK DRIVER INSTALLATION
 1. Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list)    
 [**NOTE**: if your proxmark has a firmware greater than r654 (old google code naming) you will need the new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link]
 2. Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
@@ -55,9 +55,9 @@ If the "Bus reported device description" value does not contain "ProxMark-3 RFID
         1. Installing this driver may require a restart.
         2. If you go back in to the Device Manager you should see "ProxMark-3 RFID Instrument" under the "LibUSB-Win32 Devices" node.
 
-# UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE
+### UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE
 
-# Testing the Proxmark
+### Testing the Proxmark
 You are now at the stage where you should be able to communicate with your Proxmark.
 
 Go in to your Proxmark project folder and run the "runme.bat" file.
@@ -82,7 +82,7 @@ You should see something like this:
 # HF antenna: 7.28 V @ 13.56 MHz
 Type "quit" to exit out of the program.
 
-# Notes
+### Notes
 There are many commands available within the Proxmark client. Type "help" to list the commands available to you. You get a list of following subcommands by typing in the command you're interested followed by help (Eg. "hf help"). For detailed help please read the Proxmark User Manual.    
 
 There is also the -h parameter you can use to see which client commands are available with or without a connected proxmark; USAGE: proxmark -h
