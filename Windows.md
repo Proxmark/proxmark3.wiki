@@ -23,15 +23,16 @@ It is assumed that the reader of this document is the local administrator of a m
 4. "ProxSpace-20100226-r390.7z" should be extracted wherever you want to keep the Proxmark project. Additionally, the location should not include spaces. For instance - "C:\Projects\Proxmark" would be acceptable whereas "C:\Users\Administrator\My Projects\Proxmark" would not.
 5. Assuming you installed 7-ZIP using all of the default options, you should have 7-ZIP context menu items.
 6. Right-click "ProxSpace-20100226-r390.7z" and select 7-Zip > Extract Here.
-7. Assuming you installed TortoiseSVN using all of the default options, you should have subversion context menu items.
-8. Go in to the newly created ProxSpace folder and right-click the "pm3" folder. Select SVN Update.
-9. In the ProxSpace folder there should be a file called "runme.bat". Open this file with a suitable text editor. (N++ is recommended)
+7. Assuming you installed GitHub for Windows using all of the default options, you should open it and drag&drop https://github.com/Proxmark/proxmark3 into "drag a repository here to add" button.
+8. Click on the right arrow next to "Proxmark/proxmark3" name and let it sync with the repository; source code will be downloaded here: "C:\Users\*USERNAME*\Documents\GitHub\proxmark3".
+9. Rename the \proxmark3 folder to \pm3 and copy it in the \ProxSpace folder.
+10. In the ProxSpace folder there should be a file called "runme.bat". Open this file with a suitable text editor. (N++ is recommended)
     1. You will need to modify the variable "MYPATH".
 `EXAMPLE: if your ProxSpace folder path is "C:\ProxMark\ProxSpace" you would need to change the "MYPATH" variable to "set MYPATH=%~d0\ProxMark\ProxSpace".`
     2. The last line of the batch file might have a forward slash - "msys/msys.bat". You will need to change this to "msys\msys.bat".
     3. Save and close the file.
-10. Test the configuration by running "runme.bat". You should see a Minimalist GNU terminal window.
-11. Type "exit" to close the window.
+11. Test the configuration by running "runme.bat". You should see a Minimalist GNU terminal window.
+12. Type "exit" to close the window.
 
 #PROXMARK DRIVER INSTALLATION
 Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: http://code.google.com/p/proxmark3/downloads/list
