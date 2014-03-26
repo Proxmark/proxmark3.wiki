@@ -1,4 +1,4 @@
-* [Getting started](https://github.com/Proxmark/proxmark3/wiki/Windows#Getting)
+* [Getting started](https://github.com/Proxmark/proxmark3/wiki/Windows#getting)
 * [Requirements](https://github.com/Proxmark/proxmark3/wiki/Windows#Requirements)
 * [Development environment installation](https://github.com/Proxmark/proxmark3/wiki/Windows#Development environment installation)
 * PROXMARK DRIVER INSTALLATION
