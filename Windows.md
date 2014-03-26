@@ -78,7 +78,8 @@ You should see something like this:
 # LF optimal: 41.76 V @ 127.66 kHz
 # HF antenna: 7.28 V @ 13.56 MHz
 Type "quit" to exit out of the program.
-Notes
+
+# Notes
 There are many commands available within the Proxmark client. Type "help" to list the commands available to you. You get a list of following subcommands by typing in the command you're interested followed by help (Eg. "hf help"). For detailed help please read the Proxmark User Manual.
 
 Command shortcutting is permitted. For instance typing "hf mf re" will achieve the same results as typing "hf mf restore1k" because it is the only "hf mf" command available that begins with "re".
