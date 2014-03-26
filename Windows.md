@@ -234,25 +234,51 @@ and FPGA with the COM-port number found under “Device Manager”</span></p>
 You are now at the stage where you should be able to communicate with your Proxmark.
 
 Go in to your Proxmark project folder and run the "runme.bat" file.
-If for whatever reason "runme.bat" does not open a Minimalist GNU terminal window, open a command prompt and run "runme.bat" from there. By doing so you should see any errors and diagnose the problem.
-Run the Proxmark software - "./client/proxmark3.exe".
+If for whatever reason "runme.bat" does not open a Minimalist GNU terminal window, open a command prompt and run "runme.bat" from there. By doing so you should see any errors and diagnose the problem.    
+
+If you have the old libusb firmware run the Proxmark software - "./client/proxmark3.exe".
 You should see something like this:
-Connected units:
-1. SN: ChangeMe [bus-0/\\.\libusb0-0001--0x9ac4-0x4b8f]
-proxmark3>
-Next, check what firmware you are running - "hw version".
+
+>Connected units:  
+SN: ChangeMe [bus-0/\\.\libusb0-0001--0x9ac4-0x4b8f]  
+>proxmark3>
+
+If you hae the new cdc/serial interface run the Proxmark software  - "./client/proxmark3.exe comX" where "X" is the com port number assigned to proxmark3 under Windows.
 You should see something like this:
-#db# Prox/RFID mark3 RFID instrument
-#db# bootrom: svn 486-suspect 2011-07-18 12:48:52
-#db# os: svn 486-suspect 2011-07-18 12:48:57
-#db# FPGA image built on 2009/12/ 8 at 8: 3:54
-Connect your antenna(s) to the Proxmark and type in "hw tune".
-You should see something like this:
-#db# Measuring antenna characteristics, please wait.
-# LF antenna: 33.17 V @ 125.00 kHz
-# LF antenna: 41.89 V @ 134.00 kHz
-# LF optimal: 41.76 V @ 127.66 kHz
-# HF antenna: 7.28 V @ 13.56 MHz
+
+>proxmark3>
+
+Once connected, check what firmware you are running - "hw version".
+You should see something like this if your firmware is _older than r798_:
+
+>db# Prox/RFID mark3 RFID instrument    
+>db# bootrom: svn 486-suspect 2011-07-18 12:48:52    
+>db# os: svn 486-suspect 2011-07-18 12:48:57    
+>db# FPGA image built on 2009/12/ 8 at 8: 3:54
+
+or this if your firmware is _r798 or newer_:
+
+>db# Prox/RFID mark3 RFID instrument                 
+>db# bootrom: svn 698 2013-04-17 10:19:38                 
+>db# os: svn 0 2014-03-21 08:15:55                 
+>db# FPGA image built on 2014/02/25 at 07:43:59                 
+>uC: AT91SAM7S256 Rev B          
+>Embedded Processor: ARM7TDMI          
+>Nonvolatile Program Memory Size: 256K bytes          
+>Second Nonvolatile Program Memory Size: None          
+>Internal SRAM Size: 64K bytes          
+>Architecture Identifier: AT91SAM7Sxx Series          
+>Nonvolatile Program Memory Type: Embedded Flash Memory      
+
+Connect your antenna(s) to the Proxmark and type in "hw tune";    
+you should see something like this:
+
+>db# Measuring antenna characteristics, please wait.
+> LF antenna: 33.17 V @ 125.00 kHz    
+> LF antenna: 41.89 V @ 134.00 kHz    
+> LF optimal: 41.76 V @ 127.66 kHz    
+> HF antenna: 7.28 V @ 13.56 MHz  
+
 Type "quit" to exit out of the program.
 
 ### Notes
@@ -270,8 +296,15 @@ Suspect builds cannot be compared against the subversion revision.
 Next steps
 From here on in the rest is up to you. You might want to confirm that the firmware you're running is the latest. In addition to this you might want to begin reading through the Proxmark source code and making changes of your own.
 
+Older Google Code updates were named with the letter **r** followed by a **progressive number** (ex. r786).    
+    
+Newer GitHub updates will be named using [**Semanthic Versioning**](http://semver.org/); to sum it up if you have, for example, version **3.1.7**:    
+**3** = MAJOR version when you make incompatible API changes,    
+**1** = MINOR version when you add functionality in a backwards-compatible manner, and    
+**7** = PATCH version when you make backwards-compatible bug fixes.    
+
 We suggest you read the following documentation:
 
-Proxmark source and firmware upgrading
-Proxmark User Manual
-Antenna Construction Guide
+Proxmark source and firmware upgrading    
+Proxmark User Manual    
+Antenna Construction Guide    
