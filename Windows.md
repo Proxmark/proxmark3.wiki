@@ -79,8 +79,7 @@ version, excluded r655)</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US>-<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Batch Files provided in the <b>pm3-bin-XXX.rar
-archive</b>:</span></p>
+</span></span><span lang=EN-US>Batch Files provided in the <b><a href="https://code.google.com/p/proxmark3/downloads/list">pm3-bin-756 (cdc+lua).rar</b></a>:</span></p>
 
 <p class=MsoListParagraphCxSpMiddle><i><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FLASH - Bootrom.bat</span></i><span
 lang=EN-US> </span></p>
