@@ -290,9 +290,9 @@ Command shortcutting is permitted. For instance typing "hf mf re" will achieve t
 
 You might have noticed when you executed the command "hw version" there was a "-unclean" or "-suspect" in the "bootrom" or "os" version information. This information indicates that the code may have changes in the local code versus the subversion revision.
 
-A clean build is a build that has no local changes versus the subversion revision.    
-Unclean builds have local changes versus the subversion revision.    
-Suspect builds cannot be compared against the subversion revision.   
+* A clean build is a build that has no local changes versus the subversion revision.    
+* Unclean builds have local changes versus the subversion revision.    
+* Suspect builds cannot be compared against the subversion revision.   
  
 # Next steps
 From here on in the rest is up to you. You might want to confirm that the firmware you're running is the latest. In addition to this you might want to begin reading through the Proxmark source code and making changes of your own.
@@ -306,6 +306,6 @@ Newer GitHub updates will be named using [**Semanthic Versioning**](http://semve
 
 We suggest you read the following documentation:
 
-Proxmark source and firmware upgrading    
-Proxmark User Manual    
-Antenna Construction Guide    
+* [Proxmark source and firmware upgrading](https://code.google.com/p/proxmark3/wiki/Compiling)    
+* [Proxmark User Manual](https://code.google.com/p/proxmark3/wiki/RunningPM3)    
+* [ntenna Construction Guide](https://code.google.com/p/proxmark3/wiki/Antennas)    
