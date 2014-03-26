@@ -7,7 +7,7 @@
 * [Notes](https://github.com/Proxmark/proxmark3/wiki/Windows#notes)
 * Next steps
 
-#Getting started
+###Getting started
 It is assumed that the reader of this document is the local administrator of a machine running Windows 7 (anyway proxmark3 can be also used under XP, Vista and Windows 8). This document is intended as a guide only. Group policies and custom configurations are outside the scope of this document. This guide has not been tested against the "Home" or "Starter" editions of Windows 7.
 
 #Requirements
