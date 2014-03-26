@@ -5,7 +5,7 @@
 * [UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)
 * [Testing the proxmark](https://github.com/Proxmark/proxmark3/wiki/Windows#testing-the-proxmark)
 * [Notes](https://github.com/Proxmark/proxmark3/wiki/Windows#notes)
-* Next steps
+* [Next steps](https://github.com/Proxmark/proxmark3/wiki/Windows#next-steps)
 
 ###Getting started
 It is assumed that the reader of this document is the local administrator of a machine running Windows 7 (anyway proxmark3 can be also used under XP, Vista and Windows 8). This document is intended as a guide only. Group policies and custom configurations are outside the scope of this document. This guide has not been tested against the "Home" or "Starter" editions of Windows 7.
@@ -290,10 +290,11 @@ Command shortcutting is permitted. For instance typing "hf mf re" will achieve t
 
 You might have noticed when you executed the command "hw version" there was a "-unclean" or "-suspect" in the "bootrom" or "os" version information. This information indicates that the code may have changes in the local code versus the subversion revision.
 
-A clean build is a build that has no local changes versus the subversion revision.
-Unclean builds have local changes versus the subversion revision.
-Suspect builds cannot be compared against the subversion revision.
-Next steps
+A clean build is a build that has no local changes versus the subversion revision.    
+Unclean builds have local changes versus the subversion revision.    
+Suspect builds cannot be compared against the subversion revision.   
+ 
+# Next steps
 From here on in the rest is up to you. You might want to confirm that the firmware you're running is the latest. In addition to this you might want to begin reading through the Proxmark source code and making changes of your own.
 
 Older Google Code updates were named with the letter **r** followed by a **progressive number** (ex. r786).    
