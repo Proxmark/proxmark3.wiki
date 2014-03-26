@@ -25,7 +25,7 @@ It is assumed that the reader of this document is the local administrator of a m
 6. Right-click "ProxSpace-20100226-r390.7z" and select 7-Zip > Extract Here.
 7. Assuming you installed GitHub for Windows using all of the default options, you should open it and drag&drop https://github.com/Proxmark/proxmark3 into "drag a repository here to add" button.
 8. Click on the right arrow next to "Proxmark/proxmark3" name and let it sync with the repository; source code will be downloaded here: "C:\Users\*USERNAME*\Documents\GitHub\proxmark3".
-9. Rename the \proxmark3 folder to \pm3 and copy it in the \ProxSpace folder.
+9. Rename the "C:\Users\*USERNAME*\Documents\GitHub\proxmark3" folder to "C:\Users\*USERNAME*\Documents\GitHub\pm3" and copy/ it in the \ProxSpace folder overwriting the existing one.
 10. In the ProxSpace folder there should be a file called "runme.bat". Open this file with a suitable text editor. (N++ is recommended)
     1. You will need to modify the variable "MYPATH".
 `EXAMPLE: if your ProxSpace folder path is "C:\ProxMark\ProxSpace" you would need to change the "MYPATH" variable to "set MYPATH=%~d0\ProxMark\ProxSpace".`
@@ -35,7 +35,7 @@ It is assumed that the reader of this document is the local administrator of a m
 12. Type "exit" to close the window.
 
 #PROXMARK DRIVER INSTALLATION
-Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: http://code.google.com/p/proxmark3/downloads/list
+Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list)
 Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
 Right-click "ProxMark-Driver.7z" and select 7-Zip > Extract Here.
 Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected.
