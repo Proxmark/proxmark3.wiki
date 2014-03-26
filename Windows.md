@@ -38,7 +38,7 @@ if your ProxSpace folder path is "C:\ProxMark\ProxSpace" you would need to chang
 
 ###PROXMARK DRIVER INSTALLATION
 1. Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list)    
-[**NOTE**: if your proxmark has a firmware greater than r654 (old google code naming) you will need the new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link]
+[**NOTE**: if your proxmark has a firmware greater than r654 (old google code naming) you will need the new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link - more info in [this paragraph](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)]
 2. Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
 3. Right-click "ProxMark-Driver.7z" and select 7-Zip > Extract Here.
 4. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected:
