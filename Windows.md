@@ -56,6 +56,181 @@ If the "Bus reported device description" value does not contain "ProxMark-3 RFID
         2. If you go back in to the Device Manager you should see "ProxMark-3 RFID Instrument" under the "LibUSB-Win32 Devices" node.
 
 ### UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE
+Since r655 (included) proxmark uses the new very fast CDC/Serial interface taht is very fast if compared to old libusb one. Usually proxmark boards bought online has r486 or r650 so you will probably need to update your firmware if you want to use the latest code revisions !
+
+<dl>
+<html>
+
+<head>
+
+</head>
+
+<body lang=IT>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><b><span lang=EN-US style='font-size:18.0pt;line-height:
+115%;color:#0070C0'>REQUIREMENTS</span></b><span lang=EN-US>:</span></p>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
+lang=EN-US>-<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-US>A PROXMARK3 with OLD bootrom (previous to r655
+version, excluded r655)</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+lang=EN-US>-<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-US>Batch Files provided in the <b>pm3-bin-XXX.rar
+archive</b>:</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><i><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FLASH - Bootrom.bat</span></i><span
+lang=EN-US> </span></p>
+
+<p class=MsoListParagraphCxSpMiddle><i><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FLASH - FPGA
+fullimage.bat</span></i><span lang=EN-US> </span></p>
+
+<p class=MsoListParagraphCxSpMiddle><i><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FLASH - OS.bat</span></i></p>
+
+<p class=MsoListParagraphCxSpLast><i><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FLASH - NEW Bootrom (uses
+old flasher exe with -b option).bat</span></i></p>
+
+<p class=MsoNormal><b><span lang=EN-US style='font-size:18.0pt;line-height:
+115%;color:#00B050'>PROCEDURE</span></b><span lang=EN-US>:</span></p>
+
+<p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>1 –</span></b><span
+lang=EN-US>  Disconnect PM3 form USb</span></p>
+
+<p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>2 –</span></b><span
+lang=EN-US> Launch <b>FLASH NEW Bootrom <i>(uses old flasher exe with -b
+option)</i>.bat</b> that you will find in <b>\win32</b> folder and you will see
+this screen: </span><br>
+<img width=626 height=352 id="Image1"
+src="http://i.imgur.com/Mh6AY5C.png"
+></p>
+
+<p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>3 -</span></b><span
+lang=EN-US> Read the disclaimer and press any keyboard button</span></p>
+
+<p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>4 –</span></b><span
+lang=EN-US style='color:#00B050'> </span><span lang=EN-US>You will now see this
+instruction page:</span><br>
+<img width=610 height=306 id="Image2"
+src="http://i.imgur.com/eldJefO.png"
+> </p>
+
+<p class=MsoNormal><span lang=EN-US>So, WHILE HOLDING the PM3 BUTTON, CONNECT
+the PM3 to a USB port, wait that PM3 is recognized by Windows (few seconds –
+you will hear the classic “usb-connected-windows-sound”) and, ALWAYS HOLDING
+DOWN the PM3 button (never release it!), press any button to continue flashing.</span></p>
+
+<p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>5 –</span></b><span
+lang=EN-US style='color:#00B050'> </span><span lang=EN-US>When you will read
+the “flashing successful” message (after very few seconds) hit any button to
+continue</span></p>
+
+<p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>6 –</span></b><span
+lang=EN-US style='color:#00B050'> </span><span lang=EN-US>You can now release
+the PM3 button </span></p>
+
+<p class=MsoNormal><span lang=EN-US>Now, connecting PM3 to USB port, it will be
+recognized as a COM port; you need to know the COM port number in order to
+execute proxmark3.exe because now it requires the com port parameter as the
+following example:</span></p>
+
+<p class=MsoNormal><b><i><span lang=EN-US>Proxmark3.exe com5</span></i></b></p>
+
+<p class=MsoNormal><span lang=EN-US>To know the port number assigned to it,
+right-click on “Computer” icon and select “Properties”:</span></p>
+
+<p class=MsoNormal><span lang=EN-US>:</span><img width=236 height=222
+id="Image3" src="http://i.imgur.com/TScYrFT.jpg"
+></p>
+
+<p class=MsoNormal><span lang=EN-US>You will see the “System” panel; form here
+click on “Device Manager”:</span></p>
+
+<p class=MsoNormal><img width=471 height=272 id="Image4"
+src="http://i.imgur.com/qIr8K5G.jpg"
+></p>
+
+<p class=MsoNormal><span lang=EN-US>When “Device Manager” opens up expand the “Ports”
+settings and read the COM port assigned to the Proxmark3; here is an example
+(COM5):</span></p>
+
+<p class=MsoNormal><img width=294 height=492 id="Image5"
+src="http://i.imgur.com/tzqkFYH.png"
+></p>
+
+<p class=MsoNormal><span lang=EN-US>After doing that you will need to edit
+(righ-click -&gt; ”Edit”) the following batch you can find under “<b>win32</b>”
+folder:</span></p>
+
+<p class=MsoListParagraphCxSpFirst><i><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FLASH - Bootrom.bat</span></i><span
+lang=EN-US> </span></p>
+
+<p class=MsoListParagraphCxSpMiddle><i><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FLASH - FPGA fullimage.bat</span></i><span
+lang=EN-US> </span></p>
+
+<p class=MsoListParagraphCxSpLast><i><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FLASH - OS.bat</span></i></p>
+
+<p class=MsoNormal><span lang=EN-US>In those files you need to change the com
+port number after the “flasher.exe” according to YOUR Proxmark3 current port
+number !</span></p>
+
+<p class=MsoNormal><span lang=EN-US>You will now be able to flash bootloader, OS
+image and FPGA without holding down the Proxmark3 button !</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><b><span lang=EN-US style='font-size:16.0pt;line-height:
+115%;color:#00B050'>WINDOWS PROBLEMS IN RECOGNIZING COM PORT</span></b></p>
+
+<p class=MsoNormal><span lang=EN-US>If you still see something like that in
+“Device Manager” (PM3 still under libusb-win32 devices):</span></p>
+
+<p class=MsoNormal><img width=639 height=331 id="Image6"
+src="http://i.imgur.com/W1GBlVw.jpg"
+></p>
+
+<p class=MsoNormal><span lang=EN-US>You need to update PM3 drivers as follow:</span></p>
+
+<p class=MsoNormal><span lang=EN-US>A – Unplug Proxmark3</span></p>
+
+<p class=MsoNormal><span lang=EN-US>B – Plug-in Proxmark3 WHILE HOLDING the PM3
+button (keep it pressed!); now PM3 will show up under “Device Manager” </span></p>
+
+<p class=MsoNormal><span lang=EN-US>C – while STILL HOLDING the button, right-click
+on it</span></p>
+
+<p class=MsoNormal><span lang=EN-US>D – click on “<b>Properties</b>” (keep the
+button pressed)</span></p>
+
+<p class=MsoNormal><span lang=EN-US>E – click on “<b>Driver</b>” tab and select
+“<b>Update Driver…</b>” (keep the button pressed)</span></p>
+
+<p class=MsoNormal><span lang=EN-US>F – Select “Browse my computer for driver
+software” (keep the button pressed):</span><br>
+<img width=642 height=479
+id="Image7" src="http://i.imgur.com/LDcvawq.jpg"
+></p>
+
+<p class=MsoNormal><span lang=EN-US>G – Browse to your compiled PM3 folder and
+select <b>proxmark3.inf; </b>you can also find that file in </span><span
+lang=EN-US style='font-size:8.5pt;line-height:115%;font-family:"Verdana","sans-serif";
+color:#333333;background:#DEDFDF'>../trunk/driver/proxmark3.inf</span><b><span
+lang=EN-US> </span></b><span lang=EN-US> (keep the button pressed)</span></p>
+
+<p class=MsoNormal><span lang=EN-US>H – You can now finally release the button</span></p>
+
+<p class=MsoNormal><span lang=EN-US>Now you will be able to flash the OS Image
+and FPGA with the COM-port number found under “Device Manager”</span></p>
+
+</div>
+
+</body>
+
+</html>
+
+</dl>
 
 ### Testing the Proxmark
 You are now at the stage where you should be able to communicate with your Proxmark.
