@@ -7,7 +7,7 @@ To further help those new to the proxmark3, we have this wiki where we attempt t
 # What is it
 The proxmark3 is a powerful general purpose RFID tool, the size of a deck of cards,  designed to snoop, listen and emulate everything from Low Frequency (125kHz) to High Frequency (13.56MHz) tags.<br/>
 <br/>
-![](http://proxmark3.googlecode.com/svn/wiki/prox3-straight.jpg)<br/>
+[](http://proxmark3.googlecode.com/svn/wiki/prox3-straight.jpg)<br/>
 <br/>
 From the [original website](http://www.cq.cx/proxmark3.pl) :<br/>
 <br/>
@@ -24,3 +24,6 @@ The Proxmark III is a RFID development tool. Typically, an "out of the box" prox
 As long as you only want to add higher level functions over the RF layers that are already coded into the FPGA, you should be fine without VHDL skills, but if you want to actually go deeper and have the proxmark3 support new modulations, this will require modifying the FPGA verilog code, an interesting exercise if you’re motivated or are already a pro in that area, but very time consuming if you’re getting started !<br/>
 <br/>
 Now you should have a pretty good idea on whether this tool is for you or not !
+<br/>
+# Details<br/>
+If you notice something that requires a change please post in the [Manual Feedback](http://proxmark.org/forum/viewforum.php?id=27) section of the forum. Any feedback is appreciated.
