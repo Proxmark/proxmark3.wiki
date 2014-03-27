@@ -8,6 +8,7 @@ Documentation has been created specifically for newcomers. Please check out the 
 
 * [Windows users](https://github.com/Proxmark/proxmark3/wiki/Windows)
 * Linux users (Ubuntu)
+* [Gentoo Linux](https://github.com/Proxmark/proxmark3/wiki/Gentoo Linux) users
 
 ### **Details**
 If you notice something that requires a change please post in the [Manual Feedback](http://proxmark.org/forum/viewforum.php?id=27) section of the forum. Any feedback is appreciated.
