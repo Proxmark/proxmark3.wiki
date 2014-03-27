@@ -7,7 +7,7 @@ To further help those new to the proxmark3, we have this wiki where we attempt t
 # What is it
 The proxmark3 is a powerful general purpose RFID tool, the size of a deck of cards,  designed to snoop, listen and emulate everything from Low Frequency (125kHz) to High Frequency (13.56MHz) tags.<br/>
 <br/>
-[](http://proxmark3.googlecode.com/svn/wiki/prox3-straight.jpg)<br/>
+[/proxmark3/images/prox3-straight.jpg]<br/>
 <br/>
 From the [original website](http://www.cq.cx/proxmark3.pl) :<br/>
 <br/>
