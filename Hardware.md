@@ -7,7 +7,7 @@
  * User interface : one button, four LEDs.
  * Fully open-source design, both HW and SW
 
-Basically, and unless proven otherwise, the idea is that the FPGA is just powerful enough to do the low level modulation/demodulation (-A, -B, ASK, OOK, etc), whereas the CPU should handle the coding/decoding of the frames (Manchester, Miller, etc) as well as more advanced functions.
+Basically, the idea is that the FPGA is just powerful enough to do the low level modulation/demodulation (-A, -B, ASK, OOK, etc), whereas the CPU should handle the coding/decoding of the frames (Manchester, Miller, etc) as well as more advanced functions.
 
 # Proxmark3 hardware description
 
@@ -19,7 +19,7 @@ The signal from the antenna is routed through a Field Programmable Gate Array (F
 
 Despite the basic hardware support for these operations the actual processing of the digitized signal and (de)modulation needs to be programmed for each specific application.
 
-[](http://proxmark3.googlecode.com/svn/wiki/proxmark3-parts-2.jpg)
+[https://raw.githubusercontent.com/Proxmark/proxmark3/master/images/proxmark3-parts-2.jpg]
 
 ## Analog to Digital Converter
 The analog signal that comes from the antenna circuit is fed into an 8-bit Analog to Digital Converter (ADC). This delivers 8 output bits in parallel which represent the current voltage retrieved from the field.
@@ -49,7 +49,7 @@ The USB interface interconnects the Proxmark with an external power supply and /
 ## Antenna connector
 The antenna connector is a Hirose Electric low profile, surface mount, right-angle 4 pin connector. This connector allows for the simultaneous connection of a low and high frequency antenna.
 
-[](http://proxmark3.googlecode.com/svn/wiki/Hirose-connector.png)
+[https://github.com/Proxmark/proxmark3/raw/master/images/Hirose-connector.png]
 
   * The low frequency antenna (125/134 kHz) connects to Pin 1 (TP5) and Pin 2 (TP2).
   * The high frequency antenna (13.56MHz) connects to Pin 3 (TP4) and Pin 4 (TP3).
