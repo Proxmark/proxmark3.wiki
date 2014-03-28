@@ -229,6 +229,10 @@ and FPGA with the COM-port number found under “Device Manager”</span></p>
 
 </dl>
 
+* [Possible driver solution for Windows XP](http://www.proxmark.org/forum/viewtopic.php?pid=4584#p4584)
+* [Possible driver solution for Windows Vista](http://www.proxmark.org/forum/viewtopic.php?pid=4581#p4581)
+* [Possible driver solution for Windows 8](http://www.proxmark.org/forum/viewtopic.php?pid=9470#p9470)
+
 ### Testing the Proxmark
 You are now at the stage where you should be able to communicate with your Proxmark.
 
