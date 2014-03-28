@@ -4,7 +4,7 @@
 * [PROXMARK DRIVER INSTALLATION](https://github.com/Proxmark/proxmark3/wiki/Windows#proxmark-driver-installation)
 * [UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)
 * [Testing the proxmark](https://github.com/Proxmark/proxmark3/wiki/Windows#testing-the-proxmark)
-* Compiled firmware with Windows Client (https://github.com/Proxmark/proxmark3/wiki/Windows#compiled-firmware-with-windows-client)
+* [Compiled firmware with Windows Client] (https://github.com/Proxmark/proxmark3/wiki/Windows#compiled-firmware-with-windows-client)
 * [Proxmark Client GUI](https://github.com/Proxmark/proxmark3/wiki/Windows#proxmark-client-gui)
 * [Notes](https://github.com/Proxmark/proxmark3/wiki/Windows#notes)
 * [Next steps](https://github.com/Proxmark/proxmark3/wiki/Windows#next-steps)
