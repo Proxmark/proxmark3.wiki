@@ -4,6 +4,7 @@
 * [PROXMARK DRIVER INSTALLATION](https://github.com/Proxmark/proxmark3/wiki/Windows#proxmark-driver-installation)
 * [UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)
 * [Testing the proxmark](https://github.com/Proxmark/proxmark3/wiki/Windows#testing-the-proxmark)
+* Compiled firmware with Windows Client (https://github.com/Proxmark/proxmark3/wiki/Windows#compiled-firmware-with-windows-client)
 * [Proxmark Client GUI](https://github.com/Proxmark/proxmark3/wiki/Windows#proxmark-client-gui)
 * [Notes](https://github.com/Proxmark/proxmark3/wiki/Windows#notes)
 * [Next steps](https://github.com/Proxmark/proxmark3/wiki/Windows#next-steps)
@@ -285,8 +286,11 @@ you should see something like this:
 
 Type "quit" to exit out of the program.
 
+### Compiled firmware with Windows Client
+If you have problems setting up the compiling environment you can find some ready-to-use compiled packages [HERE](http://proxmark.org/forum/viewtopic.php?id=1562). Each package contains the compiled firmware (.elf, .s19 and .bin files for bootrom, ARM and FPGA), Windows Drivers (libusb and cdc/serial) and Windows Client including the useful Graphical User Interface (see below and read the included README.TXT for more information).
+
 ### Proxmark Client GUI
-Now that you have your proxmark3 up and running you can easily manage it with the Windows Client GUI (built up from scratch by the dev **Gaucho**). Here is a screenshot:
+Now that you have your proxmark3 up and running you can easily manage it with the [Windows Client GUI](http://proxmark.org/forum/viewtopic.php?id=1562) (built up from scratch by the dev **Gaucho**). Here is a screenshot:
 ![](http://i.imgur.com/Ma6IxBf.png)
 The GUI "connects" to proxmark3.exe Windows client and directly sends commands using a simple xml-style file (settings.xml) to generate boxes, buttons, etc.
 All client commands and parameters are made ready-to-use with simple button presses.    
