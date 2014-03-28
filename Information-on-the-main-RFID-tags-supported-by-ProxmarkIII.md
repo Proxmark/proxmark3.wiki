@@ -1,0 +1,27 @@
+The ProxmarkIII device has the capability of reading and writing almost any RFID that operates at 125kHz, 134kHz or 13.56MHz. As of GitHub build (after google code r850), the Proxmark III supports the following formats:
+
+### Card types / Formats
+Note the following list can be out of date...    
+
+### 13.56MHz
+* iClass
+* Legic
+* Mifare Classic (officials and changeable UID)
+* Mifare Ultralight (officials and changeable UID)
+* Some EID (Electronic Identification Documents)
+ 
+**NOTE**    
+With RAW COMMANDS almost any 13.56 tag using the ISO14443A, 14443B and ISO15693 standard can be supported (some functions may require password/authentication sequence - read specific product datasheet for more info); ISO14443B' (Innovatron pre-ISO14443B standard) is not offically supported (lack of documentation). Some non-standard commands (ex. less-than-8-bits commands) are also supported.
+
+### 125 / 134 kHz
+* EM4x
+* FlexPass
+* HID
+* HiTAG
+* Indala
+* ioProx
+* PCF7931 (read functions only)
+* T55xx
+* TI
+
+An extended tag list with specific features can be found [here](https://docs.google.com/spreadsheet/ccc?key=0AhSppbiz67RGdDZlSWlBQnF5RDN5Nm1HckRBU1VtQ3c#gid=0). Please note that many of them have never been tested with Proxmark III hardware.
