@@ -9,7 +9,7 @@ Note the following list can be out of date...
 * Mifare Classic (officials and changeable UID)
 * Mifare Ultralight (officials and changeable UID)
 * SRI512
-* SRIX4K (auth command not supported)
+* SRIX4K (authenticate command not supported)
 * Some EID (Electronic Identification Documents)
  
 **NOTE**    
