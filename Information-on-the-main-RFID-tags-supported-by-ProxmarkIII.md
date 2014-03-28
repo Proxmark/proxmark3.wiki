@@ -8,6 +8,8 @@ Note the following list can be out of date...
 * Legic
 * Mifare Classic (officials and changeable UID)
 * Mifare Ultralight (officials and changeable UID)
+* SRI512
+* SRIX4K (auth command not supported)
 * Some EID (Electronic Identification Documents)
  
 **NOTE**    
