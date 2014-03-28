@@ -1,5 +1,5 @@
 # Proxmark3 capabilities
- * CPU : ARM, 256kB of flash memory, 64kB of RAM
+ * CPU : ARM, 256/512kB of flash memory (AT91SAM7S256 or AT91SAM7S512), 64kB of RAM
  * FPGA : Xilinx Spartan-II
  * Two independent RF circuits, HF and LF
  * Power : through USB port
