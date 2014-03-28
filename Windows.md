@@ -47,7 +47,8 @@ if your ProxSpace folder path is "C:\ProxMark\ProxSpace" you would need to chang
 ![installing device driver software](http://i.imgur.com/2jAnRnO.jpg)
 
 5. Open the Device Manager:    
-` Start > Control Panel > System > Hardware > Device Manager ` - or -
+` Start > Control Panel > System > Hardware > Device Manager `    
+ or    
 `Win + Pause / Break > Hardware > Device Manager`.
     1. Expand out the "Human Interface Devices" and double-click the last "USB Input Device" in the tree.
     2. In the window that appears, verify the device selected is the Proxmark by checking the "Bus reported device description" value under the "Details" tab.
