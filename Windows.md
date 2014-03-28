@@ -42,7 +42,7 @@ if your ProxSpace folder path is "C:\ProxMark\ProxSpace" you would need to chang
 2. Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
 3. Right-click "ProxMark-Driver.7z" and select 7-Zip > Extract Here.
 4. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected:
-![installing device driver software](http://proxmark3.googlecode.com/svn/wiki/Windows-Installingdevicedriversoftware.jpg)
+![installing device driver software](http://i.imgur.com/2jAnRnO.jpg)
 
 5. Open the Device Manager:    
 ` Start > Control Panel > System > Hardware > Device Manager ` - or -
