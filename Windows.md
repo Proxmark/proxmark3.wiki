@@ -249,7 +249,7 @@ You should see something like this:
 SN: ChangeMe [bus-0/\\.\libusb0-0001--0x9ac4-0x4b8f]  
 >proxmark3>
 
-If you hae the new cdc/serial interface run the Proxmark software  - "./client/proxmark3.exe comX" where "X" is the com port number assigned to proxmark3 under Windows.
+If you have the new cdc/serial interface run the Proxmark software  - "./client/proxmark3.exe comX" where "X" is the com port number assigned to proxmark3 under Windows.
 You should see something like this:
 
 >proxmark3>
