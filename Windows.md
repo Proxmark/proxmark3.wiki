@@ -55,6 +55,10 @@ If the "Bus reported device description" value does not contain "ProxMark-3 RFID
         1. Installing this driver may require a restart.
         2. If you go back in to the Device Manager you should see "ProxMark-3 RFID Instrument" under the "LibUSB-Win32 Devices" node.
 
+* [Possible driver solution for Windows XP](http://www.proxmark.org/forum/viewtopic.php?pid=4584#p4584)
+* [Possible driver solution for Windows Vista](http://www.proxmark.org/forum/viewtopic.php?pid=4581#p4581)
+* [Possible driver solution for Windows 8](http://www.proxmark.org/forum/viewtopic.php?pid=9470#p9470)
+
 ### UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE
 Since r655 (included) proxmark uses the new very fast CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online has r486 or r650 so you will probably need to update your firmware if you want to use the latest code revisions !
 
@@ -228,10 +232,6 @@ and FPGA with the COM-port number found under “Device Manager”</span></p>
 </html>
 
 </dl>
-
-* [Possible driver solution for Windows XP](http://www.proxmark.org/forum/viewtopic.php?pid=4584#p4584)
-* [Possible driver solution for Windows Vista](http://www.proxmark.org/forum/viewtopic.php?pid=4581#p4581)
-* [Possible driver solution for Windows 8](http://www.proxmark.org/forum/viewtopic.php?pid=9470#p9470)
 
 ### Testing the Proxmark
 You are now at the stage where you should be able to communicate with your Proxmark.
