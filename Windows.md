@@ -287,7 +287,7 @@ you should see something like this:
 Type "quit" to exit out of the program.
 
 ### Compiled firmware with Windows Client
-If you have problems setting up the compiling environment you can find some ready-to-use compiled packages [HERE](http://proxmark.org/forum/viewtopic.php?id=1562). Each package contains the compiled firmware (.elf, .s19 and .bin files for bootrom, ARM and FPGA), Windows Drivers (libusb and cdc/serial) and Windows Client including the useful Graphical User Interface (see below and read the included README.TXT for more information).
+If you have problems setting up the compiling environment you can find some ready-to-use compiled packages [HERE](http://proxmark.org/forum/viewtopic.php?id=1562). Each package contains the compiled firmware (.elf, .s19 and .bin files for bootrom, ARM and FPGA), Windows Drivers (libusb and cdc/serial) and Windows Client including a not-always-up-to-date version of the useful Graphical User Interface (see below). Read the included README.TXT for more information.
 
 ### Proxmark Client GUI
 Now that you have your proxmark3 up and running you can easily manage it with the [Windows Client GUI](http://proxmark.org/forum/viewtopic.php?id=1562) (built up from scratch by the dev **Gaucho**). Here is a screenshot:
