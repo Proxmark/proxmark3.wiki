@@ -63,7 +63,7 @@ If the "Bus reported device description" value does not contain "ProxMark-3 RFID
 * [Possible driver solution for Windows 8](http://www.proxmark.org/forum/viewtopic.php?pid=9470#p9470)
 
 ### UPDATE PROXMARK TO THE NEW CDC Serial INTERFACE
-Since r655 (included) proxmark uses the new very fast CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online has r486 or r650 so you will probably need to update your firmware if you want to use the latest code revisions !
+Since r655 (included) proxmark uses the new CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online have r486 or r650 firmware so you will probably need to update your firmware if you want to use the latest code revisions !
 
 <dl>
 <html>
