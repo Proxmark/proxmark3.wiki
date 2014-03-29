@@ -30,7 +30,7 @@ You can use the arrow keys to navigate the trace : at this point, you should hav
 
 In order to get a meaningful reading when setting the purple and yellow markers, you can use the scale command to set the sampling frequency :
 
-proxmark3> data scale 125    
+`proxmark3> data scale 125  `  
 
 ### Finding the tag’s bitstream period
 Once you are satisfied with the acquired trace, the next step is to determine whether the tag’s signal is send in a periodic way (i.e. repeated) : the proper and simple way to do this is to autocorrelate the signal and find the peak period : the proxmark client offers a simple autocorrelation feature to this end :
