@@ -1,11 +1,11 @@
 # Proxmark Wiki
  * [Home] (wiki)
- * [Getting Started](/GettingStarted)
+ * [Getting Started](GettingStarted)
  * *Hardware*
-  * [Hardware] (/Hardware Description)
+  * [Hardware] (Hardware Description)
  * *Software / firmware*
-  * [Linux (Gentoo)](/Gentoo Linux)
-  * [Windows](/Windows)
+  * [Linux (Gentoo)](Gentoo Linux)
+  * [Windows](Windows)
  * *Usage*
-  * [EM4102 Walk through](/EM4102 1.pm3 Walkthrough)
-  * [Command Reference](/commands)
+  * [EM4102 Walk through](EM4102 1.pm3 Walkthrough)
+  * [Command Reference](commands)
