@@ -1,6 +1,5 @@
-LF Tag Operations   
-Low frequency tag operations   
-Reading an unknown tag   
+[Low frequency tag operations](https://github.com/Proxmark/proxmark3/wiki/LF-Tag-Operations#low-frequency-tag-operations)   
+[Reading an unknown tag](https://github.com/Proxmark/proxmark3/wiki/LF-Tag-Operations#reading-an-unknow-tag)   
 Finding the tag’s bitstream period   
 Modulation type   
 If you want to try yourself...    
