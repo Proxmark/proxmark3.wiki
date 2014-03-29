@@ -93,21 +93,23 @@ The two ’unsynchronized’ messages indicate the demodulator is trying to sync
 
 From the binary dump above, we can indeed isolate a regular "111111111" message every 64 bits : most probably a header. A unitary tag message is therefore :
 
-111111111
-0000000011000000111100110101001111001001001010011001010
+> 111111111   
+> 0000000011000000111100110101001111001001001010011001010   
+
 There are 55 remaining bits : not a "binary-friendly" value unless : 55 is 11*5 or 10(4+1) : it is possible that we actually have 11 nibbles with one extra parity bit. If we decode the stream this way by discarding every 5th bit, we end up with the following value :
 
-0000 0 -> 0x0
-0001 1 -> 0x1
-0000 0 -> 0x0
-0111 1 -> 0x7
-0011 0 -> 0x3
-1010 0 -> 0xA
-1111 0 -> 0xF
-0100 1 -> 0x4
-0010 1 -> 0x2
-0011 0 -> 0x3
-0101 0 -> 0x5
+> 0000 0 -> 0x0   
+> 0001 1 -> 0x1   
+> 0000 0 -> 0x0   
+> 0111 1 -> 0x7   
+> 0011 0 -> 0x3   
+> 1010 0 -> 0xA   
+> 1111 0 -> 0xF   
+> 0100 1 -> 0x4   
+> 0010 1 -> 0x2   
+> 0011 0 -> 0x3   
+> 0101 0 -> 0x5   
+
 Which is 0x01073AF4235 : exactly the value which is printed on the badge ! — plus one extra nibble, probably parity too.
 
 By doing more research on the Internet, we can verify that this type of stream format is compliant with the datasheet of the EM Microelectronic EM4100 family : we can therefore safely assume that the tags indeed contain an EM4100 or similar chip.
