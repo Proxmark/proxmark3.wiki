@@ -1,8 +1,8 @@
 [Low frequency tag operations](https://github.com/Proxmark/proxmark3/wiki/LF-Tag-Operations#low-frequency-tag-operations)   
 [Reading an unknown tag](https://github.com/Proxmark/proxmark3/wiki/LF-Tag-Operations#reading-an-unknown-tag)   
 [Finding the tag's bitstream period](https://github.com/Proxmark/proxmark3/wiki/LF-Tag-Operations#finding-the-tags-bitstream-period)   
-Modulation type   
-If you want to try yourself...    
+[Modulation type](https://github.com/Proxmark/proxmark3/wiki/LF-Tag-Operations#modulation-type)   
+[If you want to try yourself](https://github.com/Proxmark/proxmark3/wiki/LF-Tag-Operations#if-you-want-to-try-yourself)    
 
 ***
 
