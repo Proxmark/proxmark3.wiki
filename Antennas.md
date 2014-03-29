@@ -1,5 +1,5 @@
 * [Antennas](https://github.com/Proxmark/proxmark3/wiki/Antennas#antennas)
-    * [Connecting the Proxmark3 to an antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#connectiong-the-proxmark3-to-an-antenna)
+    * [Connecting the Proxmark3 to an antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#connecting-the-proxmark3-to-an-antenna)
     * [Hirose pinout](https://github.com/Proxmark/proxmark3/wiki/Antennas#hirose-pinout)
     * [High frequency antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#high-frequency-antenna)
     * [Low frequency antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#low-frequency-antenna)
