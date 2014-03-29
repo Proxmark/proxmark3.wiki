@@ -25,17 +25,17 @@ An S19 (Motorola S-record) and ELF (Executable and Linkable Format) file is prod
 * ELF files are used with the flasher program for upgrading the Proxmark over USB.
 * S19 files are used with a JTAG programmer for upgrading the Proxmark.
 
-### Bootloader
+#### Bootloader
 * File name: bootrom/obj/bootrom.s19
 * File name: bootrom/obj/bootrom.elf
 The bootloader (sometimes also called bootrom) is a small piece of code that enables writing to the flash over USB in the first place. It's updated very infrequently and, due to its importance, should be left alone most of the time. As long as your bootloader is intact you can recover any firmware error of your proxmark3 with just an USB connection and the provided flash tools. When you destroy your bootloader, you will need a JTAG connection and associated tools to recover the device.
 
-### FPGA image
+#### FPGA image
 * File name: armsrc/obj/fpgaimage.s19
 * File name: armsrc/obj/fpgaimage.elf
 The FPGA image is the configuration/code that runs on the FPGA that sits on the proxmark3. Since the FPGA doesn't have flash memory of its own, this configuration is stored in the flash memory of the ARM processor and downloaded into the FPGA on each boot of the device. The FPGA code (called bit stream) is updated fairly infrequently, and special tools are needed to compile the bit stream from the verilog sources. The proxmark3 firmware source releases and SVN checkouts always contain a compiled bit stream (in fpga/fpga.bit) which is then simply wrapped into an image file for you to flash onto the proxmark3.
 
-### OS image
+#### OS image
 * File name: armsrc/obj/osimage.s19
 * File name: armsrc/obj/osimage.elf
 The OS image is the main firmware code that runs on your proxmark3. It is developed and regularly updated in the SVN, but if you don't need the latest features you are well off using the provided binary releases. (Note also: since the SVN is considered eternal work-in-progess, a current SVN version might not work or even build.) The OS image and FPGA image work in tandem, so you should always flash them from the same SVN revision.
@@ -45,7 +45,7 @@ As mentioned above, the Proxmark3 is largely a constant work in progress. Its fi
 
 Over time, and thanks to the many contributions of all the developers on the project, the firmware has evolved in many ways: new commands and features, more refined firmware architecture, etc.
 
-### Original firmware
+#### Original firmware
 The original firmware which is the one shipped on some pre-built Proxmark3 devices is now generally considered as outdated. If your Proxmark3 is loaded with the original firmware, you should consider upgrading to the most recent binary release.
 
 ### Flashing procedure
