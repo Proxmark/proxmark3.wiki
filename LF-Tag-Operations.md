@@ -58,7 +58,7 @@ Since the July 2009 SVN versions, you do not need to give the clock rate as argu
 
 `proxmark3> data mandemod 64  `   
 
-and this is the answer:   
+and this is the Manchester demodulated answer:   
 > Unsynchronized, resync...   
 > (too many of those messages mean the stream is not Manchester encoded)   
 > Unsynchronized, resync...   
