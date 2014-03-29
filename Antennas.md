@@ -16,7 +16,8 @@
 The proxmark supports two loop antennas that are each used to transmit and receive. One is used for LF (125kHz and 134kHz frequencies) and another for HF (13.56MHz). A homegrown antenna does not have to connect through the Hirose connector and can be soldered directly to the test points TP2 through TP5.
 
 #### Hirose pinout
-The figure below shows which Hirose connector pins connect to which test point.
+The figure below shows which Hirose connector pins connect to which test point:
+![](http://i.imgur.com/QIxcjbr.jpg)
 
 #### High frequency antenna
 High frequency coils should be connected between TP3 and TP4 either on the Hirose connector or soldered direct to the test points. A standard 13.56MHz coil is usually made out of about 4 turns of enamel wire and the coil diameter is about 5cm. The coil can be circular but deforming it into a rectangular shape can help tune it closer to the desired frequency.
