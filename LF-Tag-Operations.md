@@ -60,9 +60,9 @@ Since the July 2009 SVN versions, you do not need to give the clock rate as argu
 > Unsynchronized, resync...
 > (too many of those messages mean the stream is not Manchester encoded)
 > Unsynchronized, resync...
-> (too many of those messages mean the stream is not Manchester encoded)
+> (too many of those messages mean the stream is not Manchester encoded) 
 > Manchester decoded bitstream
-> ---------
+
 > 0 0 0 1 0 0 0 0 0 0 1 1 1 1 0 0
 1 1 0 1 0 1 0 0 1 1 1 1 0 0 1 0
 0 1 0 0 1 0 1 0 0 1 1 0 0 1 0 1
@@ -87,7 +87,8 @@ Since the July 2009 SVN versions, you do not need to give the clock rate as argu
 1 1 0 1 0 1 0 0 1 1 1 1 0 0 1 0
 0 1 0 0 1 0 1 0 0 1 1 0 0 1 0 1
 0 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
-proxmark3>
+proxmark3>   
+
 The two ’unsynchronized’ messages indicate the demodulator is trying to synchronize on the bitstream, which is nothing to worry about unless the output sends tons of such messages, which would indicate that the stream is definitely not manchester encoded.
 
 From the binary dump above, we can indeed isolate a regular "111111111" message every 64 bits : most probably a header. A unitary tag message is therefore :
