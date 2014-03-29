@@ -4,7 +4,7 @@
  * *Hardware*
   * [Hardware] (wiki/Hardware Description)
  * *Software / firmware*
-  * [Linux (Gentoo)](Gentoo Linux)
+  * [Linux (Gentoo)](wiki/Gentoo Linux)
   * [Windows](wiki/Windows)
  * *Usage*
   * [EM4102 Walk through](wiki/EM4102 1.pm3 Walkthrough)
