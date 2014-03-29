@@ -13,7 +13,7 @@
   * [Running the PM3]
   * [Commands Reference Manual] (wiki/commands)
   * [Supported tags] (wiki/Information-on-the-main-RFID-tags-supported-by-ProxmarkIII)
-  * [Low Frequency (125-134kHz)
+  * Low Frequency (125-134kHz)
     * [LF Tag Operations] (wiki/lf tag operations)
     * [EM4102 Walk through](wiki/EM4102 1.pm3 Walkthrough)
   * [High Frequency (13.56MHz)
