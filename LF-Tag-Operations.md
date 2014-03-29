@@ -56,7 +56,7 @@ You can see on the trace that there are "long" and "short" zero and one modulati
 
 Since the July 2009 SVN versions, you do not need to give the clock rate as argument anymore, since the mandemod function can now autodetect the clock rate.   
 
-> proxmark3> data mandemod 64   
+`proxmark3> data mandemod 64  ` 
 > Unsynchronized, resync...   
 > (too many of those messages mean the stream is not Manchester encoded)   
 > Unsynchronized, resync...   
