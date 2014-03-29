@@ -8,6 +8,8 @@
 * [Antenna building tips](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-building-tips)
 * [Antenna and tag orientation](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-and-tag-orientation)
 
+***
+
 ### Antennas
 
 #### Connecting the Proxmark3 to an antenna
