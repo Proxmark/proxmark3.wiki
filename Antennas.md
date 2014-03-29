@@ -22,12 +22,12 @@ The figure below shows which Hirose connector pins connect to which test point:
 #### High frequency antenna
 High frequency coils should be connected between TP3 and TP4 either on the Hirose connector or soldered direct to the test points. A standard 13.56MHz coil is usually made out of about 4 turns of enamel wire and the coil diameter is about 5cm. The coil can be circular but deforming it into a rectangular shape can help tune it closer to the desired frequency. **It is preferrable to use a distance between 0.2 and 0.4 inches (0.5 - 1.0 cm) between HF tags and this kind of antenna**.
 
-The tune command can be used to verify that the antenna is tuned properly. For a High frequency antenna, it should return a value over **10 Volts** in the HF coil; if lower interaction with HF tags may be incorrect. Remember that smaller tags (smaller than a plastic credit-card-size tag) may require a smaller antenna.
+The tune command can be used to verify that the antenna is tuned properly. For a High frequency antenna, it should return a value over **10 Volts** in the HF coil; if lower, interaction with HF tags may be incorrect. Remember that smaller tags (smaller than a plastic credit-card-size tag) may require a smaller antenna.
 
 #### Low frequency antenna
 Low frequency coils should be connected between TP2 and TP5 either on the Hirose connector or soldered direct to the test points.. A standard 125kHz coil is made of around a hundred turns of thin enamel wire (preferably 0.1 mm).
 
-The tune command should return a value of over 20 Volts for a properly tuned antenna but it should not exceed 45 Volts.
+The tune command should return a value of over **20 Volts** for a properly tuned antenna but it should not exceed 45 Volts; if lower, interaction with LF tags may be incorrect.
 
 ### Antenna examples
 #### Roel’s Hirose antenna
