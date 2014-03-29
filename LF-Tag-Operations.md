@@ -114,10 +114,10 @@ Which is 0x01073AF4235 : exactly the value which is printed on the badge ! — p
 
 By doing more research on the Internet, we can verify that this type of stream format is compliant with the datasheet of the EM Microelectronic EM4100 family : we can therefore safely assume that the tags indeed contain an EM4100 or similar chip.
 
-The next logical step in the Proxmark world would be to verify that the Proxmark, beyond acting as a reader, can actually simulate those tags, either by replaying a captured bitstream, or by taking a tag’s serial number — this would require implementing new commands on the proxmark, of course.
+The next logical step in the Proxmark world would be to verify that the Proxmark, beyond acting as a reader, can actually simulate those tags, either by replaying a captured bitstream, or by taking a tag’s serial number but this is not part of this guide.
 
 ### If you want to try yourself...
 
-Here is the raw trace, use the load command on the proxmark3 command line client to load it and work on it :
+Here is the [raw trace](http://proxmark3.googlecode.com/svn/trunk/traces/EM4102-1.pm3), use the load command on the proxmark3 command line client to load it and work on it :
 
 More traces are available on the traces directory on the SVN repository.
