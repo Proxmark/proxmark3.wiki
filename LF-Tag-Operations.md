@@ -120,4 +120,4 @@ The next logical step in the Proxmark world would be to verify that the Proxmark
 
 Here is the [raw trace](http://proxmark3.googlecode.com/svn/trunk/traces/EM4102-1.pm3), use the load command on the proxmark3 command line client to load it and work on it :
 
-More traces are available on the traces directory on the SVN repository.
+More traces are available on the [trace directory](http://proxmark3.googlecode.com/svn/trunk/traces/) on the old google code repository (trace description [here](http://proxmark3.googlecode.com/svn/trunk/traces/README.txt)).
