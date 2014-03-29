@@ -21,7 +21,7 @@ Note : use lf read h to read the tag in 134kHz more.
 
 Then you can download the trace using data samples. By default, data samples only downloads the beginning of the trace. Use data samples 2000 (or any other value below 16000) to download a longer trace.
 
-`proxmark3> data samples 2000   `
+`proxmark3> data samples 2000 `   
 `proxmark3> data plot `  
 
 From the waveform, the tag does a simple ASK bitstream modulation : the tag modulates the signal amplitude to transmit its bitstream to the reader.
