@@ -34,7 +34,7 @@ proxmark3> data scale 125
 Once you are satisfied with the acquired trace, the next step is to determine whether the tag’s signal is send in a periodic way (i.e. repeated) : the proper and simple way to do this is to autocorrelate the signal and find the peak period : the proxmark client offers a simple autocorrelation feature to this end :
 
 `proxmark3> data autocorr 2000`   
-The plot will be updated :
+The plot will be updated :   
 ![](http://i.imgur.com/uKbha5n.png)
 
 
