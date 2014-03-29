@@ -15,7 +15,8 @@ Below is a scan of an unknown physical access tag which I wanted to identify : a
 
 The first and obvious operation when faced with an unknown LF tag is to excite it with either 125kHz or 134kHz in order to see how it will react :
 
-proxmark3> lf read
+`proxmark3> lf read `  
+
 Note : use lf read h to read the tag in 134kHz more.
 
 Then you can download the trace using data samples. By default, data samples only downloads the beginning of the trace. Use data samples 2000 (or any other value below 16000) to download a longer trace.
