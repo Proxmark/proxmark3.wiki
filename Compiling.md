@@ -1,12 +1,12 @@
-* Before you start
-* Flash sections
-    * Bootloader
-    * FPGA image
-    * OS image
-* Revision history and flashing procedures
-    * Original firmware
-* Flashing procedure
-* JTAG Recovery Procedure
+* [Before you start](https://github.com/Proxmark/proxmark3/wiki/Compiling#before-you-start)
+* [Flash sections](https://github.com/Proxmark/proxmark3/wiki/Compiling#flash-sections)
+    * [Bootloader](https://github.com/Proxmark/proxmark3/wiki/Compiling#bootloader)
+    * [FPGA image](https://github.com/Proxmark/proxmark3/wiki/Compiling#fpga-image)
+    * [OS image](https://github.com/Proxmark/proxmark3/wiki/Compiling#os-image)
+* [Revision history and flashing procedures](https://github.com/Proxmark/proxmark3/wiki/Compiling#revision-history-and-flashing-procedures)
+    * [Original firmware](https://github.com/Proxmark/proxmark3/wiki/Compiling#original-firmware)
+* [Flashing procedure](https://github.com/Proxmark/proxmark3/wiki/Compiling#flashing-procedure)
+* [JTAG Recovery Procedure](https://github.com/Proxmark/proxmark3/wiki/Compiling#jtag-recovery-procedure)
 
 ### Before you start
 This document has been created assuming that you have read the relevant getting started guide and configured your development environment accordingly.
