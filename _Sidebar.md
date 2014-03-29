@@ -2,7 +2,7 @@
  * [Home Page](HomePage)
  * [Getting Started](GettingStarted)
  * *Hardware
-  * [Hardware] Hardware Description
+  * [Hardware] (Hardware Description)
  * *Software / firmware*
   * [Linux (Gentoo)](Gentoo Linux)
   * [Windows](Windows)
