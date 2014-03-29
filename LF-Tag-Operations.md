@@ -54,16 +54,16 @@ On the trace, the bitstream now looks like this :
 ![](http://i.imgur.com/GvTcfy8.png)   
 You can see on the trace that there are "long" and "short" zero and one modulations : typically, this indicates some sort of manchester encoding. We can use the Proxmark’s mandemod command to attempt a manchester demodulation of the bitstream. This command takes the clock period as its argument.
 
-Since the July 2009 SVN versions, you do not need to give the clock rate as argument anymore, since the mandemod function can now autodetect the clock rate.
+Since the July 2009 SVN versions, you do not need to give the clock rate as argument anymore, since the mandemod function can now autodetect the clock rate.   
 
-proxmark3> data mandemod 64
-Unsynchronized, resync...
-(too many of those messages mean the stream is not Manchester encoded)
-Unsynchronized, resync...
-(too many of those messages mean the stream is not Manchester encoded)
-Manchester decoded bitstream
----------
-0 0 0 1 0 0 0 0 0 0 1 1 1 1 0 0
+> proxmark3> data mandemod 64
+> Unsynchronized, resync...
+> (too many of those messages mean the stream is not Manchester encoded)
+> Unsynchronized, resync...
+> (too many of those messages mean the stream is not Manchester encoded)
+> Manchester decoded bitstream
+> ---------
+> 0 0 0 1 0 0 0 0 0 0 1 1 1 1 0 0
 1 1 0 1 0 1 0 0 1 1 1 1 0 0 1 0
 0 1 0 0 1 0 1 0 0 1 1 0 0 1 0 1
 0 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
