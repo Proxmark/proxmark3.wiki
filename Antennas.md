@@ -4,7 +4,7 @@
     * [High frequency antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#high-frequency-antenna)
     * [Low frequency antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#low-frequency-antenna)
 * [Antenna examples](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-examples)
-    * [Roel's Hirose antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#roel's-hirose-antenna)
+    * [Roel's Hirose antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#roels-hirose-antenna)
 * [Antenna building tips](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-building-tips)
 * [Antenna and tag orientation](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-and-tag-orientation)
 
