@@ -62,7 +62,7 @@ Since the July 2009 SVN versions, you do not need to give the clock rate as argu
 > Unsynchronized, resync...   
 > (too many of those messages mean the stream is not Manchester encoded)   
 > Manchester decoded bitstream   
-> ---------   
+>  
 > 0 0 0 1 0 0 0 0 0 0 1 1 1 1 0 0   
 1 1 0 1 0 1 0 0 1 1 1 1 0 0 1 0   
 0 1 0 0 1 0 1 0 0 1 1 0 0 1 0 1   
