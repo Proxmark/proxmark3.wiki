@@ -7,7 +7,7 @@
 ***
 
 ### Low frequency tag operations
-This page presents how the Proxmark3 can be used for working with simple low frequency tags. The commands are valid for the current SVN version of the Proxmark (the askdemod command argument format was recently modified).
+This page presents how the Proxmark3 can be used for working with simple low frequency tags. The commands are valid for the current GitHub version of the Proxmark (the askdemod command argument format was recently modified).
 
 ### Reading an unknown tag
 Below is a scan of an unknown physical access tag which I wanted to identify : a "thick" clamshell kind of tag, meaning with 99% certainty a LF tag.
