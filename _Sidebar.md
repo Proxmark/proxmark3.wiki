@@ -11,8 +11,7 @@
   * [Windows](wiki/Windows)
  * *Usage*
   * [Running the PM3]
-  * [Reference Manual] (wiki/commands)
+  * [Commands Reference Manual] (wiki/commands)
   * [Supported tags] (wiki/Information-on-the-main-RFID-tags-supported-by-ProxmarkIII)
- * * *Low Frequency*
+  * [LF Tag Operations]
   * [EM4102 Walk through](wiki/EM4102 1.pm3 Walkthrough)
-  * [Command Reference](wiki/commands)
