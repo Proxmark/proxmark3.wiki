@@ -1,8 +1,8 @@
-LF Tag Operations
-Low frequency tag operations
-Reading an unknown tag
-Finding the tag’s bitstream period
-Modulation type
+LF Tag Operations   
+Low frequency tag operations   
+Reading an unknown tag   
+Finding the tag’s bitstream period   
+Modulation type   
 If you want to try yourself...    
 
 ***
