@@ -8,6 +8,8 @@
 * [Flashing procedure](https://github.com/Proxmark/proxmark3/wiki/Compiling#flashing-procedure)
 * [JTAG Recovery Procedure](https://github.com/Proxmark/proxmark3/wiki/Compiling#jtag-recovery-procedure)
 
+***
+
 ### Before you start
 This document has been created assuming that you have read the relevant [GettingStarted guide](https://github.com/Proxmark/proxmark3/wiki/GettingStarted) and configured your development environment accordingly.
 
