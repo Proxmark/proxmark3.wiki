@@ -38,22 +38,17 @@ The antenna forms a LC circuit with proxmark3's C35 capacitor. **This design wor
 In the picture below you see a Hirose connector; there are multiple mini-USB cables available on the market, so make sure you buy the correct one:
 ![](http://i.imgur.com/fV8xPwc.png)
 
+First you have to strip the cable. You can cut of the USB side ; we do not need this part. Make sure the total size of the cable is bigger than 80cm. After cutting the cable you make an incision at 6.5cm and remove the insulation. Do the same to the shielding that is underneath the plastic insulation. You will see 4 wires appear in different colors.    
+![](http://i.imgur.com/fdu8AAm.jpg)    
+![](http://i.imgur.com/VHDVmyH.jpg)![](http://i.imgur.com/WMJpSma.jpg)
 
-First you have to strip the cable. You can cut of the USB side ; we do not need this part. Make sure the total size of the cable is bigger than 80cm. After cutting the cable you make an incision at 6.5cm and remove the insulation. Do the same to the shielding that is underneath the plastic insulation. You will see 4 wires appear in different colors.
+We do not need the red and white wire for a HF antenna. Those are for connecting a LF antenna. So cut away the shielding, red and white wire. We have left, the connector and 2 wires, black and green, which are at least 80cm. Cut the green wire at 19cm from the connector and strip it a bit. Do the same to the black wire, but use the length 76cm.    
+![](http://i.imgur.com/8JrtsgN.jpg)
 
- 
+Make an antenna coil of 3 windings using the green cable. Connect the green cable with the black one and tape them together so they won’t unwind.    
 
-We do not need the red and white wire for a HF antenna. Those are for connecting a LF antenna. So cut away the shielding, red and white wire. We have left, the connector and 2 wires, black and green, which are at least 80cm. Cut the green wire at 19cm from the connector and strip it a bit. Do the same to the black wire, but use the length 76cm.
-
-
-
-Make an antenna coil of 3 windings using the green cable. Connect the green cable with the black one and tape them together so they won’t unwind.
-
-Plug it into the Proxmark and you will get an antenna with 13V. You can even optimize this value by adjusting the length of the wires. Note that small changes (1cm) can already have a big impact. If you found out better values than we describe, please drop a note so we update this manual.
-
-
-
-Check this website for more tunes and tweaks for your antenna: http://blog.madspace.nl/2010/01/playing-with-the-proxmark3/
+Plug it into the Proxmark and you will get an antenna with 13V. You can even optimize this value by adjusting the length of the wires. Note that small changes (1cm) can already have a big impact. If you found out better values than we describe, please drop a note so we update this manual.    
+![](http://i.imgur.com/ecG6TYr.jpg)
 
 ### Antenna Building tips
 Those various tips were taken from forum posts :
