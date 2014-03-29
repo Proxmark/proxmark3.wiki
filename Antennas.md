@@ -1,12 +1,12 @@
-* Antennas
-    * Connecting the Proxmark3 to an antenna
-    * Hirose pinout
-    * High frequency antenna
-    * Low frequency antenna
-* Antenna examples
-    * Roel’s Hirose antenna
-* Antenna Building tips
-* Antenna/tag orientation
+* [Antennas](https://github.com/Proxmark/proxmark3/wiki/Antennas#antennas)
+    * [Connecting the Proxmark3 to an antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#connectiong-the-proxmark3-to-an-antenna)
+    * [Hirose pinout](https://github.com/Proxmark/proxmark3/wiki/Antennas#hirose-pinout)
+    * [High frequency antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#high-frequency-antenna)
+    * [Low frequency antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#low-frequency-antenna)
+* [Antenna examples](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-examples)
+    * [Roel's Hirose antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#roel's-hirose-antenna)
+* [Antenna building tips](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-building-tips)
+* [Antenna and tag orientation](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-and-tag-orientation)
 
 ### Antennas
 
@@ -64,7 +64,7 @@ I also made up some antennas using copper tape and a few trimmer caps. This seem
 Either way you’ll probably have to tune the antennas slightly (or tune the PM3 by changing C35/C36), but you should get it to work. The RR antenna has a trimmer cap so that is nice.
 From http://www.proxmark.org/forum/viewtopic.php?id=90 : very good description of how to build a home-made antenna.
 
-### Antenna/tag orientation
+### Antenna and tag orientation
 From http://www.proxmark.org/forum/viewtopic.php?id=119
 
 What works for me is the plane of the PM3 antenna is right next to the plane of the RFID card but the long side of the RFID card is rotated about 45 degrees relative to the long side of the antenna. If you look here at the first two pictures, where the green wire rectangle is the PM3 antenna you get an idea of the setup.
