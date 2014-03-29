@@ -398,4 +398,4 @@ We suggest you read the following documentation:
 
 * [Proxmark source and firmware upgrading](https://code.google.com/p/proxmark3/wiki/Compiling)    
 * [Proxmark User Manual](https://code.google.com/p/proxmark3/wiki/RunningPM3)    
-* [ntenna Construction Guide](https://code.google.com/p/proxmark3/wiki/Antennas)    
+* [Antenna Construction Guide](https://code.google.com/p/proxmark3/wiki/Antennas)    
