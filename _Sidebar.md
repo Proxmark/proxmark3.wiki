@@ -1,7 +1,7 @@
 # Proxmark Wiki
  * [Home] (wiki)
  * [Getting Started](GettingStarted)
- * *Hardware
+ * *Hardware*
   * [Hardware] (Hardware Description)
  * *Software / firmware*
   * [Linux (Gentoo)](Gentoo Linux)
