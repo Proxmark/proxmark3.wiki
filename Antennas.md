@@ -37,7 +37,7 @@ The antenna forms a LC circuit with proxmark3's C35 capacitor. **This design wor
 
 In the picture below you see a Hirose connector; there are multiple mini-USB cables available on the market, so make sure you buy the correct one. The unit I received has the one showed below but there are units with the other connector too so check your proxmark3 female receptacle before buying it:    
 ![](http://i.imgur.com/fV8xPwc.png)   
-
+Anyway the right one (the one marked with "wrong") should work with both female configuration.
 
 First you have to strip the cable. You can cut of the USB side ; we do not need this part. Make sure the total size of the cable is bigger than 80cm. After cutting the cable you make an incision at 6.5cm and remove the insulation. Do the same to the shielding that is underneath the plastic insulation. You will see 4 wires appear in different colors.    
 ![](http://i.imgur.com/fdu8AAm.jpg)    
