@@ -40,12 +40,10 @@ Once you are satisfied with the acquired trace, the next step is to determine wh
 The plot will be updated :   
 ![](http://i.imgur.com/uKbha5n.png)
 
-
-
 In the example above, it is obvious the tag has a 4096 samples period. One sample period is equal to the carrier period since the Proxmark3 samples at the same rate as the carrier frequency. 1 carrier clock period being 8µs at 125kHz, the complete word is therefore sent in 32ms in the example above.
 
 ### Modulation type
-The next step is to understand how each symbol is transmitted. Zooming in, and looking at the trace — this is where a bit of practice helps — we can isolate a "short" period, which corresponds to 64 samples : if this is right, the whole message is therefore 4096/64=64 bits long, which makes sense.
+The next step is to understand how each symbol is transmitted. Zooming in (keyboard DOWN ARROW), and looking at the trace — this is where a bit of practice helps — we can isolate a "short" period, which corresponds to 64 samples : if this is right, the whole message is therefore 4096/64=64 bits long, which makes sense.
 
 
 
