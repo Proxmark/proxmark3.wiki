@@ -9,7 +9,7 @@
 * [JTAG Recovery Procedure](https://github.com/Proxmark/proxmark3/wiki/Compiling#jtag-recovery-procedure)
 
 ### Before you start
-This document has been created assuming that you have read the relevant getting started guide and configured your development environment accordingly.
+This document has been created assuming that you have read the relevant [GettingStarted guide](https://github.com/Proxmark/proxmark3/wiki/GettingStarted) and configured your development environment accordingly.
 
 For Windows users - Everything in this document is done from the Minimalist GNU terminal window. Start by running "runme.bat".
 
