@@ -51,7 +51,7 @@ Remove the Header bits (9x 1's) and note every 4th bit is a Parity bit
 0 1 1 1| 1|
 1 1 0 0| 0|
 column parity & stop bit
-1 1 1 0| 0|
+1 1 1 0| 0
 </pre>
 Translating the 4-bit codes should result in the following id:
  0x010872E77C
