@@ -6,7 +6,7 @@
   * [Building] (wiki/building)
   * [Antennas] (wiki/antennas)
  * *Software / firmware*
-  * [Compiling] (wiki/compiling and flashing)
+  * [Compiling and flashing] (wiki/compiling)
   * [Linux (Gentoo)](wiki/Gentoo Linux)
   * [Windows](wiki/Windows)
  * *Usage*
