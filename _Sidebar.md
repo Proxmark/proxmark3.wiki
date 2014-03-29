@@ -1,5 +1,5 @@
 # Proxmark Wiki
- * [Wiki] (Home)
+ * [Home] (wiki)
  * [Getting Started](GettingStarted)
  * *Hardware
   * [Hardware] (Hardware Description)
