@@ -1,6 +1,6 @@
 ### Can I build/buy one ?
 
-Some people sell ready-made and tested Proxmark3's, such as http://proxmark3.com/. As these are made from very small production runs, the devices are not cheap, and run in the region of 400€. Actually there is no way to know the size of the actual Proxmark3 'market' and whether resellers do sell a lot of devices or not. Sometimes in the [forum](http://proxmark.org/forum/index.php) a group buy pops up and you can save money. If you are lucky enough you can buy low cost used proxmark3 from ebay.
+Some people sell ready-made and tested Proxmark3's, such as http://proxmark3.com/. As these are made from very small production runs, the devices are not cheap, and run in the region of 400$. Actually there is no way to know the size of the actual Proxmark3 'market' and whether resellers do sell a lot of devices or not. Sometimes in the [forum](http://proxmark.org/forum/index.php) a group buy pops up and you can save money. If you are lucky enough you can buy low cost used proxmark3 from ebay.
 
 You can also try to do everything yourself : all the sources including HW design are Open Source, so you can send gerber files to your favorite online PCB manufacturer & get a quotation. Then you will either need **advanced soldering skills** to solder everything onto the Proxmark3 yourself - remember, we are talking full CMS and narrow pin spacing chips - or send the boards + components to specialized fab houses who will populate them for you. How expensive ? No experience with this.
 
