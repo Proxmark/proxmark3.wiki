@@ -63,7 +63,7 @@ I also made up some antennas using copper tape and a few trimmer caps. This seem
 Either way you’ll probably have to tune the antennas slightly (or tune the PM3 by changing C35/C36), but you should get it to work. The RR antenna has a trimmer cap so that is nice.
 From http://www.proxmark.org/forum/viewtopic.php?id=90 : very good description of how to build a home-made antenna.
 
-Here are some examples:    
+Here are some HF and LF examples:    
 ![](http://i.imgur.com/fXtZXKX.jpg)
 
 ### Antenna and tag orientation
