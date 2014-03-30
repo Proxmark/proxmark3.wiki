@@ -2,7 +2,7 @@
  * [Home] (wiki)
  * [Getting Started](wiki/GettingStarted)
  * *Hardware*
-  * [Hardware] (wiki/Hardware Description)
+  * [Hardware Tech Specs] (wiki/Hardware Description)
   * [Building] (wiki/building)
   * [Antennas] (wiki/antennas)
  * *Software / firmware*
