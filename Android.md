@@ -1,0 +1,20 @@
+### Proxdroid
+* [About proxdroid](https://github.com/Proxmark/proxmark3/wiki/Android#about)
+* [Source and compiled version links](https://github.com/Proxmark/proxmark3/wiki/Android#links)
+
+***
+
+### About
+
+Since r653 and thanks to user/dev _marcv81_ **Proxdroid** - a compiled Android version of the proxmark3 client - is available !   
+Since r774 it was updated to support the new CDC/Serial interface.
+![](http://i.imgur.com/r4Ub9jk.png)
+* Proxdroid doesn't use Android APIs so it should work on every Android version;
+* If your kernel already has required modules and libraies and also permissions to read/write on /dev/ttyACM?, root should not be necessary but it is preferred.
+
+### Links
+
+[Latest proxdroid compiled releases](http://www.proxmark.org/forum/viewtopic.php?id=1750&p=1)  
+[Proxdroid source code and compiling instructions](http://www.proxmark.org/forum/viewtopic.php?pid=8902#p8902)   
+[Old proxdroid repository (supporting the old libusb communication)](https://github.com/marcv81/proxdroid)   
+
