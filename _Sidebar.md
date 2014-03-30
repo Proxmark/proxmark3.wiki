@@ -1,6 +1,6 @@
 # Proxmark Wiki
  * [Home] (wiki)
- * [Getting Started](./GettingStarted)
+ * [Getting Started](wiki/GettingStarted)
  * *Hardware*
   * [Hardware] (wiki/Hardware Description)
   * [Building] (wiki/building)
