@@ -6,7 +6,7 @@
 
 ### About Proxdroid
 
-Since r653 and thanks to user/dev _marcv81_ **Proxdroid** - a compiled Android version of the proxmark3 client - is available !   
+Since r653 and thanks to user/dev _marcv81_ a compiled Android version of the proxmark3 client is available. It's name is **Proxdroid** !
 Since r774 it was updated to support the new CDC/Serial interface.
 ![](http://i.imgur.com/r4Ub9jk.png)
 * Proxdroid is an Android executable with the same functionalities of the Win/Linux versions;
