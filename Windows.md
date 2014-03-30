@@ -110,7 +110,7 @@ lang=EN-US> Launch <b>FLASH NEW Bootrom <i>(uses old flasher exe with -b
 option)</i>.bat</b> that you will find in <b>\win32</b> folder and you will see
 this screen: </span><br>
 <img width=626 height=352 id="Image1"
-src="http://i.imgur.com/Mh6AY5C.png"
+src="http://i.imgur.com/QtczeRE.png"
 ></p>
 
 <p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>3 -</span></b><span
