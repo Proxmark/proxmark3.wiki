@@ -7,6 +7,7 @@
   * [Antennas] (wiki/antennas)
  * *Software / firmware*
   * [Compiling and flashing] (wiki/compiling)
+  * [Android] (wiki/android)
   * [Linux (Gentoo)](wiki/Gentoo Linux)
   * [Windows](wiki/Windows)
  * *Usage*
