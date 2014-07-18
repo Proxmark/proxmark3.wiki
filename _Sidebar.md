@@ -10,6 +10,7 @@
   * [Android] (wiki/android)
   * [Linux (Gentoo)](wiki/Gentoo Linux)
   * [Windows](wiki/Windows)
+  * [OSX] (wiki/OSX)
  * *Usage*
   * [Running the PM3]
   * [Commands Reference Manual] (wiki/commands)
