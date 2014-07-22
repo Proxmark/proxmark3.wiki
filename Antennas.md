@@ -34,22 +34,33 @@ The tune command should return a value of over **20 Volts** for a properly tuned
 #### Roel’s Hirose antenna
 This antenna design uses a standard Hirose mini USB cable to make a neat and cheap High Frequency (HF) antenna for all 13.56MHz modulations (MIFARE, Felica,etc.).
 
-The antenna forms a LC circuit with proxmark3's C35 capacitor. **This design works best when C35 is a 47pF capacitor, but some proxmark3 boards are known to have 100pF capacitors**. If you have a 100pF capacitor, the inductance of L will need to be lower than the antenna of this design creates. The formula for calculating the proper value of L given a known frequency (F) and capacitor value (C) is F=1/(2*pi*sqrt(L*C)).
+The antenna forms a LC circuit with proxmark3's C35 capacitor. 
+ * Proxmark3.com C35 = 47pF
+ * CCC PM3 C35 = 47 pF
+
+**This design works best when C35 is a 47pF capacitor, but some proxmark3 boards are known to have 100pF capacitors**. If you have a 100pF capacitor, the inductance of L will need to be lower than the antenna of this design creates. The formula for calculating the proper value of L given a known frequency (F) and capacitor value (C) is F=1/(2*pi*sqrt(L*C)).
 
 In the picture below you see a Hirose connector; there are multiple mini-USB cables available on the market, so make sure you buy the correct one. The unit I received has the one showed below but there are units with the other connector too so check your proxmark3 female receptacle before buying it:    
 ![](http://i.imgur.com/fV8xPwc.png)   
 Anyway the right one (the one marked with "wrong") should work with both female configuration.
 
-First you have to strip the cable. You can cut of the USB side ; we do not need this part. Make sure the total size of the cable is bigger than 80 cm. After cutting the cable you make an incision at 6.5 cm and remove the insulation. Do the same to the shielding that is underneath the plastic insulation. You will see 4 wires appear in different colors.    
+1. First you have to strip the cable. 
+2. You can cut of the USB side ; we do not need this part. 
+3. Make sure the total size of the cable is **bigger than 80 cm**. 
+4. After cutting the cable you make an incision at **6.5 cm** and remove the insulation. 
+5. Do the same to the shielding that is underneath the plastic insulation. You will see 4 wires appear in different colors.    
 ![](http://i.imgur.com/fdu8AAm.jpg)    
 ![](http://i.imgur.com/VHDVmyH.jpg)![](http://i.imgur.com/WMJpSma.jpg)
-
-We do not need the red and white wire for a HF antenna. Those are for connecting a LF antenna. So cut away the shielding, red and white wire. We have left, the connector and 2 wires, black and green, which are at least 80 cm. Cut the green wire at 19 cm from the connector and strip it a bit. Do the same to the black wire, but use the length 76 cm.    
+6. We do not need the red and white wire for a HF antenna. Those are for connecting a LF antenna. So cut away the shielding, red and white wire. 
+7. We have left, the connector and 2 wires, black and green, which are at least 80 cm. 
+8. Cut the **green wire at 19 cm** from the connector and strip it a bit. 
+9. Cut the **black wire at 76 cm** from the connector and strip it a bit.    
 ![](http://i.imgur.com/8JrtsgN.jpg)
+10. Make an antenna coil by, winding the black cable 3x, then solder the black cable end to the green cable end.     
 
-Make an antenna coil of 3 windings using the green cable. Connect the green cable with the black one and tape them together so they won’t unwind.    
+Plug it into the Proxmark and you should get an antenna with 12V+. 
 
-Plug it into the Proxmark and you will get an antenna with 13V. You can even optimize this value by adjusting the length of the wires. Note that small changes (1 cm) can already have a big impact. If you found out better values than we describe, please drop a note so we update this manual.    
+You can even optimize this value by adjusting the length of the wires. Note that small changes (1 cm) can already have a big impact. If you found out better values than we describe, please drop a note so we update this manual.    
 ![](http://i.imgur.com/ecG6TYr.jpg)
 
 ### Antenna Building tips
