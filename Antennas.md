@@ -49,8 +49,9 @@ Anyway the right one (the one marked with "wrong") should work with both female 
 3. Make sure the total size of the cable is **bigger than 80 cm**. 
 4. After cutting the cable you make an incision at **6.5 cm** and remove the insulation. 
 5. Do the same to the shielding that is underneath the plastic insulation. You will see 4 wires appear in different colors.    
-![](http://i.imgur.com/fdu8AAm.jpg)    
-![](http://i.imgur.com/VHDVmyH.jpg)![](http://i.imgur.com/WMJpSma.jpg)
+![](http://i.imgur.com/fdu8AAm.jpg)   
+![](http://i.imgur.com/WMJpSma.jpg) 
+![](http://i.imgur.com/VHDVmyH.jpg)
 6. We do not need the red and white wire for a HF antenna. Those are for connecting a LF antenna. So cut away the shielding, red and white wire. 
 7. We have left, the connector and 2 wires, black and green, which are at least 80 cm. 
 8. Cut the **green wire at 19 cm** from the connector and strip it a bit. 
