@@ -5,6 +5,7 @@
   * [Technical Specs] (Hardware Description)
   * [Building] (building)
   * [Antennas] (antennas)
+  * [De-Bricking] (Debricking Proxmark3)
  * *Software / firmware*
   * [Compiling and flashing] (compiling)
   * [Android] (android)
