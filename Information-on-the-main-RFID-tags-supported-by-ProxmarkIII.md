@@ -8,6 +8,7 @@ Note the following list can be out of date...
 * Legic
 * Mifare Classic (officials and changeable UID)
 * Mifare Ultralight (officials and changeable UID)
+* Mifare Ultralight C (officials and changeable UID)
 * SRI512
 * SRIX4K (authenticate command not supported)
 * Some EID (Electronic Identification Documents)
@@ -21,7 +22,7 @@ With RAW COMMANDS (pass-through) almost any 13.56 tag using the ISO14443A, 14443
 * HID
 * HiTAG
 * Indala
-* ioProx
+* Kantech ioProx
 * PCF7931 (read functions only)
 * T55xx
 * TI
