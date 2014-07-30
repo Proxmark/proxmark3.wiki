@@ -1,23 +1,23 @@
 # Proxmark Wiki
- * [Home] (wiki)
- * [Getting Started](wiki/GettingStarted)
+ * [Home] ()
+ * [Getting Started](GettingStarted)
  * *Hardware*
-  * [Technical Specs] (wiki/Hardware Description)
-  * [Building] (wiki/building)
-  * [Antennas] (wiki/antennas)
+  * [Technical Specs] (Hardware Description)
+  * [Building] (building)
+  * [Antennas] (antennas)
  * *Software / firmware*
-  * [Compiling and flashing] (wiki/compiling)
-  * [Android] (wiki/android)
-  * [Linux (Gentoo)](wiki/Gentoo Linux)
-  * [Windows](wiki/Windows)
-  * [OSX] (wiki/OSX)
+  * [Compiling and flashing] (compiling)
+  * [Android] (android)
+  * [Linux (Gentoo)](Gentoo Linux)
+  * [Windows](Windows)
+  * [OSX] (OSX)
  * *Usage*
   * [Running the PM3]
-  * [Commands Reference Manual] (wiki/commands)
-  * [Supported Tags] (wiki/Information-on-the-main-RFID-tags-supported-by-ProxmarkIII)
+  * [Commands Reference Manual] (commands)
+  * [Supported Tags] (Information-on-the-main-RFID-tags-supported-by-ProxmarkIII)
   * Low Frequency (125-134kHz)
-    * [LF Tag Operations] (wiki/lf tag operations)
-    * [EM4102 Walk through](wiki/EM4102 1.pm3 Walkthrough)
+    * [LF Tag Operations] (lf tag operations)
+    * [EM4102 Walk through](EM4102 1.pm3 Walkthrough)
   * High Frequency (13.56MHz)
     * HF Tag Operations
   
