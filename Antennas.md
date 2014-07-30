@@ -4,7 +4,8 @@
     * [High frequency antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#high-frequency-antenna)
     * [Low frequency antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#low-frequency-antenna)
 * [Antenna examples](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-examples)
-    * [Roel's Hirose antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#roels-hirose-antenna)
+    * [Roel's HF Hirose antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#roels-HF-hirose-antenna)
+    * [D18c7db's LF Antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#D18c7db's-LF-Antenna)
 * [Antenna building tips](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-building-tips)
 * [Antenna and tag orientation](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-and-tag-orientation)
 * [Where to buy](https://github.com/Proxmark/proxmark3/wiki/Antennas#where-to-buy)
@@ -31,7 +32,7 @@ Low frequency coils should be connected between TP2 and TP5 either on the Hirose
 The tune command should return a value of over **20 Volts** for a properly tuned antenna but it should not exceed 45 Volts; if lower, interaction with LF tags may be incorrect.
 
 ### Antenna examples
-#### Roel’s Hirose antenna
+#### Roel’s HF Hirose antenna
 This antenna design uses a standard Hirose mini USB cable to make a neat and cheap High Frequency (HF) antenna for all 13.56MHz modulations (MIFARE, Felica,etc.).
 
 The antenna forms a LC circuit with proxmark3's C35 capacitor. 
@@ -63,6 +64,20 @@ Plug it into the Proxmark and you should get an antenna with 12V+.
 
 You can even optimize this value by adjusting the length of the wires. Note that small changes (1 cm) can already have a big impact. If you found out better values than we describe, please drop a note so we update this manual.    
 ![](http://i.imgur.com/ecG6TYr.jpg)
+
+####D18c7db's LF Antenna
+Take an old CD case and cut four rectangles out of it by using a ruler and a box cutter. Scour a line on the CD case and bend along it so the CD case snaps along the line, this is similar to cutting glass.
+* Two of the cut rectangles are the size of the proxmark3 PCB **80x50mm** while the other two rectangles are **70x40mm**. 
+* Epoxy the two smaller rectangles together 
+* Then epoxy the resulting block between the larger two rectangles in the approximate centre as in the picture below. This makes up the coil former with a groove approximately 5mm deep and 2mm wide.
+![](http://farm4.static.flickr.com/3273/3056644879_bd14b5a2a5.jpg)
+* The theory for a rectangular multilayer coil 40x70mm with a coil cross-section of 2x1mm comes out with 107 turns so I started with 120 turns as in the picture below
+
+![](http://farm4.static.flickr.com/3220/3056644865_eee5435d0e.jpg)
+
+* Hook it up to a hirose cable by soldering / connecting the two ends to each of the red & white wires
+* The enamelled wire is quite fragile, consider taping the enamelled wire ends, and the hirose cable against the antenna with electrical tape.
+* Hopefully you should have a 38v+ LF antenna
 
 ### Antenna Building tips
 Those various tips were taken from forum posts :
