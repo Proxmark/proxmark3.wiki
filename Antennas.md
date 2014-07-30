@@ -71,11 +71,18 @@ Take an old CD case and cut four rectangles out of it by using a ruler and a box
 * Epoxy the two smaller rectangles together 
 * Then epoxy the resulting block between the larger two rectangles in the approximate centre as in the picture below. This makes up the coil former with a groove approximately 5mm deep and 2mm wide.
 ![](http://farm4.static.flickr.com/3273/3056644879_bd14b5a2a5.jpg)
+* Use 40AWG / 0.125mm enamelled wire to built a coil
 * The theory for a rectangular multilayer coil 40x70mm with a coil cross-section of 2x1mm comes out with 107 turns so I started with 120 turns as in the picture below
 
 ![](http://farm4.static.flickr.com/3220/3056644865_eee5435d0e.jpg)
 
-* Hook it up to a hirose cable by soldering / connecting the two ends to each of the red & white wires
+* REPEAT - Hook it up to a hirose cable by soldering / connecting the two ends to each of the red & white wires
+* Test the antenna with  `hw tune`
+* If the optimal frequency is not between 125 - 134 KHz
+ * un-connect the hirose
+ * remove a single coil
+ * goto repeat...
+ * *note:* I found removing 8-9 coils did the trick
 * The enamelled wire is quite fragile, consider taping the enamelled wire ends, and the hirose cable against the antenna with electrical tape.
 * Hopefully you should have a 38v+ LF antenna
 
