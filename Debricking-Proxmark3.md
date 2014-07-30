@@ -1,4 +1,4 @@
-##Debricking Proxmark3 with a BusPirate==
+##Debricking Proxmark3 with a BusPirate
 
 ###Source
 * http://umeahackerspace.se/2013/03/21/bus-pirate-saves-the-day-proxmark3-jtag-flashing/
