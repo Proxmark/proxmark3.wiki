@@ -42,6 +42,7 @@ Check column "offline" for their availability.
 |`data scale             `|Y       |`<int> -- Set cursor display scale`
 |`data threshold         `|Y       |`<threshold> -- Maximize/minimize every value in the graph window depending on threshold`
 |`data zerocrossings     `|Y       |`Count time between zero-crossings`
+|`data dirthreshold      `|Y       |`<thres up> <thres down> -- Max rising higher up-thres/ Min falling lower down-thres, keep rest as prev.`
 
 
 ### hf
@@ -141,6 +142,9 @@ Check column "offline" for their availability.
 |`hf iclass snoop        `|N       |`Eavesdrop iClass communication`
 |`hf iclass sim          `|N       |`Simulate iClass tag`
 |`hf iclass reader       `|N       |`Read an iClass tag`
+|`hf iclass replay       `|N       |`Read an iClass tag via Reply Attack`
+|`hf iclass dump         `|N       |`Authenticate and Dump iClass tag`
+|`hf iclass write        `|N       |`Authenticate and Write iClass block`
 
 
 ### hf mf
@@ -213,6 +217,7 @@ Check column "offline" for their availability.
 |`lf sim                 `|N       |`[GAP] -- Simulate LF tag from buffer with optional GAP (in microseconds)`
 |`lf simbidir            `|N       |`Simulate LF tag (with bidirectional data transmission between reader and tag)`
 |`lf simman              `|N       |`<Clock> <Bitstream> [GAP] Simulate arbitrary Manchester LF tag`
+|`lf snoop               `|N       |`['l'|'h'|<divisor>] [trigger threshold]-- Snoop LF (l:125khz, h:134khz)`
 |`lf vchdemod            `|Y       |`['clone'] -- Demodulate samples for VeriChip`
 
 
@@ -317,3 +322,5 @@ Check column "offline" for their availability.
 |`script help            `|Y       |`This help`
 |`script list            `|Y       |`List available scripts`
 |`script run             `|Y       |`<name> -- Execute a script`
+
+
