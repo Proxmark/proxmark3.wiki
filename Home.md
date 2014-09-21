@@ -1,4 +1,4 @@
-# Introduction
+# Introduction.
 
 This is the home page of a group of volunteer enthusiasts committed to further enhancing the capabilities of the already awesome Proxmark3, originally developed by Jonathan Westhues and release under the terms of GPL. You are encouraged to [visit his site](http://www.cq.cx/proxmark3.pl) to read his original write up on the build of the proxmark3 as well as take a look at the historical progression from the basic [prox](http://www.cq.cx/prox.pl) to the [markII](http://www.cq.cx/proxmarkii.pl) to the final [proxmark3](http://www.cq.cx/proxmark3.pl). Please bear in mind that any statements on Jonathan's web site relating to the abilities of the board may be little dated now, and the capabilities of the proxmark3 have been (and continue to be) further enhanced, by great enthusiasts, such as [Gerhard de Koning Gans](http://gerhard.dekoninggans.nl/proxmark/software) who added ISO-14443a support and many others who continue to add features in their own time.<br/>
 <br/>
