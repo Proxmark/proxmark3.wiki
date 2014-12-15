@@ -51,7 +51,7 @@ Check out a slightly older revision of the Proxmark project:
  svn checkout   -r 623 http://proxmark3.googlecode.com/svn/trunk pm3-r623
 
 6. Compile the flasher program, inorder to flash the newer bootloader image from the newer repository. 
- cd pm3-r623/client;make.
+ cd pm3-r623/client;make
 
 7. Check out the latest revision of the Proxmark project: 
  git clone https://github.com/Proxmark/proxmark3.git
