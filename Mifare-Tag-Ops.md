@@ -31,7 +31,7 @@ ekeyprn          Print keys from simulator memory
 ```
 **THERE ARE MORE COMMANDS IN LATEST PROXMARK3 EXECUTABLE**  
 
-Short MIFARE HOWTO I have placed here: MIFARE HOWTO
+Short MIFARE HOWTO can be found here: [MIFARE HOW-TO](https://github.com/Proxmark/proxmark3/wiki/Mifare-HowTo)
 
 ### Command set 'hf 14a'
 ####hf 14a list
