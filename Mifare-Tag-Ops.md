@@ -157,7 +157,7 @@ isOk:01 data:e6 84 87 f3 16 88 04 00 46 8e 45 55 4d 70 41 04
 'isOk:01' - the command is executed correctly 'data:...' - block data
 ```
 
-incorrect execution**
+incorrect execution
 
 proxmark3> hf mf rdbl 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff
