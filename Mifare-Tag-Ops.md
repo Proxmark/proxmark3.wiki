@@ -97,22 +97,29 @@ proxmark3> hf 14a snoop
 #db# cancelled_a
 #db# 4 0 4
 #db# 20 af 7f
-proxmark3> hf 14a list
-recorded activity:
- ETU     :rssi: who bytes
----------+----+----+-----------
- +      0:   0: TAG 04  00
- +    920:    :     93  20
- +     64:   0: TAG e6  84  87  f3  16
- +   1792:    :     93  70  e6  84  87  f3  16  5e  35
- +     64:   0: TAG 08  b6  dd
- + 666066:    :     60  04  d1  3d
- +    112:   0: TAG 5c  22  92  7f
- +    977:    :     3b  7c  58  2b  07  32  e7  e9     !crc
- +     65:   0: TAG 76  b5! 82  f7!
- + 713540:    :     d5  c1  1c  d9     !crc
- +     72:   0: TAG 49  12! b4! ee! 88  ed  f5! ae  00  93  f1  20! 39  eb  e5 58! 9f  c8     !crc
- +1639720:    :     7f  7d  5f  07     !crc
+proxmark3> #db# COMMAND FINISHED                 
+proxmark3> #db# maxDataLen=3, Uart.state=0, Uart.len=0                 
+proxmark3> #db# traceLen=2980, Uart.output[0]=00000018                 
+proxmark3> hf list 14a 
+Recorded Activity          
+Start = Start of Start Bit, End = End of last modulation. Src = Source of Transfer          
+iso14443a - All times are in carrier periods (1/13.56Mhz)          
+iClass    - Timings are not as accurate          
+     Start |       End | Src | Data (! denotes parity error)                                   | CRC | Annotation         |          
+-----------|-----------|-----|-----------------------------------------------------------------|-----|--------------------|          
+                                                   |     |           
+   3884140 |   3888908 | Rdr | 50  00  57  cd                                                  |     | HALT          
+   3929324 |   3930316 | Rdr | 52                                                              |     | WUPA          
+   3931568 |   3933936 | Tag | 04  00                                                          |     |           
+   3941468 |   3951996 | Rdr | 93  70  aa  81  0a  1a  3b  ee  da                              |     | ANTICOLL          
+   3953184 |   3956704 | Tag | 08  b6  dd                                                      |     |           
+   4074780 |   4075772 | Rdr | 52                                                              |     | WUPA          
+   4077024 |   4079392 | Tag | 04  00                                                          |     |           
+   4086924 |   4097452 | Rdr | 93  70  aa  81  0a  1a  3b  ee  da                              |     | ANTICOLL          
+   4098640 |   4102160 | Tag | 08  b6  dd                                                      |     |           
+   4186428 |   4191132 | Rdr | 60  00  f5  7b                                                  |     | AUTH-A          
+   4193152 |   4197888 | Tag | 0e  1f  d4  3b                                                  |     |           
+.......      
 ```
 
 ### Command set 'hf mf'
