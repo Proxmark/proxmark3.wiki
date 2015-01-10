@@ -19,8 +19,8 @@ help             This help
 dbg              Set default debug mode
 rdbl             Read MIFARE classic block
 rdsc             Read MIFARE classic sector
-dump1k           Dump MIFARE classic tag to binary file
-restore1k        Restore MIFARE classic binary file to BLANK tag
+dump             Dump MIFARE classic tag to binary file
+restore          Restore MIFARE classic binary file to BLANK tag
 wrbl             Write MIFARE classic block
 chk              Test block up to 8 keys
 mifare           Read parity error messages. param - <used card nonce>
@@ -33,6 +33,8 @@ eload            Load from file emul dump
 esave            Save to file emul dump
 ecfill           Fill simulator memory with help of keys from simulator
 ekeyprn          Print keys from simulator memory
+.....
+**THERE ARE MORE COMMANDS IN NEW PROXMARK3 EXECUTABLE**
 ```
 Short MIFARE HOWTO I have placed here: MIFARE HOWTO
 
