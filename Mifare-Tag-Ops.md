@@ -194,15 +194,16 @@ data:00 00 00 00 00 00 ff 07 80 69 ff ff ff ff ff ff
 
 
 incorrect execution
-```
-proxmark3> hf mf rdsc 0 a ffffffffffff
---sector no:00 key type:00 key:ff ff ff ff ff ff
-#db# Can't select card
-#db# READ SECTOR FINISHED
+```ruby
+--block no:4, key type:A, key:ff ff ff ff ff ff  
+#db# Cmd Error: 04       
+#db# Read block error       
+isOk:00
+Key must include 12 HEX symbols
 
 isOk:00
 ```
-'Can't select card' - text error.
+'Key is not correct' - text error.
 
 'isOk:00' the command is not executed.
 
