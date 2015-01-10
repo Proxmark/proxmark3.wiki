@@ -5,6 +5,17 @@
 ***
 
 ### Introduction
+Commands related to generic ISO 14443 cards can be invoked from the "hf 14a" command subtree.
+<pre>
+proxmark3>  hf 14a
+help             This help          
+list             [Deprecated] List ISO 14443a history          <--- now pm3 uses **hf list 14a** command
+reader           Act like an ISO14443 Type A reader          
+cuids            <n> Collect n>0 ISO14443 Type A UIDs in one go          
+sim              <UID> -- Fake ISO 14443a tag          
+snoop            Eavesdrop ISO 14443 Type A          
+raw              Send raw hex data to tag          
+</pre>
 
 ### Details
 ##### hf list 14a
@@ -16,3 +27,5 @@
 ##### hf 14a sim
 
 ##### hf 14a snoop
+
+##### hf 14a raw
