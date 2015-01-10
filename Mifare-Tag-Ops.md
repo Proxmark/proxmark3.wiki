@@ -40,7 +40,7 @@ ekeyprn          Print keys from simulator memory
 Short MIFARE HOWTO I have placed here: MIFARE HOWTO
 
 ### Command set 'hf 14a'
-#####hf 14a list
+####hf 14a list
 It displays the log of communication between the card and either proxmark or reader in 'hf 14a snoop'
 
 sample:
@@ -69,7 +69,7 @@ recorded activity:
  +      0:    :     40  48  02  fd     !crc
 ```
 
-##### hf 14a reader
+#### hf 14a reader
 It employs anticollision and reads several parameters from the card
 
 sample:
@@ -82,10 +82,10 @@ ATQA : 04 00
 proprietary non-iso14443a card found, RATS not supported
 ```
 
-##### hf 14a sim
+#### hf 14a sim
 Simulator up to end of anticollision state of the card.
 
-##### hf 14a snoop
+#### hf 14a snoop
 It sniffs communication between the card and the reader.
 
 sample of reading card from another reader:
@@ -124,7 +124,7 @@ iClass    - Timings are not as accurate
 ```
 
 ### Command set 'hf mf'
-##### hf mf dbg   
+#### hf mf dbg   
 It sets debug level of commands in "hf mf" menu.
 
 debug levels:
@@ -168,7 +168,7 @@ isOk:00
 
 'isOk:00' - the command is not executed.
 
-##### hf mf rdsc  
+#### hf mf rdsc  
 It reads sector from a mifare card.
 
 `hf mf rdsc <sector number> <key A/B> <key (12 hex symbols)>`
@@ -211,40 +211,40 @@ isOk:00
 
 'isOk:00' the command is not executed.
 
-### hf mf wrbl  
+#### hf mf wrbl  
 It writes block onto mifare card.  
 
-`hf mf wrbl <block number> <key A/B> <key (12 hex symbols)> <block data (32 hex symbols)>`
+`hf mf wrbl <block number> <key A/B> <key (12 hex symbols)> <block data (32 hex symbols)>`  
 
-block number must be between 0x00 and 0xFF
-key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
-key must be 12 hex symbols (8 bytes) (for example: FFFFFFFFFFFF)
-block data must be 32 hex symbols (16 bytes) (for example: FFFFFFFFFFFF)
-Do not try to write into the sector trailers unless you know what you are doing!!!
-It may damage the card!
-correct execution
-```
+* block number must be between 0x00 and 0xFF  
+* key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')  
+* key must be 12 hex symbols (8 bytes) (for example: FFFFFFFFFFFF)  
+* block data must be 32 hex symbols (16 bytes) (for example: FFFFFFFFFFFF)  
+Do not try to write into the sector trailers unless you know what you are doing!!!  
+It may damage the card! 
+ 
+**correct execution**
+```ruby
 proxmark3> hf mf wrbl 4 a ffffffffffff 01010101010101010101010101010101
 --block no:04 key type:00 key:ff ff ff ff ff ff
 --data: 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01
 #db# WRITE BLOCK FINISHED
 isOk:01
 ```
-'isOk:01' - the command is executed correctly.
+'isOk:01' - the command is executed correctly.  
 
 
-After that, I have issued the read command to check:
+After that, I have issued the read command to check:  
 
-```
+```ruby
 proxmark3> hf mf rdbl 4 a ffffffffffff
 --block no:04 key type:00 key:ff ff ff ff ff ff
 #db# READ BLOCK FINISHED
 isOk:01 data:01 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01
 ```
-incorrect execution
+**incorrect execution**  
 
-
-```
+```ruby
 proxmark3> hf mf wrbl 0 a ffffffffffff 01010101010101010101010101010101
 --block no:00 key type:00 key:ff ff ff ff ff ff
 --data: 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01
