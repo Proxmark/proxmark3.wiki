@@ -121,7 +121,7 @@ iClass    - Timings are not as accurate
 ```
 
 ### Command set 'hf mf'
-`hf mf dbg`
+##### hf mf dbg   
 It sets debug level of commands in "hf mf" menu.
 
 debug levels:
