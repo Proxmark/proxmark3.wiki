@@ -58,7 +58,7 @@ proprietary non iso14443-4 card found, RATS not supported
 This essentially does nothing else than hf 14a reader except that it only prints out the card's UID and can do so an arbitrary number of times unattended. This is useful e.g. to analyze the RNG of a card that generates random UIDs. The output is encased in timestamps to indicate the duration of the complete procedure.
 
 Example:
-```ruby
+```javascript
 proxmark3> hf 14a cuids 5
 Collecting 5 UIDs          
 Start: 1345850802          
