@@ -7,4 +7,12 @@
 ### Introduction
 
 ### Details
-##### hf 14 list
+##### hf list 14a
+
+##### hf 14a reader
+
+##### hf 14a cuids
+
+##### hf 14a sim
+
+##### hf 14a snoop
