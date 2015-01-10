@@ -12,7 +12,8 @@ help             This help
 hf list 14a      List ISO 14443a history 
 reader           Act like an ISO14443 Type A reader
 cuids            <n> Collect n>0 ISO14443 Type A UIDs in one go
-sim              <UID> -- Fake ISO 14443a tag
+sim              <
+UID> -- Fake ISO 14443a tag
 snoop            Eavesdrop ISO 14443 Type A
 raw              Send raw hex data to tag
 </pre>
