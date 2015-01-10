@@ -283,36 +283,30 @@ After executing of the attack it tests key. If it found an invalid key it prints
 example of a correct execution:
 
 ```ruby
-proxmark3> hf mf mifare
+proxmark3>  hf mf mifare
 -------------------------------------------------------------------------
-Executing command. It may take up to 30 min.
-Press the key on proxmark3 device to abort proxmark3.
+Executing command. Expected execution time: 25sec on average  :-)
 Press the key on the proxmark3 device to abort both proxmark3 and client.
 -------------------------------------------------------------------------
-.....#db#
- COMMAND mifare FINISHED
-
-
-isOk:01
-
-
-uid(e68487f3) nt(ec49e598) par(2c4c3c24d44c6c4c) ks(0b0f060f0c0f0100)
-
-
+..................
+uid(aa810a1a) nt(5e012841) par(3ce4e41ce41c8c84) ks(0209080903070606) nr(2400000000)
 |diff|{nr}    |ks3|ks3^5|parity         |
 +----+--------+---+-----+---------------+
-| 00 |00000000| b |  e  |0,0,1,1,0,1,0,0|
-| 20 |00000020| f |  a  |0,0,1,1,0,0,1,0|
-| 40 |00000040| 6 |  3  |0,0,1,1,1,1,0,0|
-| 60 |00000060| f |  a  |0,0,1,0,0,1,0,0|
-| 80 |00000080| c |  9  |0,0,1,0,1,0,1,1|
-| a0 |000000a0| f |  a  |0,0,1,1,0,0,1,0|
-| c0 |000000c0| 1 |  4  |0,0,1,1,0,1,1,0|
-| e0 |000000e0| 0 |  5  |0,0,1,1,0,0,1,0|
+| 00 |00000000| 2 |  7  |0,0,1,1,1,1,0,0|
+| 20 |00000020| 9 |  c  |0,0,1,0,0,1,1,1|
+| 40 |00000040| 8 |  d  |0,0,1,0,0,1,1,1|
+| 60 |00000060| 9 |  c  |0,0,1,1,1,0,0,0|
+| 80 |00000080| 3 |  6  |0,0,1,0,0,1,1,1|
+| a0 |000000a0| 7 |  2  |0,0,1,1,1,0,0,0|
+| c0 |000000c0| 6 |  3  |0,0,1,1,0,0,0,1|
+| e0 |000000e0| 6 |  3  |0,0,1,0,0,0,0,1|
+key_count:1
 ------------------------------------------------------------------
-Key found:63590b680000
-
-Found invalid key. ( Nt=ec49e598
+Key found:ffffffffffff 
+Found valid key:ffffffffffff   
+```
+If it founds an **invalid key** (for example ec49e598), run this:
+```ruby
 proxmark3> hf mf mifare ec49e598
 -------------------------------------------------------------------------
 Executing command. It may take up to 30 min.
