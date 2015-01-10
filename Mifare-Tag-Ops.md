@@ -167,7 +167,7 @@ isOk:00
 
 'isOk:00' - the command is not executed.
 
-### hf mf rdsc  
+##### hf mf rdsc  
 It reads sector from a mifare card.
 
 `hf mf rdsc <sector number> <key A/B> <key (12 hex symbols)>`
