@@ -6,6 +6,7 @@
 
 ### Introduction
 Commands related to generic ISO 14443 cards can be invoked from the "hf 14a" command subtree.  
+<pre>
 `proxmark3>  hf 14a`  
 `help             This help    `  
 `hf list 14a      List ISO 14443a history    `  
@@ -14,6 +15,7 @@ Commands related to generic ISO 14443 cards can be invoked from the "hf 14a" com
 `sim              <UID> -- Fake ISO 14443a tag          `  
 `snoop            Eavesdrop ISO 14443 Type A          `  
 `raw              Send raw hex data to tag        `    
+</pre>
 
 ### Details
 ##### hf list 14a
