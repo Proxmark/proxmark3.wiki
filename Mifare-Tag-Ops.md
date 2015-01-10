@@ -32,7 +32,7 @@ ekeyprn          Print keys from simulator memory
 Short MIFARE HOWTO can be found here: [MIFARE HOW-TO](https://github.com/Proxmark/proxmark3/wiki/Mifare-HowTo) 
  
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////  
-**THERE ARE MORE COMMANDS IN THE LATEST PROXMARK3 EXECUTABLE WHICH ARE NOT DESCRIBED HERE** : they are mainly used to interact with Chinese Changeable UID Mifare cards and with Mifare Ultralight/C cards  
+**THERE ARE MORE COMMANDS IN THE LATEST PROXMARK3 EXECUTABLE WHICH ARE NOT DESCRIBED HERE**: they are mainly used to interact with Chinese Changeable UID Mifare cards and with Mifare Ultralight/C cards  
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////  
 
 ### Command set 'hf 14a'
