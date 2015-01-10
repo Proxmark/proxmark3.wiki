@@ -92,7 +92,7 @@ sample of reading card from another reader:
 * authenticate sector 1 with key A and key ffffffffffff
 * read block 4 (<09090909090909090909090909090909>)
 * halt
-```
+```ruby
 proxmark3> hf 14a snoop
 #db# cancelled_a
 #db# 4 0 4
