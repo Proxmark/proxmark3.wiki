@@ -58,7 +58,7 @@ proprietary non iso14443-4 card found, RATS not supported
 This essentially does nothing else than hf 14a reader except that it only prints out the card's UID and can do so an arbitrary number of times unattended. This is useful e.g. to analyze the RNG of a card that generates random UIDs. The output is encased in timestamps to indicate the duration of the complete procedure.
 
 Example:
-```javascript
+```ruby
 proxmark3> hf 14a cuids 5
 Collecting 5 UIDs          
 Start: 1345850802          
@@ -77,3 +77,13 @@ With this the Proxmark can emulate an ISO 14443 compliant RFID card. _No more in
 In this mode the Proxmark will log all traffic between RFID readers and devices in range until the hardware button is pressed. The logged traffic can then be printed with hf 14a list.
 
 ##### hf 14a raw
+This option allows to send standard ISO14443A or non-standard ISO14443A commands to a ISO14443A compatible tags. This command supports crc auto-calculation and also partial byte sending (useful in case of proprietary commands as happens with mifare of mifare-chinese-changeable-UID tags which uses some 7bits commands).
+
+Example:
+``` ruby
+proxmark3> hf 14a raw  -c  -s  3000
+received 4 octets          
+9E F5 69 0B           
+received 1 octets          
+04     
+``` 
