@@ -7,7 +7,7 @@
 ### Introduction
 Commands related to generic ISO 14443 cards can be invoked from the "hf 14a" command subtree.  
 
-'''
+```ruby
 proxmark3>  hf 14a
 help             This help
 hf list 14a      List ISO 14443a history 
@@ -16,12 +16,13 @@ cuids            <n> Collect n>0 ISO14443 Type A UIDs in one go
 sim              <UID> -- Fake ISO 14443a tag
 snoop            Eavesdrop ISO 14443 Type A
 raw              Send raw hex data to tag
-'''
+```
 
 ### Details
 ##### hf list 14a
 This command lists all logged ISO 14443 Type A messages from either a previous communication between the Proxmark and a card or from a previous **hf 14a snoop** operation.
-<pre>
+
+```
 proxmark3> hf list 14a 
 Recorded Activity          
 Start = Start of Start Bit, End = End of last modulation. Src = Source of Transfer          
@@ -37,7 +38,8 @@ iClass    - Timings are not as accurate
      30260 |     33780 | Tag | 08  b6  dd                                                      |     |           
     419456 |    424224 | Rdr | e0  80  31  73                                                  |     | RATS          
     425396 |    426036 | Tag | 04                                                              |     |           
-</pre>
+```
+
 ##### hf 14a reader
 
 ##### hf 14a cuids
