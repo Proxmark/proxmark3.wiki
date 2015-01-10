@@ -116,7 +116,7 @@ recorded activity:
 ```
 
 ### Command set 'hf mf'
-hf mf dbg
+`hf mf dbg`
 It sets debug level of commands in "hf mf" menu.
 
 debug levels:
@@ -127,10 +127,10 @@ debug levels:
 4 - extended debug mode
 Level 1 or 0 is recommended. With advanced debugging, some commands may work abnormally (because of the time required to print debug message).
 
-hf mf rdbl
+`hf mf rdbl`
 It reads block from a mifare card.
 
-hf mf rdbl <block number> <key A/B> <key (12 hex symbols)>
+`hf mf rdbl <block number> <key A/B> <key (12 hex symbols)>`
 
 block number must be between 0x00 and 0xFF
 key must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
@@ -138,26 +138,30 @@ key must be 12 hex symbols (for example: FFFFFFFFFFFF)
 Command to read block 0 from mifare card with authentication params: key A, key FFFFFFFFFFFF:
 
 correct execution
+```
 proxmark3> hf mf rdbl 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff
 #db# READ BLOCK FINISHED
 isOk:01 data:e6 84 87 f3 16 88 04 00 46 8e 45 55 4d 70 41 04
+```
 'isOk:01' - the command is executed correctly 'data:...' - block data
 
 incorrect execution
+```
 proxmark3> hf mf rdbl 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff
 #db# Can't select card
 #db# READ BLOCK FINISHED
 isOk:00
+```
 'Can't select card' - text error.
 
 'isOk:00' - the command is not executed.
 
-hf mf rdsc
+`hf mf rdsc`
 It reads sector from a mifare card.
 
-hf mf rdsc <sector number> <key A/B> <key (12 hex symbols)>
+`hf mf rdsc <sector number> <key A/B> <key (12 hex symbols)>`
 
 sector number must be between 0x00 and 0x3F
 key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
@@ -165,6 +169,7 @@ key must be 12 hex symbols (for example: FFFFFFFFFFFF)
 Command to read sector 0 from mifare card with authentication params: key A, key FFFFFFFFFFFF:
 
 correct execution
+```
 proxmark3> hf mf rdsc 0 a ffffffffffff
 --sector no:00 key type:00 key:ff ff ff ff ff ff
 #db# READ SECTOR FINISHED
@@ -175,25 +180,30 @@ data:02 02 02 02 02 02 02 02 02 02 02 02 02 02 02 02
 
 data:00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 data:00 00 00 00 00 00 ff 07 80 69 ff ff ff ff ff ff
+```
+
 'isOk:01' - the command is executed correctly.
 
 'data:...' - sector data. blocks 0-4 of sector.
 
+
 incorrect execution
+```
 proxmark3> hf mf rdsc 0 a ffffffffffff
 --sector no:00 key type:00 key:ff ff ff ff ff ff
 #db# Can't select card
 #db# READ SECTOR FINISHED
 
 isOk:00
+```
 'Can't select card' - text error.
 
 'isOk:00' the command is not executed.
 
-hf mf wrbl
+`hf mf wrbl`
 It writes block onto mifare card.
 
-hf mf wrbl <block number> <key A/B> <key (12 hex symbols)> <block data (32 hex symbols)>
+`hf mf wrbl <block number> <key A/B> <key (12 hex symbols)> <block data (32 hex symbols)>`
 
 block number must be between 0x00 and 0xFF
 key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
@@ -202,50 +212,63 @@ block data must be 32 hex symbols (16 bytes) (for example: FFFFFFFFFFFF)
 Do not try to write into the sector trailers unless you know what you are doing!!!
 It may damage the card!
 correct execution
+```
 proxmark3> hf mf wrbl 4 a ffffffffffff 01010101010101010101010101010101
 --block no:04 key type:00 key:ff ff ff ff ff ff
 --data: 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01
 #db# WRITE BLOCK FINISHED
 isOk:01
+```
 'isOk:01' - the command is executed correctly.
+
 
 After that, I have issued the read command to check:
 
+```
 proxmark3> hf mf rdbl 4 a ffffffffffff
 --block no:04 key type:00 key:ff ff ff ff ff ff
 #db# READ BLOCK FINISHED
 isOk:01 data:01 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01
+```
 incorrect execution
+
+
+```
 proxmark3> hf mf wrbl 0 a ffffffffffff 01010101010101010101010101010101
 --block no:00 key type:00 key:ff ff ff ff ff ff
 --data: 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01 01
 #db# Can't select card
 #db# WRITE BLOCK FINISHED
 isOk:00
+```
 'Can't select card' - text error.
 
 'isOk:00' the command is not executed.
 
-hf mf chk
+
+`hf mf chk`
 It checks several keys (up to 8) in specific card sector.
 
-hf mf chk <block number> <key A/B> [<key (12 hex symbols)>]
+`hf mf chk <block number> <key A/B> [<key (12 hex symbols)>]`
 
 block number must be between 0x00 and 0xFF
 key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
 key must be 12 hex symbols (8 bytes) (for example: FFFFFFFFFFFF)
 sample:
+```
  proxmark3> hf mf chk 0 A FFFFFFFFFFFF a0a1a2a3a4a5 b0b1b2b3b4b5
 --block no:00 key type:00 key count:3
 isOk:01 valid key:ffffffffffff
+```
 'isOk:01' - the command is executed correctly.
+
 
 'valid key' - the correct key
 
-hf mf mifare
+`hf mf mifare`
 It implements mifare "darkside" attack.
 
-hf mf mifare [wrong Nt]
+`hf mf mifare [wrong Nt]`
 
 wrong Nt - it dont use this Nt to collect statistical information.
 It is recommended that if 'hf mf mifare' found wrong key then run hf mf mifare <Nt>, where Nt - from previous run of the command.
@@ -254,6 +277,7 @@ After executing of the attack it tests key. If it found an invalid key it prints
 
 example of a correct execution:
 
+```
 proxmark3> hf mf mifare
 -------------------------------------------------------------------------
 Executing command. It may take up to 30 min.
@@ -284,6 +308,10 @@ uid(e68487f3) nt(ec49e598) par(2c4c3c24d44c6c4c) ks(0b0f060f0c0f0100)
 Key found:63590b680000
 
 Found invalid key. ( Nt=ec49e598
+```
+
+
+```
 proxmark3> hf mf mifare ec49e598
 -------------------------------------------------------------------------
 Executing command. It may take up to 30 min.
@@ -313,9 +341,11 @@ uid(e68487f3) nt(d993ca31) par(2c4ce424d44c6c84) ks(0b0f0e0f0c0f0108)
 Key found:ffffffffffff
 
 Found valid key:ffffffffffff
-Result is ok).
+```
+Result is ok.
 
-hf mf nested
+
+`hf mf nested`
 It implements mifare "nested authentication" attack. It needs to know at least one sector key to use it.
 
 There are 2 main modes:
@@ -336,7 +366,7 @@ target block number must be between 0x00 and 0xFF
 target key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
 t - transfer keys into emulator memory. Fills the emulator memory with extracted keys.
 Example of one sector attack:
-
+```
 proxmark3> hf mf nested o 0 a ffffffffffff 4 a
 --block no:00 key type:00 key:ff ff ff ff ff ff  etrans:0
 --target block no:04 target key type:00
@@ -368,8 +398,10 @@ cnt=13 key= e1 ed f0 2b fb 4a
 cnt=14 key= c7 e1 f0 2b f1 ea
 cnt=15 key= ab 80 f0 2b c5 ec
 Found valid key:ffffffffffff
-Example of all sectors attack:
+```
 
+Example of all sectors attack:
+```
 proxmark3> hf mf nested 1 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff  etrans:0
 Block shift=0
@@ -396,32 +428,36 @@ Iterations count: 0
 |014|  ffffffffffff  | 1 |  ffffffffffff  | 1 |
 |015|  ffffffffffff  | 1 |  ffffffffffff  | 1 |
 |---|----------------|---|----------------|---|
-hf mf sim
+```
+
+`hf mf sim`
 It simulates MIFARE classic tag. Tag contents is stored into the emulator memory and can be read and written by the following commands.
 
-hf mf sim <UID 8 hex digits>
+`hf mf sim <UID 8 hex digits>`
 
 4 byte UID if specified - replaces UID that is stored into the emulator memory. However, the replacement doesn't get loaded into the memory.
-hf mf eclr
+`hf mf eclr`
 It fills the memory of emulator of a blank MIFARE 1K card with default (0xFFFFFFFFFFFF) keys.
 
-hf mf eget
+`hf mf eget`
 It gets blocks from the card emulator dump.
 
-hf mf eget <block number>
+`hf mf eget <block number>`
 
 block number must be between 0x00 and 0x63
 Example of use:
-
+```
 proxmark3> hf mf eget 0
 
 data[0]:e6 84 87 f3 16 88 04 00 46 8e 45 55 4d 70 41 04
 data[1]:00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 data[2]:00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-hf mf eset
+```
+
+`hf mf eset`
 It sets block in the card emulator dump.
 
-hf mf eset <block number> <block data (32 hex symbols)>
+`hf mf eset <block number> <block data (32 hex symbols)>`
 
 block number must be between 0x00 and 0x63
 block data - '000102030405060708090a0b0c0d0e0f'
@@ -429,34 +465,37 @@ Example of use:
 
 proxmark3> hf mf eset 1 000102030405060708090a0b0c0d0e0f
 Just to make sure:
-
+```
 proxmark3> hf mf eget 0
 
 data[0]:e6 84 87 f3 16 88 04 00 46 8e 45 55 4d 70 41 04
 data[1]:00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
 data[2]:00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-hf mf eload
+```
+
+`hf mf eload`
+
 It loads dump to the card emulator memory.
 
-hf mf eload <file name>
+`hf mf eload <file name>`
 
 file name without '.eml' extension.
-hf mf esave
+`hf mf esave`
 It saves dump from the card emulator memory.
 
-hf mf esave <file name>
+`hf mf esave <file name>`
 
 file name without '.eml' extension. If the file name is empty, the file name will be
 the first 7 bytes in hex from emulator memory. (UID location).
-hf mf ecfill
+`hf mf ecfill`
 It fills the memory of MIFARE card emulator. It uses keys from the emulator memory (to view the keys: 'hf mf ekeyprn')
 
 hf mf efill <key A/B>
 
 key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
-hf mf ekeyprn
+`hf mf ekeyprn`
 It prints keys from the emulator memory (MIFARE classic 1K).
-
+```
 proxmark3> hf mf ekeyprn
 |---|----------------|----------------|
 |sec|key A           |key B           |
@@ -478,3 +517,4 @@ proxmark3> hf mf ekeyprn
 |014|  f0f0f0f0f0f0  |  f0f0f0f0f0f0  |
 |015|  f0f0f0f0f0f0  |  f0f0f0f0f0f0  |
 |---|----------------|----------------|
+```
