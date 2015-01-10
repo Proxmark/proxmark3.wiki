@@ -126,10 +126,11 @@ It sets debug level of commands in "hf mf" menu.
 
 debug levels:
 
-0 - no debug messages
-1 - error messages
-2 - all messages
-4 - extended debug mode
+0 - no debug messages  
+1 - error messages  
+2 - all messages  
+4 - extended debug mode  
+ 
 Level 1 or 0 is recommended. With advanced debugging, some commands may work abnormally (because of the time required to print debug message).
 
 `hf mf rdbl`
