@@ -319,10 +319,6 @@ uid(e68487f3) nt(ec49e598) par(2c4c3c24d44c6c4c) ks(0b0f060f0c0f0100)
 Key found:63590b680000
 
 Found invalid key. ( Nt=ec49e598
-```
-
-
-```
 proxmark3> hf mf mifare ec49e598
 -------------------------------------------------------------------------
 Executing command. It may take up to 30 min.
