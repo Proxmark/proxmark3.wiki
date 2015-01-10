@@ -145,10 +145,9 @@ It reads block from a mifare card.
 * key must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')  
 * key must be 12 hex symbols (for example: FFFFFFFFFFFF)  
 Command to read block 0 from mifare card with authentication params: key A, key FFFFFFFFFFFF:
+
+**correct execution**
 ```ruby
-
-correct execution
-
 proxmark3> hf mf rdbl 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff
 #db# READ BLOCK FINISHED
@@ -157,8 +156,8 @@ isOk:01 data:e6 84 87 f3 16 88 04 00 46 8e 45 55 4d 70 41 04
 'isOk:01' - the command is executed correctly 'data:...' - block data
 ```
 
-incorrect execution
-
+**incorrect execution**
+```ruby
 proxmark3> hf mf rdbl 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff
 #db# Can't select card
