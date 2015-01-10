@@ -29,7 +29,7 @@ ecfill           Fill simulator memory with help of keys from simulator
 ekeyprn          Print keys from simulator memory
 .....
 ```
-**THERE ARE MORE COMMANDS IN LATEST PROXMARK3 EXECUTABLE NOT DESCRIBE HERE**  
+**THERE ARE MORE COMMANDS IN THE LATEST PROXMARK3 EXECUTABLE WHICH ARE NOT DESCRIBED HERE**  
 
 Short MIFARE HOWTO can be found here: [MIFARE HOW-TO](https://github.com/Proxmark/proxmark3/wiki/Mifare-HowTo)
 
