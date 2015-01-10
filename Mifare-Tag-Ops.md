@@ -257,16 +257,16 @@ isOk:00
 'isOk:00' the command is not executed.
 
 
-`hf mf chk`
-It checks several keys (up to 8) in specific card sector.
+####hf mf chk  
+It checks several keys (up to 8) in specific card sector.  
 
 `hf mf chk <block number> <key A/B> [<key (12 hex symbols)>]`
 
-block number must be between 0x00 and 0xFF
-key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
-key must be 12 hex symbols (8 bytes) (for example: FFFFFFFFFFFF)
-sample:
-```
+* block number must be between 0x00 and 0xFF  
+* key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')  
+* key must be 12 hex symbols (8 bytes) (for example: FFFFFFFFFFFF)  
+sample:  
+```ruby
  proxmark3> hf mf chk 0 A FFFFFFFFFFFF a0a1a2a3a4a5 b0b1b2b3b4b5
 --block no:00 key type:00 key count:3
 isOk:01 valid key:ffffffffffff
@@ -276,19 +276,19 @@ isOk:01 valid key:ffffffffffff
 
 'valid key' - the correct key
 
-`hf mf mifare`
-It implements mifare "darkside" attack.
+#### hf mf mifare  
+It implements mifare "darkside" attack.  
 
 `hf mf mifare [wrong Nt]`
 
-wrong Nt - it dont use this Nt to collect statistical information.
+* wrong Nt - it dont use this Nt to collect statistical information.  
 It is recommended that if 'hf mf mifare' found wrong key then run hf mf mifare <Nt>, where Nt - from previous run of the command.
 
 After executing of the attack it tests key. If it found an invalid key it prints "Found invalid key. ( Nt=XXXXXXXX".
 
 example of a correct execution:
 
-```
+```ruby
 proxmark3> hf mf mifare
 -------------------------------------------------------------------------
 Executing command. It may take up to 30 min.
@@ -356,28 +356,28 @@ Found valid key:ffffffffffff
 Result is ok.
 
 
-`hf mf nested`
+#### hf mf nested  
 It implements mifare "nested authentication" attack. It needs to know at least one sector key to use it.
 
 There are 2 main modes:
 
-all sectors attack.
+* all sectors attack.  
 Firstly it tries public keys for all sector, then makes nested attack and then tests the keys. It makes up to 10 attempts to attack one sector. You can cpecify a block number and it calculates offset from the beginning of the sector (block shift) and attacks all the rest sectors with this offset. hf mf nested <card memory> <block number> <key A/B> <key (12 hex symbols)> [t]
 
-one sector attack. It attacks only one sector. It intends to use for testing if card can be broken via this attack.
+* one sector attack. It attacks only one sector. It intends to use for testing if card can be broken via this attack.  
 hf mf nested o <block number> <key A/B> <key (12 hex symbols)> <target block number> <target key A/B> [t]
 
 Where:
 
-Card memory: 0 - MINI(320 bytes), 1 - 1K, 2 - 2K, 4 - 4K, <other> - 1K
-block number must be between 0x00 and 0xFF
-key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
-key must be 12 hex symbols (8 bytes) (for example: FFFFFFFFFFFF)
-target block number must be between 0x00 and 0xFF
-target key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
-t - transfer keys into emulator memory. Fills the emulator memory with extracted keys.
+* Card memory: 0 - MINI(320 bytes), 1 - 1K, 2 - 2K, 4 - 4K, <other> - 1K  
+* block number must be between 0x00 and 0xFF  
+* key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')  
+* key must be 12 hex symbols (8 bytes) (for example: FFFFFFFFFFFF)  
+* target block number must be between 0x00 and 0xFF  
+* target key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')  
+* t - transfer keys into emulator memory. Fills the emulator memory with extracted keys.  
 Example of one sector attack:
-```
+```ruby
 proxmark3> hf mf nested o 0 a ffffffffffff 4 a
 --block no:00 key type:00 key:ff ff ff ff ff ff  etrans:0
 --target block no:04 target key type:00
@@ -411,8 +411,8 @@ cnt=15 key= ab 80 f0 2b c5 ec
 Found valid key:ffffffffffff
 ```
 
-Example of all sectors attack:
-```
+Example of all sectors attack:  
+```ruby
 proxmark3> hf mf nested 1 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff  etrans:0
 Block shift=0
@@ -441,23 +441,24 @@ Iterations count: 0
 |---|----------------|---|----------------|---|
 ```
 
-`hf mf sim`
+#### hf mf sim  
 It simulates MIFARE classic tag. Tag contents is stored into the emulator memory and can be read and written by the following commands.
 
 `hf mf sim <UID 8 hex digits>`
 
-4 byte UID if specified - replaces UID that is stored into the emulator memory. However, the replacement doesn't get loaded into the memory.
-`hf mf eclr`
+* 4 byte UID if specified - replaces UID that is stored into the emulator memory. However, the replacement doesn't get loaded into the memory.  
+
+#### hf mf eclr  
 It fills the memory of emulator of a blank MIFARE 1K card with default (0xFFFFFFFFFFFF) keys.
 
-`hf mf eget`
+#### hf mf eget  
 It gets blocks from the card emulator dump.
 
 `hf mf eget <block number>`
 
-block number must be between 0x00 and 0x63
+* block number must be between 0x00 and 0x63  
 Example of use:
-```
+```ruby
 proxmark3> hf mf eget 0
 
 data[0]:e6 84 87 f3 16 88 04 00 46 8e 45 55 4d 70 41 04
