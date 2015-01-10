@@ -88,7 +88,7 @@ It sniffs communication between the card and the reader.
 sample of reading card from another reader:
 
 * anticollision
-* select
+* select [WUPA]
 * authenticate sector 1 with key A and key ffffffffffff
 * read block 4 (<09090909090909090909090909090909>)
 * halt
@@ -108,17 +108,16 @@ iClass    - Timings are not as accurate
      Start |       End | Src | Data (! denotes parity error)                                   | CRC | Annotation         |          
 -----------|-----------|-----|-----------------------------------------------------------------|-----|--------------------|          
                                                    |     |           
-   3884140 |   3888908 | Rdr | 50  00  57  cd                                                  |     | HALT          
-   3929324 |   3930316 | Rdr | 52                                                              |     | WUPA          
-   3931568 |   3933936 | Tag | 04  00                                                          |     |           
-   3941468 |   3951996 | Rdr | 93  70  aa  81  0a  1a  3b  ee  da                              |     | ANTICOLL          
-   3953184 |   3956704 | Tag | 08  b6  dd                                                      |     |           
-   4074780 |   4075772 | Rdr | 52                                                              |     | WUPA          
    4077024 |   4079392 | Tag | 04  00                                                          |     |           
-   4086924 |   4097452 | Rdr | 93  70  aa  81  0a  1a  3b  ee  da                              |     | ANTICOLL          
-   4098640 |   4102160 | Tag | 08  b6  dd                                                      |     |           
-   4186428 |   4191132 | Rdr | 60  00  f5  7b                                                  |     | AUTH-A          
-   4193152 |   4197888 | Tag | 0e  1f  d4  3b                                                  |     |           
+   4086924 |   4097452 | Rdr | 93  20                                                          |     | ANTICOLL          
+   4098640 |   4102160 | Tag | e6  84  87  f3  16                                              |     |           
+   4186428 |   4191132 | Rdr | 93  70  e6  84  87  f3  16  5e  35                              |     | ANTICOLL  
+   4193152 |   4197888 | Tag | 5c  22  92  7f                                                  |     |        
+   4193152 |   4197888 | Rdr | 60  04  d1  3d                                                  |     | AUTH-A         
+   4193152 |   4197888 | Tag | 5c  22  92  7f                                                  |     |          
+   4193152 |   4197888 | Rdr | 3b  7c  58  2b  07  32  e7  e9                                  |     |          
+   4193152 |   4197888 | Tag | 76  b5! 82  f7!                                                 |     |          
+   4193152 |   4197888 | Rdr | d5  c1  1c  d9     !crc                                         |     |           
 .......      
 ```
 
