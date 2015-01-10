@@ -466,18 +466,18 @@ data[1]:00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 data[2]:00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 ```
 
-`hf mf eset`
-It sets block in the card emulator dump.
+#### hf mf eset  
+It sets block in the card emulator dump.  
 
 `hf mf eset <block number> <block data (32 hex symbols)>`
 
-block number must be between 0x00 and 0x63
-block data - '000102030405060708090a0b0c0d0e0f'
+* block number must be between 0x00 and 0x63  
+* block data - '000102030405060708090a0b0c0d0e0f'  
 Example of use:
 
-proxmark3> hf mf eset 1 000102030405060708090a0b0c0d0e0f
+`proxmark3> hf mf eset 1 000102030405060708090a0b0c0d0e0f`
 Just to make sure:
-```
+```ruby
 proxmark3> hf mf eget 0
 
 data[0]:e6 84 87 f3 16 88 04 00 46 8e 45 55 4d 70 41 04
@@ -485,29 +485,31 @@ data[1]:00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
 data[2]:00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 ```
 
-`hf mf eload`
+#### hf mf eload  
 
 It loads dump to the card emulator memory.
 
 `hf mf eload <file name>`
 
-file name without '.eml' extension.
-`hf mf esave`
-It saves dump from the card emulator memory.
+* file name without '.eml' extension.  
+
+#### hf mf esave  
+It saves dump from the card emulator memory.  
 
 `hf mf esave <file name>`
 
-file name without '.eml' extension. If the file name is empty, the file name will be
-the first 7 bytes in hex from emulator memory. (UID location).
-`hf mf ecfill`
+* file name without '.eml' extension. If the file name is empty, the file name will be the first 7 bytes in hex from emulator memory. (UID location).  
+
+#### hf mf ecfill  
 It fills the memory of MIFARE card emulator. It uses keys from the emulator memory (to view the keys: 'hf mf ekeyprn')
 
-hf mf efill <key A/B>
+`hf mf efill <key A/B>`
 
-key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
-`hf mf ekeyprn`
+* key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')  
+
+#### hf mf ekeyprn  
 It prints keys from the emulator memory (MIFARE classic 1K).
-```
+```ruby
 proxmark3> hf mf ekeyprn
 |---|----------------|----------------|
 |sec|key A           |key B           |
