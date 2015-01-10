@@ -35,7 +35,7 @@ ecfill           Fill simulator memory with help of keys from simulator
 ekeyprn          Print keys from simulator memory
 .....
 ```
-**THERE ARE MORE COMMANDS IN NEW PROXMARK3 EXECUTABLE**  
+**THERE ARE MORE COMMANDS IN LATEST PROXMARK3 EXECUTABLE**  
 
 Short MIFARE HOWTO I have placed here: MIFARE HOWTO
 
@@ -167,18 +167,18 @@ isOk:00
 
 'isOk:00' - the command is not executed.
 
-`hf mf rdsc`
+### hf mf rdsc  
 It reads sector from a mifare card.
 
 `hf mf rdsc <sector number> <key A/B> <key (12 hex symbols)>`
 
-sector number must be between 0x00 and 0x3F
-key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')
-key must be 12 hex symbols (for example: FFFFFFFFFFFF)
+* sector number must be between 0x00 and 0x3F  
+* key must be 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')  
+* key must be 12 hex symbols (for example: FFFFFFFFFFFF)  
 Command to read sector 0 from mifare card with authentication params: key A, key FFFFFFFFFFFF:
 
-correct execution
-```
+**correct execution**
+```ruby
 proxmark3> hf mf rdsc 0 a ffffffffffff
 --sector no:00 key type:00 key:ff ff ff ff ff ff
 #db# READ SECTOR FINISHED
@@ -196,7 +196,7 @@ data:00 00 00 00 00 00 ff 07 80 69 ff ff ff ff ff ff
 'data:...' - sector data. blocks 0-4 of sector.
 
 
-incorrect execution
+**incorrect execution**
 ```ruby
 --block no:4, key type:A, key:ff ff ff ff ff ff  
 #db# Cmd Error: 04       
@@ -210,8 +210,8 @@ isOk:00
 
 'isOk:00' the command is not executed.
 
-`hf mf wrbl`
-It writes block onto mifare card.
+### hf mf wrbl  
+It writes block onto mifare card.  
 
 `hf mf wrbl <block number> <key A/B> <key (12 hex symbols)> <block data (32 hex symbols)>`
 
