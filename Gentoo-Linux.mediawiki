@@ -26,8 +26,6 @@ Jump to Driver Installation.
 ==Reflashing Proxmark3==
 Check out the latest revision of the Proxmark project: 
  git clone https://github.com/Proxmark/proxmark3.git
-Check out an older svn revision of the Proxmark project:
- svn checkout    -r 623 http://proxmark3.googlecode.com/svn/trunk pm3 
 Get devkitARM release 41 from SourceForge (choose either the 64/32 –bit depending on your architecture, it is assumed you know how to check and recognize your architecture):
 * (64-bit) http://sourceforge.net/projects/devkitpro/files/devkitARM/devkitARM_r41-x86_64-linux.tar.bz2/download
 *(32-bit) http://sourceforge.net/projects/devkitpro/files/devkitARM/devkitARM_r41-i686-linux.tar.bz2/download
@@ -41,10 +39,13 @@ Add the appropriate environment variable:
  export    PATH = ${PATH}:/opt/devkitpro/devkitARM/bin/
 Add the environment variable to your profile: 
 <pre>echo    'PATH = ${PATH}:/opt/devkitpro/devkitARM/bin/ ' >> ~/.bashrc</pre>
-Enter the newer proxmark repository (proxmark3) and issue the “make” command; To compile the bootrom, OS and software
+Enter the newer proxmark repository (proxmark3) and issue the “make” command; To compile the bootrom, OS and software.
 Use the older version of the flasher to update the proxmark:
- /path/to/old/flasher -b bootrom/obj/bootrom.elf
- /path/to/old/flasher armsrc/obj/fullimage.elf 
+ cd client/hid-flasher
+ make
+ ./flasher -b ../../bootrom/obj/bootrom.elf
+ ./flasher ../../armsrc/obj/fullimage.elf 
+ cd ../..
 You can now skip forward to DRIVER INSTALLATION!
 ==Driver Installation==
 Get devkitARM release 41 from SourceForge (choose either the 64/32 –bit depending on your architecture, it is assumed you know how to check and recognize your architecture):
