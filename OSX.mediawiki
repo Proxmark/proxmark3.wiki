@@ -1,110 +1,124 @@
 ==Preparing Enironment With MacPorts==
 *An apple computer running OSX with an available USB port.
-*This guide will most likely work with :  OSX 10.7 (Lion) & 10.8 (Mountain Lion)
+*This guide will most likely work with :  OSX 10.7 (Lion), 10.8 (Mountain Lion), and 10.9 (Mavericks)
 *MacPorts installed: http://www.macports.org
 *Xcode installed: https://developer.apple.com/technologies/tools/
 
 ===Preparing Proxmark3 Software===
 1. Open a terminal: (Command-SPACE Terminal)
 
-2. Use MacPorts to download (and install) subversion, p7zip, and components essential to build the Proxmark from  source: 
- sudo port install subversion p7zip readline libusb perl wget qt4-mac-devel
+2. Use MacPorts to download (and install) components essential to build the Proxmark from  source: 
+ sudo port install p7zip readline libusb perl wget qt4-mac arm-none-eabi-gcc
 
-3.  Install Xcode from the AppStore, this will install the compiler and toolchain ; gcc, make, etc.
+3. Install Xcode from the AppStore, this will install the compiler and toolchain ; gcc, make, etc.
 
-4. Insert the Proxmark and check “sudo dmesg”, you will get one of the following outputs that will affect the next few steps.
-
-
-
-
-
-
-
-
-
-
-===Plug in the Proxmark3===
-Insert the Proxmark and check “sudo dmesg”, you will get one of the following outputs that will affect the next few steps.
-
-====HID device====
-<pre>
-May  3 15:53:36 proxtest kernel: 
-[ 5414.961137] usb 2-2.2: new full speed USB device number 11 using uhci_hci
-M May  3 15:53:43 proxtest mtp-probe: checking bus 2, device 11: "/sys/devices/pci0000:00/0000:00:11.0/0000:02:00.0/usb2/2-2/2-2.2"
- May  3 15:53:43 proxtest kernel: 
-[ 5422.297626] generic-usb 0003:9AC4:4B8F.0008: hiddev0,hidraw2: USB HID v1.00 Device 
-[ProxMark-3 RFID Instrument] on usb-0000:02:00.0-2.2/input0
-</pre>
-Jump to ''Reflashing Proxmark3''
-====CDC device====
-<pre>
-[10416.461687] usb 2-1.2: new full-speed USB device number 12 using ehci_hcd
-[10416.555093] usb 2-1.2: New USB device found, idVendor=2d2d, idProduct=504d
-[10416.555105] usb 2-1.2: New USB device strings: Mfr=1, Product=0, SerialNumber=0
-[10416.555111] usb 2-1.2: Manufacturer: proxmark.org
-[10416.555814] cdc_acm 2-1.2:1.0: This device cannot do calls on its  own. It is not a modem.
-[10416.555871] cdc_acm 2-1.2:1.0: ttyACM0: USB ACM device
-</pre>
-Jump to Driver Installation.
-==Reflashing Proxmark3==
-Check out a slightly older revision of the Proxmark project: 
- svn checkout   -r 623 http://proxmark3.googlecode.com/svn/trunk pm3-r623
-
-6. Compile the flasher program, inorder to flash the newer bootloader image from the newer repository. 
- cd pm3-r623/client;make
-
-7. Check out the latest revision of the Proxmark project: 
+4. Check out the latest revision of the Proxmark project: 
  git clone https://github.com/Proxmark/proxmark3.git
 
-8.  Get the ARM toolchain 
- sudo port install arm-none-eabi-gcc
+5. Enter the repository:
+ cd proxmark3
 
-9. Enter the newer proxmark repository (pm3) and
+===Detect installed bootrom in the Proxmark3===
+6. Insert the Proxmark and run
+ system_profiler SPUSBDataType
+7. in the output, you will find Proxmark3's Vendor ID and Product ID
 
-10.          Patch the Makefile to compile under MacPort Libraries 
- patch –p1 < patchfile
- --- Makefile.bak 2013-08-11 20:42:11.000000000 +0100
- +++ Makefile 2013-08-11 21:34:39.000000000 +0100
- @@ -21,8 +21,8 @@ CXXFLAGS = -I$(QTDIR)/include -I$(QTDIR)
- QTLDLIBS = -L$(QTDIR)/lib -lQtCore4 -lQtGui4
- MOC = $(QTDIR)/bin/moc
- else ifeq ($(platform),Darwin)
- -CXXFLAGS = -I/Library/Frameworks/QtGui.framework/Versions/Current/Headers -I/Library/Frameworks/QtCore.framework/Versions/Current/Headers
- -QTLDLIBS = -framework QtGui -framework QtCore
- +CXXFLAGS = -I/opt/local/Library/Frameworks/QtGui.framework/Versions/Current/Headers -I/opt/local/Library/Frameworks/QtCore.framework/Versions/Current/Headers
- +QTLDLIBS = -lQtCore -lQtGui
- MOC = moc
- else
- CXXFLAGS = $(shell pkg-config --cflags QtCore QtGui 2>/dev/null) -Wall -O4
-11.          Enter the “make” command; To compile the bootrom, OS and software
+CDC Proxmark3:
+ Product ID: 0x504d
+ Vendor ID: 0x2d2d
 
-12.          Use the older version of the flasher to update the proxmark:
- /path/to/old/flasher -b bootrom/obj/bootrom.elf
- /path/to/old/flasher armsrc/obj/fullimage.elf 
-13.          You can now skip forward to DRIVER INSTALLATION!
-==Driver Installation==
-14. Get the ARM toolchain 
- sudo port install arm-none-eabi-gcc
+HID Proxmark3:
+ Product ID: 0x4b8f
+ Vendor ID: 0x9ac4
 
-15.          Check out the latest revision of the Proxmark project: 
- git clone https://github.com/Proxmark/proxmark3.git
+If your Proxmark3 is a HID device, you will need to upgrade it to CDC bootrom by continuing to ''Upgrading Proxmark3 from HID to CDC''. If your Proxmark is a CDC device you can to jump to ''Compiling''.
 
-16.          Enter the repository “cd pm3”
+Example of a full USB device from system_profiler output (Proxmark3 with CDC bootrom):
+<pre>
+        Communication Device:
 
-17.          Patch the Makefile to compile under MacPort Libraries 
- patch –p1 < patchfile
- --- Makefile.bak 2013-08-11 20:42:11.000000000 +0100
- +++ Makefile 2013-08-11 21:34:39.000000000 +0100
- @@ -21,8 +21,8 @@ CXXFLAGS = -I$(QTDIR)/include -I$(QTDIR)
- QTLDLIBS = -L$(QTDIR)/lib -lQtCore4 -lQtGui4
- MOC = $(QTDIR)/bin/moc
- else ifeq ($(platform),Darwin)
- -CXXFLAGS = -I/Library/Frameworks/QtGui.framework/Versions/Current/Headers -I/Library/Frameworks/QtCore.framework/Versions/Current/Headers
- -QTLDLIBS = -framework QtGui -framework QtCore
- +CXXFLAGS = -I/opt/local/Library/Frameworks/QtGui.framework/Versions/Current/Headers -I/opt/local/Library/Frameworks/QtCore.framework/Versions/Current/Headers
- +QTLDLIBS = -lQtCore -lQtGui
- MOC = moc
- else
- CXXFLAGS = $(shell pkg-config --cflags QtCore QtGui 2>/dev/null) -Wall -O4
+          Product ID: 0x504d
+          Vendor ID: 0x2d2d
+          Version:  0.01
+          Speed: Up to 12 Mb/sec
+          Manufacturer: proxmark.org
+          Location ID: 0x14200000 / 21
+          Current Available (mA): 500
+          Current Required (mA): 0
+</pre>
 
-18.          Enter the “make” command, to compile everything.
+==Upgrading Proxmark3 from HID to CDC==
+8. Disconnect the Proxmark3 from USB.
+
+9. Compile the bootrom, OS and software
+ make clean; make
+10. Compile HID compatible flasher program, in order to flash the newer bootloader image. 
+ cd client/hid-flasher;make
+("ld: warning: directory not found for option '-L/usr/local/lib'" is benign and can be ignored)
+
+11. Install the dummy kernel driver to disconnect Apple's HID drivers from the Proxmark3 (requires super-user permissions):
+ sudo make install_kext
+ sudo kextcache -system-caches
+(reboot may be required if step 13 fails)
+
+12. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. After five seconds you can release the button.
+
+13. Use the HID flasher to upgrade the bootrom:
+ ./flasher -b ../../bootrom/obj/bootrom.elf
+14. Return to the root of the source code:
+ cd ../..
+15. Disconnect the Proxmark3 from USB. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. KEEP THE BUTTON PRESSED! You should see orange and red LED lit side by side.
+
+16. While keeping the button pressed, figure out the device name of the Proxmark3:
+ ls /dev/cu*
+You should see a device named "/dev/cu.usbmodem####" where the #### is a number. If there are more than one usbmodem, you can disconnect the Proxmark3 and see which one disappears.
+
+17. While still keeping the button pressed, use the CDC flasher to update the FPGA and OS:
+ ./client/flasher /dev/cu.usbmodem#### armsrc/obj/fullimage.elf 
+18. Disconnect the Proxmark3 from the USB and release the button.
+
+Skip to ''Testing'', as your software is compiled and up to date.
+
+==Compiling==
+19. Compile the bootrom, OS and software
+ make clean; make
+20. Disconnect the Proxmark3 from USB. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. You can release the button when you see orange and red LED lit side by side.
+
+21. Figure out the device name of the Proxmark3:
+ ls /dev/cu*
+You should see a device named "/dev/cu.usbmodem####" where the #### is a number. If there are more than one usbmodem, you can disconnect the Proxmark3 and see which one disappears.
+
+22. Update the FPGA and OS:
+ ./client/flasher /dev/cu.usbmodem#### armsrc/obj/fullimage.elf 
+23. Disconnect the Proxmark3 from the USB
+
+==Testing==
+24. Connect the Proxmark3 to the USB.
+
+25. Figure out the device name of the Proxmark3:
+ ls /dev/cu*
+You should see a device named "/dev/cu.usbmodem####" where the #### is a number. If there are more than one usbmodem, you can disconnect the Proxmark3 and see which one disappears.
+
+26. Run the proxmark client and output the versions:
+ ./client/proxmark3 /dev/cu.usbmodem####
+ hw version
+
+Example output:
+<pre>
+proxmark3> hw version
+Can't open logfile, logging disabled!
+#db# Prox/RFID mark3 RFID instrument                 
+#db# bootrom: master/v1.1.0-195-g9262311-suspect 2015-01-30 15:02:57                 
+#db# os: master/v1.1.0-214-g146c201-suspect 2015-02-05 20:12:15                 
+#db# HF FPGA image built on 2015/01/15 at 12:19:06                 
+uC: AT91SAM7S256 Rev B          
+Embedded Processor: ARM7TDMI          
+Nonvolatile Program Memory Size: 256K bytes          
+Second Nonvolatile Program Memory Size: None          
+Internal SRAM Size: 64K bytes          
+Architecture Identifier: AT91SAM7Sxx Series          
+Nonvolatile Program Memory Type: Embedded Flash Memory          
+</pre>
+
+27. Quit the proxmark client application:
+ quit
