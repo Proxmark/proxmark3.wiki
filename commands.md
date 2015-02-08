@@ -28,10 +28,12 @@ data bitsamples          |N       |Get raw samples as bitstring
 data bitstream           |Y       |[clock rate] -- Convert waveform into a bitstream
 data buffclear           |Y       |Clear sample buffer and graph window
 data dec                 |Y       |Decimate samples
-data detectaskclock      |Y       |Detect ASK clock rate
-data fskdemod            |Y       |Demodulate graph window as a HID FSK
-data fskhiddemod         |Y       |Demodulate graph window as a HID FSK using raw
-data fskiodemod          |Y       |Demodulate graph window as an IO Prox FSK using raw
+data detectclock         |Y       |Detect ASK clock rate
+data fskdemod            |Y       |Demodulate graph window as a HID FSK tag
+data fskhiddemod         |Y       |Demodulate graph window as a HID FSK tag using raw
+data fskiodemod          |Y       |Demodulate graph window as an IO Prox FSK tag using raw
+data fskparadoxdemod     |Y       |Demodulate graph window as a Paradox FSK tag using raw
+data fskpyramiddemod     |Y       |Demodulate graph window as a Pyramid FSK tag using raw
 data fskrawdemod         |Y       |[clock rate] [invert] [rchigh] [rclow] Demodulate graph window from FSK to binary (clock = 50)(invert = 1 or 0)(rchigh = 10)(rclow=8)
 data grid                |Y       |<x> <y> -- overlay grid on graph window, use zero value to turn off either
 data hexsamples          |N       |<bytes> [<offset>] -- Dump big buffer as hex bytes
