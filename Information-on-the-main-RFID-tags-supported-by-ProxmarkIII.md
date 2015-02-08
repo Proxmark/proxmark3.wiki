@@ -17,13 +17,16 @@ Note the following list can be out of date...
 With RAW COMMANDS (pass-through) almost any 13.56 tag using the ISO14443A, 14443B and ISO15693 standard can be supported (some functions may require password/authentication sequence - read specific product datasheet for more info); ISO14443B' (Innovatron pre-ISO14443B standard) is not offically supported (lack of documentation). Some non-standard commands (ex. less-than-8-bits commands) are also supported.
 
 ### 125 / 134 kHz
+* AWID
 * EM4x
 * FlexPass
 * HID
 * HiTAG
 * Indala
 * Kantech ioProx
+* Paradox
 * PCF7931 (read functions only)
+* Pyramid (Farpointe Data)
 * T55xx
 * TI
 
