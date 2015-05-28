@@ -10,6 +10,11 @@
 This page presents how the Proxmark3 can be used for working with simple low frequency tags. The commands are valid for the current GitHub version of the Proxmark (the askdemod command argument format was recently modified).
 
 ### Reading an unknown tag
+```
+- Update - 
+Try the new 'lf search' command.
+```
+
 Below is a scan of an unknown physical access tag which I wanted to identify : a "thick" clamshell kind of tag, meaning with 99% certainty a LF tag.
 
 
@@ -17,7 +22,7 @@ The first and obvious operation when faced with an unknown LF tag is to excite i
 
 `proxmark3> lf read `  
 
-Note : use lf read h to read the tag in 134kHz more.
+Note : use lf config to configure the read command to read the tag with additional settings, like 134kHz.
 
 Then you can download the trace using data samples. By default, data samples only downloads the beginning of the trace. Use data samples 2000 (or any other value below 16000) to download a longer trace.
 
@@ -35,12 +40,14 @@ In order to get a meaningful reading when setting the purple and yellow markers,
 ### Finding the tag’s bitstream period
 Once you are satisfied with the acquired trace, the next step is to determine whether the tag’s signal is send in a periodic way (i.e. repeated) : the proper and simple way to do this is to autocorrelate the signal and find the peak period : the proxmark client offers a simple autocorrelation feature to this end :
 
-`proxmark3> data autocorr 2000`   
+`proxmark3> data autocorr 2000 g`   
 
 The plot will be updated :   
 ![](http://i.imgur.com/uKbha5n.png)
 
 In the example above, it is obvious the tag has a 4096 samples period. One sample period is equal to the carrier period since the Proxmark3 samples at the same rate as the carrier frequency. 1 carrier clock period being 8µs at 125kHz, the complete word is therefore sent in 32ms in the example above.
+- Update - 
+data autocorr will now also output to the cli window the auto detected correlation. Remove the 'g' from the command and it won't overwrite your tag's plot, but it will output what it found.
 
 ### Modulation type
 The next step is to understand how each symbol is transmitted. Zooming in (keyboard DOWN ARROW), and looking at the trace — this is where a bit of practice helps — we can isolate a "short" period, which corresponds to 64 samples : if this is right, the whole message is therefore 4096/64=64 bits long, which makes sense.   
@@ -48,7 +55,10 @@ The next step is to understand how each symbol is transmitted. Zooming in (keybo
 
 Now, let’s try to extract a meaningful bitstream from the tag. By using the askdemod command which is available in firmware 20090328 and later, we can turn the analog capture into a nicer looking bitstream which will be ready for further analysis : we will try with a positive bit encoding convention. What does this mean ? Depending on the tag manufacturer’s design, field modulation will either mean a logical "0" or a logical "1". The askdemod command therefore gives a choice to decode the bitstream one way or another.   
 
-`proxmark3> data askdemod 1`   
+`proxmark3> data askdemod 1`  
+
+- Update - 
+now use the 'data dirthreshold <thres up> <thres down>' or 'data askedgedetect'
 
 On the trace, the bitstream now looks like this :   
 ![](http://i.imgur.com/GvTcfy8.png)   
@@ -57,6 +67,9 @@ You can see on the trace that there are "long" and "short" zero and one modulati
 Since the July 2009 SVN versions, you do not need to give the clock rate as argument anymore, since the mandemod function can now autodetect the clock rate.   
 
 `proxmark3> data mandemod 64  `   
+
+- Update - 
+now use the 'data rawdemod am'
 
 and this is the Manchester demodulated answer:   
 > Unsynchronized, resync...   
@@ -120,6 +133,6 @@ The next logical step in the Proxmark world would be to verify that the Proxmark
 
 ### If you want to try yourself...
 
-Here is the [raw trace](http://proxmark3.googlecode.com/svn/trunk/traces/EM4102-1.pm3), use the load command on the proxmark3 command line client to load it and work on it :
+Here is the [raw trace](https://github.com/Proxmark/proxmark3/tree/master/traces/EM4102-1.pm3), use the load command on the proxmark3 command line client to load it and work on it :
 
-More traces are available on the [trace directory](http://proxmark3.googlecode.com/svn/trunk/traces/) on the old google code repository (trace description [here](http://proxmark3.googlecode.com/svn/trunk/traces/README.txt)).
+More traces are available on the [trace directory](https://github.com/Proxmark/proxmark3/tree/master/traces/) on the github repository (trace description [here](https://github.com/Proxmark/proxmark3/tree/master/traces/README.txt)).
