@@ -13,11 +13,13 @@ loaded 16000 samples
 To display the wave form use the following command
 <pre>proxmark3> data plot    </pre>
 EM410X cards use ASK modulation, so use the askdemod command to demodulate to low(0) or high(1) signals, depending on which one you use you either end up with a pattern or an inverted pattern of bits:
+
 ```
 - Update -
 use instead the 'data rawdemod am' command
 and you are done...
-``` 
+```
+
 <pre>proxmark3> data askdemod 1</pre>
 Lastly EM4100 tags additionally use Manchester modulation, use the following command to demodulate the Manchester Encoding:
 <pre>proxmark3> data mandemod 64
