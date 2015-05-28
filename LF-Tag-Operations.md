@@ -48,7 +48,9 @@ The plot will be updated :
 In the example above, it is obvious the tag has a 4096 samples period. One sample period is equal to the carrier period since the Proxmark3 samples at the same rate as the carrier frequency. 1 carrier clock period being 8µs at 125kHz, the complete word is therefore sent in 32ms in the example above.
 ```
 - Update - 
-data autocorr will now also output to the cli window the auto detected correlation. Remove the 'g' from the command and it won't overwrite your tag's plot, but it will output what it found.
+data autocorr will now also output to the cli window the auto detected
+correlation. Remove the 'g' from the command and it won't overwrite 
+your tag's plot, but it will output what it found.
 ```
 
 ### Modulation type
