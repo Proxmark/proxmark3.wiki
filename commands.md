@@ -19,10 +19,10 @@ command                  |offline |description
 -------                  |------- |-----------
 data help                |Y       |This help
 data askedgedetect       |Y       |[threshold] Adjust Graph for manual ask demod using the length of sample differences to detect the edge of a wave (use 20-45, def:25)
-data askem410xdemod      |Y       |[clock] [invert<0|1>] [maxErr] -- Demodulate an EM410x tag from GraphBuffer (args optional)
+data askem410xdemod      |Y       |[clock] [invert<0 or 1>] [maxErr] -- Demodulate an EM410x tag from GraphBuffer (args optional)
 data askgproxiidemod     |Y       |Demodulate a G Prox II tag from GraphBuffer
 data autocorr            |Y       |[window length] [g] -- Autocorrelation over window - g to save back to GraphBuffer (overwrite)
-data biphaserawdecode    |Y       |[offset] [invert<0,1>] [maxErr] -- Biphase decode bin stream in DemodBuffer (offset = 0|1 bits to shift the decode start)
+data biphaserawdecode    |Y       |[offset] [invert<0 or 1>] [maxErr] -- Biphase decode bin stream in DemodBuffer (offset = 0|1 bits to shift the decode start)
 data bitsamples          |N       |Get raw samples as bitstring
 data buffclear           |Y       |Clear sample buffer and graph window
 data dec                 |Y       |Decimate samples
@@ -44,13 +44,13 @@ data manrawdecode        |Y       |[invert] [maxErr] -- Manchester decode binary
 data norm                |Y       |Normalize max/min to +/-128
 data plot                |Y       |Show graph window (hit 'h' in window for keystroke help)
 data printdemodbuffer    |Y       |[x] -- print the data in the DemodBuffer - 'x' for hex output
-data pskindalademod      |Y       |[clock] [invert<0|1>] -- Demodulate an indala tag (PSK1) from GraphBuffer (args optional)
+data pskindalademod      |Y       |[clock] [invert<0 or 1>] -- Demodulate an indala tag (PSK1) from GraphBuffer (args optional)
 data psknexwatchdemod    |Y       |Demodulate a NexWatch tag (nexkey, quadrakey) (PSK1) from GraphBuffer
 data rawdemod            |Y       |[modulation] ... <options> -see help (h option) -- Demodulate the data in the GraphBuffer and output binary
 data samples             |N       |[512 - 40000] -- Get raw samples for graph window (GraphBuffer)
 data save                |Y       |<filename> -- Save trace (from graph window)
 data scale               |Y       |<int> -- Set cursor display scale
-data setdebugmode        |Y       |<0|1> -- Turn on or off Debugging Mode for demods
+data setdebugmode        |Y       |<0 or 1> -- Turn on or off Debugging Mode for demods
 data shiftgraphzero      |Y       |<shift> -- Shift 0 for Graphed wave + or - shift value
 data dirthreshold        |Y       |<thres up> <thres down> -- Max rising higher up-thres/ Min falling lower down-thres, keep rest as prev.
 data tune                |N       |Get hw tune samples for graph window
@@ -100,7 +100,7 @@ hf 14b snoop             |N       |Eavesdrop ISO 14443
 hf 14b sri512read        |N       |Read contents of a SRI512 tag
 hf 14b srix4kread        |N       |Read contents of a SRIX4K tag
 hf 14b raw               |N       |Send raw hex data to tag
-hf 14b write             |N       |Write data to a SRI512 | SRIX4K tag
+hf 14b write             |N       |Write data to a SRI512 or SRIX4K tag
 
 
 ### hf 15
@@ -229,7 +229,7 @@ hw lcdreset              |N       |Hardware reset LCD
 hw readmem               |N       |[address] -- Read memory at decimal address from flash
 hw reset                 |N       |Reset the Proxmark3
 hw setlfdivisor          |N       |<19 - 255> -- Drive LF antenna at 12Mhz/(divisor+1)
-hw setmux                |N       |<loraw|hiraw|lopkd|hipkd> -- Set the ADC mux to a specific value
+hw setmux                |N       |<loraw or hiraw or lopkd or hipkd> -- Set the ADC mux to a specific value
 hw tune                  |N       |Measure antenna tuning
 hw version               |N       |Show version information about the connected Proxmark
 
@@ -249,11 +249,11 @@ lf indalaclone           |N       |<UID> ['l']-- Clone Indala to T55x7 (tag must
 lf read                  |N       |['s' silent] Read 125/134 kHz LF ID-only tag. Do 'lf read h' for help
 lf search                |Y       |[offline] ['u'] Read and Search for valid known tag (in offline mode it you can load first then search) - 'u' to search for unknown tags
 lf sim                   |N       |[GAP] -- Simulate LF tag from buffer with optional GAP (in microseconds)
-lf simask                |N       |[clock] [invert <1|0>] [manchester/raw <'m'|'r'>] [msg separator 's'] [d <hexdata>] -- Simulate LF ASK tag from demodbuffer or input
+lf simask                |N       |[clock] [invert <1 or 0>] [manchester/raw <'m' or 'r'>] [msg separator 's'] [d <hexdata>] -- Simulate LF ASK tag from demodbuffer or input
 lf simfsk                |N       |[c <clock>] [i] [H <fcHigh>] [L <fcLow>] [d <hexdata>] -- Simulate LF FSK tag from demodbuffer or input
 lf simpsk                |N       |[1|2|3] [c <clock>] [i] [r <carrier>] [d <raw hex to sim>] -- Simulate LF PSK tag from demodbuffer or input
 lf simbidir              |N       |Simulate LF tag (with bidirectional data transmission between reader and tag)
-lf snoop                 |N       |['l'|'h'|<divisor>] [trigger threshold]-- Snoop LF (l:125khz, h:134khz)
+lf snoop                 |N       |['l' or 'h' or <divisor>] [trigger threshold]-- Snoop LF (l:125khz, h:134khz)
 lf vchdemod              |Y       |['clone'] -- Demodulate samples for VeriChip
 
 
