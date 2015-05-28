@@ -46,8 +46,10 @@ The plot will be updated :
 ![](http://i.imgur.com/uKbha5n.png)
 
 In the example above, it is obvious the tag has a 4096 samples period. One sample period is equal to the carrier period since the Proxmark3 samples at the same rate as the carrier frequency. 1 carrier clock period being 8µs at 125kHz, the complete word is therefore sent in 32ms in the example above.
+```
 - Update - 
 data autocorr will now also output to the cli window the auto detected correlation. Remove the 'g' from the command and it won't overwrite your tag's plot, but it will output what it found.
+```
 
 ### Modulation type
 The next step is to understand how each symbol is transmitted. Zooming in (keyboard DOWN ARROW), and looking at the trace — this is where a bit of practice helps — we can isolate a "short" period, which corresponds to 64 samples : if this is right, the whole message is therefore 4096/64=64 bits long, which makes sense.   
@@ -56,10 +58,10 @@ The next step is to understand how each symbol is transmitted. Zooming in (keybo
 Now, let’s try to extract a meaningful bitstream from the tag. By using the askdemod command which is available in firmware 20090328 and later, we can turn the analog capture into a nicer looking bitstream which will be ready for further analysis : we will try with a positive bit encoding convention. What does this mean ? Depending on the tag manufacturer’s design, field modulation will either mean a logical "0" or a logical "1". The askdemod command therefore gives a choice to decode the bitstream one way or another.   
 
 `proxmark3> data askdemod 1`  
-
+```
 - Update - 
 now use the 'data dirthreshold <thres up> <thres down>' or 'data askedgedetect'
-
+```
 On the trace, the bitstream now looks like this :   
 ![](http://i.imgur.com/GvTcfy8.png)   
 You can see on the trace that there are "long" and "short" zero and one modulations : typically, this indicates some sort of manchester encoding. We can use the Proxmark’s mandemod command to attempt a manchester demodulation of the bitstream. This command takes the clock period as its argument.
@@ -67,10 +69,10 @@ You can see on the trace that there are "long" and "short" zero and one modulati
 Since the July 2009 SVN versions, you do not need to give the clock rate as argument anymore, since the mandemod function can now autodetect the clock rate.   
 
 `proxmark3> data mandemod 64  `   
-
+```
 - Update - 
 now use the 'data rawdemod am'
-
+```
 and this is the Manchester demodulated answer:   
 > Unsynchronized, resync...   
 > (too many of those messages mean the stream is not Manchester encoded)   
