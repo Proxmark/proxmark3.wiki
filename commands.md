@@ -22,7 +22,7 @@ data askedgedetect       |Y       |[threshold] Adjust Graph for manual ask demod
 data askem410xdemod      |Y       |[clock] [invert<0|1>] [maxErr] -- Demodulate an EM410x tag from GraphBuffer (args optional)
 data askgproxiidemod     |Y       |Demodulate a G Prox II tag from GraphBuffer
 data autocorr            |Y       |[window length] [g] -- Autocorrelation over window - g to save back to GraphBuffer (overwrite)
-data biphaserawdecode    |Y       |[offset] [invert<0|1>] [maxErr] -- Biphase decode bin stream in DemodBuffer (offset = 0|1 bits to shift the decode start)
+data biphaserawdecode    |Y       |[offset] [invert<0,1>] [maxErr] -- Biphase decode bin stream in DemodBuffer (offset = 0|1 bits to shift the decode start)
 data bitsamples          |N       |Get raw samples as bitstring
 data buffclear           |Y       |Clear sample buffer and graph window
 data dec                 |Y       |Decimate samples
