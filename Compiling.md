@@ -35,13 +35,13 @@ The bootloader (sometimes also called bootrom) is a small piece of code that ena
 
 #### FPGA image
 * File name: armsrc/obj/fpgaimage.s19
-* File name: armsrc/obj/fpgaimage.elf    
+* File name: armsrc/obj/fpgaimage.elf    (NOW INCLUDED IN FULLIMAGE.ELF)
 
 The FPGA image is the configuration/code that runs on the FPGA that sits on the proxmark3. Since the FPGA doesn't have flash memory of its own, this configuration is stored in the flash memory of the ARM processor and downloaded into the FPGA on each boot of the device. The FPGA code (called bit stream) is updated fairly infrequently, and special tools are needed to compile the bit stream from the verilog sources. The proxmark3 firmware source releases and GitHub checkouts always contain a compiled bit stream (in fpga/fpga.bit) which is then simply wrapped into an image file for you to flash onto the proxmark3.
 
 #### OS image
 * File name: armsrc/obj/osimage.s19
-* File name: armsrc/obj/osimage.elf    
+* File name: armsrc/obj/osimage.elf    (NOW INCLUDED IN FULLIMAGE.ELF)
 
 The OS image is the main firmware code that runs on your proxmark3. It is developed and regularly updated in the GitHub, but if you don't need the latest features you are well off using the provided binary releases. (Note also: since the GitHub is considered eternal work-in-progess, a current GitHub version might not work or even build.) The OS image and FPGA image work in tandem, so you should always flash them from the same GitHub revision.
 
@@ -68,10 +68,10 @@ At this point the bootrom has been updated and the Proxmark is now in a position
 
 1. Ensure that the Proxmark is not connected to the PC.    
 2. Hold down the Proxmark's button and connect it to the PC. After the yellow and red LEDs are lit, execute the command below:    
-` sudo ./flasher ../armsrc/obj/fpgaimage.elf`    
+` sudo ./flasher ../armsrc/obj/fpgaimage.elf`  (skip this as it is now in fullimage.elf)
 3. If the previous step is successful, disconnect the Proxmark.    
 4. While holding the button, connect the Proxmark to the PC and wait for the yellow and red LEDs to stay lit. Execute the command below:
-` sudo ./flasher ../armsrc/obj/osimage.elf`    
+` sudo ./flasher ../armsrc/obj/osimage.elf`  (now fullimage.elf)  
 5. Disconnect the Proxmark from the PC and then reconnect it.
 6. Launch the client software by executing "./proxmark3.exe" (or "./proxmark3 comX - where X is the assigned com port number for the new CDC/serial interface). The client should successfully connect to the Proxmark. You should see something like this:    
 
