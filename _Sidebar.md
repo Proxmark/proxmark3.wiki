@@ -9,6 +9,7 @@
  * *Software / firmware*
   * [Compiling and flashing] (compiling)
   * [Android] (android)
+  * [Linux (Ubuntu)](Ubuntu Linux)
   * [Linux (Gentoo)](Gentoo Linux)
   * [Windows](Windows)
   * [OSX] (OSX)
