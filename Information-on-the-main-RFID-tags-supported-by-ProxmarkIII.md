@@ -9,6 +9,8 @@ Note the following list can be out of date...
 * Mifare Classic (officials and changeable UID)
 * Mifare Ultralight (officials and changeable UID)
 * Mifare Ultralight C (officials and changeable UID)
+* Mifare Ultralight EV1
+* NTAG 203, 213, 215, 216 (part of hf mfu)
 * SRI512
 * SRIX4K (authenticate command not supported)
 * Some EID (Electronic Identification Documents)
