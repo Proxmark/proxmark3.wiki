@@ -18,7 +18,9 @@ With RAW COMMANDS (pass-through) almost any 13.56 tag using the ISO14443A, 14443
 
 ### 125 / 134 kHz
 * AWID
-* EM4x
+* EM4x01 R/O
+* EM4x05 R/W
+* FDX-B
 * FlexPass
 * HID
 * HiTAG
