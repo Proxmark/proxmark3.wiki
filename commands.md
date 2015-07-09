@@ -22,11 +22,12 @@ data askedgedetect       |Y       |[threshold] Adjust Graph for manual ask demod
 data askem410xdemod      |Y       |[clock] [invert<0 or 1>] [maxErr] -- Demodulate an EM410x tag from GraphBuffer (args optional)
 data askgproxiidemod     |Y       |Demodulate a G Prox II tag from GraphBuffer
 data autocorr            |Y       |[window length] [g] -- Autocorrelation over window - g to save back to GraphBuffer (overwrite)
-data biphaserawdecode    |Y       |[offset] [invert<0 or 1>] [maxErr] -- Biphase decode bin stream in DemodBuffer (offset = 0 or 1 bits to shift the decode start)
+data biphaserawdecode    |Y       |[offset] [invert<0 or 1>] [maxErr] -- Biphase decode bin stream in DemodBuffer (offset = 0 or 1 bits to shift the decode start) (when inverted it is Diphase decode)
 data bitsamples          |N       |Get raw samples as bitstring
 data buffclear           |Y       |Clear sample buffer and graph window
 data dec                 |Y       |Decimate samples
 data detectclock         |Y       |[modulation] Detect clock rate of wave in GraphBuffer (options: 'a','f','n','p' for ask, fsk, nrz, psk respectively)
+data fdxbdemod           |Y       |Demodulate a FDX-B ISO11784/85 Diphase tag from GraphBuffer
 data fskawiddemod        |Y       |Demodulate an AWID FSK tag from GraphBuffer
 data fskhiddemod         |Y       |Demodulate a HID FSK tag from GraphBuffer
 data fskiodemod          |Y       |Demodulate an IO Prox FSK tag from GraphBuffer
@@ -43,7 +44,7 @@ data rtrim               |Y       |<location to end trace> -- Trim samples from 
 data manrawdecode        |Y       |[invert] [maxErr] -- Manchester decode binary stream in DemodBuffer
 data norm                |Y       |Normalize max/min to +/-128
 data plot                |Y       |Show graph window (hit 'h' in window for keystroke help)
-data printdemodbuffer    |Y       |[x] -- print the data in the DemodBuffer - 'x' for hex output
+data printdemodbuffer    |Y       |[x] [o <offset>] -- print the data in the DemodBuffer - 'x' for hex output 'o' to shift binary by offset amount
 data pskindalademod      |Y       |[clock] [invert<0 or 1>] -- Demodulate an indala tag (PSK1) from GraphBuffer (args optional)
 data psknexwatchdemod    |Y       |Demodulate a NexWatch tag (nexkey, quadrakey) (PSK1) from GraphBuffer
 data rawdemod            |Y       |[modulation] ... <options> -see help (h option) -- Demodulate the data in the GraphBuffer and output binary
@@ -66,7 +67,7 @@ command                  |offline |description
 hf help                  |Y       |This help
 hf tune                  |N       |Continuously measure HF antenna tuning
 hf list                  |Y       |List protocol data in trace buffer
-hf search                |Y       |Search for known HF tags [preliminary]
+hf search                |Y       |Search for known HF tags (identifies 14443a, 14443b, 15693, iClass)
 
 
 ### hf 14a
@@ -91,16 +92,15 @@ hf 14a raw               |N       |Send raw hex data to tag
 command                  |offline |description
 -------                  |------- |-----------
 hf 14b help              |Y       |This help
-hf 14b demod             |Y       |Demodulate ISO14443 Type B from tag
-hf 14b list              |N       |List ISO 14443 history
-hf 14b read              |N       |Read HF tag (ISO 14443)
-hf 14b sim               |N       |Fake ISO 14443 tag
-hf 14b simlisten         |N       |Get HF samples as fake tag
-hf 14b snoop             |N       |Eavesdrop ISO 14443
+hf 14b list              |N       |depreciated - use hf list 14b
+hf 14b info              |N       |Identify HF tag (ISO 14443B)
+hf 14b reader            |N       |Read HF tag (ISO 14443B)
+hf 14b sim               |N       |Fake ISO 14443B tag
+hf 14b snoop             |N       |Eavesdrop ISO 14443B
 hf 14b sri512read        |N       |Read contents of a SRI512 tag
 hf 14b srix4kread        |N       |Read contents of a SRIX4K tag
 hf 14b raw               |N       |Send raw hex data to tag
-hf 14b write             |N       |Write data to a SRI512 or SRIX4K tag
+hf 14b sriwrite          |N       |Write data to a SRI512 or SRIX4K tag
 
 
 ### hf 15
@@ -199,7 +199,7 @@ hf mf csave              |N       |Save dump from magic Chinese card into file o
 
 ### hf mfu
 
- { MIFARE Ultralight RFIDs... }
+ { MIFARE Ultralight/NTAG + More RFIDs... }
 
 command                  |offline |description
 -------                  |------- |-----------
@@ -247,14 +247,14 @@ lf flexdemod             |Y       |Demodulate samples for FlexPass
 lf indalademod           |Y       |['224'] -- Demodulate samples for Indala 64 bit UID (option '224' for 224 bit)
 lf indalaclone           |N       |<UID> ['l']-- Clone Indala to T55x7 (tag must be in antenna)(UID in HEX)(option 'l' for 224 UID
 lf read                  |N       |['s' silent] Read 125/134 kHz LF ID-only tag. Do 'lf read h' for help
-lf search                |Y       |[offline] ['u'] Read and Search for valid known tag (in offline mode it you can load first then search) - 'u' to search for unknown tags
+lf search                |Y       |[offline 1 or 0] ['u'] Read and Search for valid known tag (in offline mode it you can load first then search) - 'u' to search for unknown tags
 lf sim                   |N       |[GAP] -- Simulate LF tag from buffer with optional GAP (in microseconds)
 lf simask                |N       |[clock] [invert <1 or 0>] [manchester/raw <'m' or 'r'>] [msg separator 's'] [d <hexdata>] -- Simulate LF ASK tag from demodbuffer or input
 lf simfsk                |N       |[c <clock>] [i] [H <fcHigh>] [L <fcLow>] [d <hexdata>] -- Simulate LF FSK tag from demodbuffer or input
 lf simpsk                |N       |[1 or 2 or 3] [c <clock>] [i] [r <carrier>] [d <raw hex to sim>] -- Simulate LF PSK tag from demodbuffer or input
 lf simbidir              |N       |Simulate LF tag (with bidirectional data transmission between reader and tag)
 lf snoop                 |N       |['l' or 'h' or <divisor>] [trigger threshold]-- Snoop LF (l:125khz, h:134khz)
-lf vchdemod              |Y       |['clone'] -- Demodulate samples for VeriChip
+lf vchdemod              |Y       |['clone'] -- Demodulate samples for VeriChip (decimate first)
 
 
 ### lf em4x
