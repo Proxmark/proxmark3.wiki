@@ -8,7 +8,7 @@
 1. Open a terminal: (Command-SPACE Terminal)
 
 2. Use MacPorts to download (and install) components essential to build the Proxmark from  source: 
- sudo port install p7zip readline libusb libusb-compat perl5 wget qt4-mac arm-none-eabi-gcc
+ sudo port install p7zip readline libusb libusb-compat perl5 wget qt4-mac arm-none-eabi-gcc pkgconfig
 
 3. Install Xcode from the AppStore, this will install the compiler and toolchain ; gcc, make, etc.
 
