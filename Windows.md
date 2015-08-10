@@ -30,8 +30,9 @@ It is assumed that the reader of this document is the local administrator of a m
 8. Click on the right arrow next to "Proxmark/proxmark3" name and let it sync with the repository; source code will be downloaded here: "C:\Users\*USERNAME*\Documents\GitHub\proxmark3".
 9. Rename the "C:\Users\*USERNAME*\Documents\GitHub\proxmark3" folder to "C:\Users\*USERNAME*\Documents\GitHub\pm3" and copy/ it in the \ProxSpace folder overwriting the existing one.
 10. In the ProxSpace folder there should be a file called "runme.bat". Open this file with a suitable text editor. (N++ is recommended)
-    1. The last line of the batch file might have a forward slash - "msys/msys.bat". You will need to change this to "msys\msys.bat".
-    2. Save and close the file.
+   1. Make sure MYPATH=%~dp0, which means the current ProxSpace path.
+   2. The last line of the batch file might have a forward slash - "msys/msys.bat". You will need to change this to "msys\msys.bat".
+   3. Save and close the file.
 11. Test the configuration by running "runme.bat". You should see a Minimalist GNU terminal window.
 12. Type "exit" to close the window.
 
