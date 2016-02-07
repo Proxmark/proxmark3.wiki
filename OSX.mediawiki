@@ -89,7 +89,7 @@ Skip to ''Testing'', as your software is compiled and up to date.
  ls /dev/cu*
 You should see a device named "/dev/cu.usbmodem####" where the #### is a number. If there are more than one usbmodem, you can disconnect the Proxmark3 and see which one disappears.
 
-==Flashing Proxmark with NEW CDC flasher==
+==Flashing Proxmark with NEW CDC Flasher==
 If you already have the new CDC Bootrom, but want to update it to the current Version:
 
 Enter your Proxmark3 directory.
