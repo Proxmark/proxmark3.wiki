@@ -84,6 +84,7 @@ Skip to ''Testing'', as your software is compiled and up to date.
 19. Compile the bootrom, OS and software
  make clean; make
 20. Disconnect the Proxmark3 from USB. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. You can release the button when you see orange and red LED lit side by side.
+**For Elechouse v2 Proxmark3 you do not need to press button***
 
 21. Figure out the device name of the Proxmark3:
  ls /dev/cu*
