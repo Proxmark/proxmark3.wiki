@@ -94,7 +94,7 @@ You should see a device named "/dev/cu.usbmodem####" where the #### is a number.
 If you already have the new CDC Bootrom, but want to update it to the current Version:
 
 Enter your Proxmark3 directory.
-
+*Flash Bootrom
  ./client/flasher /dev/cu.usbmodem#### -b bootrom/obj/bootrom.elf 
 
 22. Update the FPGA and OS:
