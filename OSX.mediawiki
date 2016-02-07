@@ -31,7 +31,7 @@ HID Proxmark3:
  Product ID: 0x4b8f
  Vendor ID: 0x9ac4
 
-If your Proxmark3 is a HID device, you will need to upgrade it to CDC bootrom by continuing to ''Upgrading Proxmark3 from HID to CDC''. If your Proxmark is a CDC device you can to jump to ''Flashing Proxmark with NEW CDC flasher''.
+If your Proxmark3 is a HID device, you will need to upgrade it to CDC bootrom by continuing to ''Upgrading Proxmark3 from HID to CDC''. If your Proxmark is a CDC device you can to jump to ''Compiling''.
 
 Example of a full USB device from system_profiler output (Proxmark3 with CDC bootrom):
 <pre>
