@@ -79,6 +79,12 @@ You should see a device named "/dev/cu.usbmodem####" where the #### is a number.
 
 Skip to ''Testing'', as your software is compiled and up to date.
 
+==Flashing Bootrom with NEW CDC flasher===
+If you already have the new CDC Bootrom, but want to update it to the current Version:
+Enter your Proxmark3 directory.
+
+./client/flasher /dev/cu.usbmodem#### -b bootrom/obj/bootrom.elf 
+
 ==Compiling==
 19. Compile the bootrom, OS and software
  make clean; make
