@@ -110,7 +110,7 @@ You should see a device named "/dev/cu.usbmodem####" where the #### is a number.
 
 26. Run the proxmark client and output the versions:
   cd proxmark3/client
- ./client/proxmark3 /dev/cu.usbmodem####
+ ./proxmark3 /dev/cu.usbmodem####
  hw version
 
 Example output:
