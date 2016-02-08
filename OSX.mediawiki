@@ -15,7 +15,7 @@
 4. Check out the latest revision of the Proxmark project: 
  git clone https://github.com/Proxmark/proxmark3.git
 
-5. Enter the repository:
+5. You have just downloaded the github master directory to your Mac Home Directory. Enter the Proxmark3 Directory.
  cd proxmark3
 
 ===Detect installed bootrom in the Proxmark3===
