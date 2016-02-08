@@ -102,7 +102,7 @@ Enter your Proxmark3 directory.
 23. Disconnect the Proxmark3 from the USB
 
 ==Testing==
-24. Connect the Proxmark3 to the USB.
+24. Connect the Proxmark3 to the USB. Wait a few Seconds for it to initialize.
 
 25. Figure out the device name of the Proxmark3:
  ls /dev/cu*
@@ -112,6 +112,7 @@ You should see a device named "/dev/cu.usbmodem####" where the #### is a number.
   cd proxmark3/client
  ./proxmark3 /dev/cu.usbmodem####
  hw version
+
 
 Example output:
 <pre>
@@ -130,5 +131,21 @@ Architecture Identifier: AT91SAM7Sxx Series
 Nonvolatile Program Memory Type: Embedded Flash Memory          
 </pre>
 
-27. Quit the proxmark client application:
- quit
+27. Test your Antennas.
+ Proxmark3> hw tune
+
+Example Output:
+ 
+  Measuring antenna characteristics, please wait...#db# DownloadFPGA(len: 42096)                 
+  .....#db# DownloadFPGA(len: 42096)                       
+ # LF antenna: 35.61 V @   125.00 kHz          
+ # LF antenna: 26.81 V @   134.00 kHz          
+ # LF optimal: 39.05 V @   127.66 kHz          
+ # HF antenna: 25.10 V @    13.56 MHz          
+ Displaying LF tuning graph. Divisor 89 is 134khz, 95 is 125khz.
+                    
+ No GUI in this build!
+ 
+28. Quit Proxmark Program:
+  
+ Quit
