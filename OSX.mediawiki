@@ -109,6 +109,7 @@ Enter your Proxmark3 directory.
 You should see a device named "/dev/cu.usbmodem####" where the #### is a number. If there are more than one usbmodem, you can disconnect the Proxmark3 and see which one disappears.
 
 26. Run the proxmark client and output the versions:
+  cd proxmark3/client
  ./client/proxmark3 /dev/cu.usbmodem####
  hw version
 
