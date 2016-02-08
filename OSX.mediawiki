@@ -114,17 +114,18 @@ You should see a device named "/dev/cu.usbmodem####" where the #### is a number.
  hw version
 
 
-Example output:
+Example output For Proxmark3 v2:
 <pre>
 proxmark3> hw version
-Can't open logfile, logging disabled!
-#db# Prox/RFID mark3 RFID instrument                 
-#db# bootrom: master/v1.1.0-195-g9262311-suspect 2015-01-30 15:02:57                 
-#db# os: master/v1.1.0-214-g146c201-suspect 2015-02-05 20:12:15                 
-#db# HF FPGA image built on 2015/01/15 at 12:19:06                 
-uC: AT91SAM7S256 Rev B          
+Prox/RFID mark3 RFID instrument          
+bootrom: master/v2.2.0-142-g7ede3c7-dirty-suspect 2016-02-03 06:16:11
+os: master/v2.2.0-142-g7ede3c7-dirty-suspect 2016-02-03 06:16:12
+LF FPGA image built for 2s30vq100 on 2015/03/06 at 07:38:04
+HF FPGA image built for 2s30vq100 on 2015/11/ 2 at  9: 8: 8
+          
+uC: AT91SAM7S512 Rev B          
 Embedded Processor: ARM7TDMI          
-Nonvolatile Program Memory Size: 256K bytes          
+Nonvolatile Program Memory Size: 512K bytes. Used: 167362 bytes (32). Free: 356926 bytes (68).          
 Second Nonvolatile Program Memory Size: None          
 Internal SRAM Size: 64K bytes          
 Architecture Identifier: AT91SAM7Sxx Series          
