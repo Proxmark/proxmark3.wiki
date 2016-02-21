@@ -86,6 +86,60 @@ Take an old CD case and cut four rectangles out of it by using a ruler and a box
 * The enamelled wire is quite fragile, consider taping the enamelled wire ends, and the hirose cable against the antenna with electrical tape.
 * Hopefully you should have a 38v+ LF antenna
 
+#### LF antenna
+
+For this I used:
+
+* 0.25mm enamel wire
+  * The thinnest I could find locally
+* a USB socket
+  * ...stolen from an old PC case
+* an old (empty) wire reel
+  * Inner diameter was 25mm, outer diameter was 55mm
+  * The label said it originally came with 25ft of 22AWG wire.
+
+The USB socket should be wired as follows:
+
+```
++-----------+
+|           |
+| XXXXXXXXX |  -- plastic section
+|  1 2 3 4  |  -- pins
+|           |
++-----------+
+```
+
+* Pin 1: TP3 (HF antenna)
+* Pin 2: TP4 (HF antenna)
+* Pin 3: TP2 (LF antenna)
+* Pin 4: TP5 (LF antenna)
+
+As this is only an LF antenna, only Pin 3 and 4 are connected.  You could get fancy and also setup some coils for HF operation, but I already bought a HF antenna board.
+
+I started out by creating the coil with 100 turns of enamel wire.  I then hooked it up to the PM3, and ran `hw tune`:
+
+```
+# LF antenna:  6.74 V @   125.00 kHz
+# LF antenna:  6.60 V @   134.00 kHz
+# LF optimal: 44.41 V @   250.00 kHz
+```
+
+_RF coils for dummies_: when the optimal frequency is too high, you need more wire.  When the optimal frequency is too low, you need less wire.  The antenna might sometimes still work, even if it is outside the target of 20-45v.
+
+In my coil, I didn't have enough turns of wire, because the LF optimal frequency was too high.  I could sometimes read LF cards with this antenna, but it was not reliable.  I needed to double the length of wire, because the optimal frequency was twice as high as it should be.
+
+I added another 110 turns of enamel wire (for 210 turns total), joining it to the previous piece of wire I had cut.  I then ran `hw tune` again and got a much better result:
+
+```
+# LF antenna: 30.39 V @   125.00 kHz
+# LF antenna: 44.27 V @   134.00 kHz
+# LF optimal: 44.27 V @   127.66 kHz
+```
+
+The range I was aiming for was 20-45v on both 125 kHz and 134 kHz frequencies, and this antenna hit the sweet spot.  I could have made the LF antenna slightly longer, but for 125 kHz tags it was very reliable.
+
+I printed some plastic pieces to shroud the USB port and reinforce each end of the wire reel.  And then, I had a good antenna! :smile: 
+
 ### Antenna Building tips
 Those various tips were taken from forum posts :
 
