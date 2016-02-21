@@ -6,6 +6,7 @@
 * [Antenna examples](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-examples)
     * [Roel's HF Hirose antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#roels-HF-hirose-antenna)
     * [D18c7db's LF Antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#D18c7db's-LF-Antenna)
+    * [LF antenna](https://github.com/Proxmark/proxmark3/wiki/Antennas#lf-antenna)
 * [Antenna building tips](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-building-tips)
 * [Antenna and tag orientation](https://github.com/Proxmark/proxmark3/wiki/Antennas#antenna-and-tag-orientation)
 * [Where to buy](https://github.com/Proxmark/proxmark3/wiki/Antennas#where-to-buy)
