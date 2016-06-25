@@ -13,7 +13,7 @@
 ### Before you start
 This document has been created assuming that you have read the relevant [GettingStarted guide](https://github.com/Proxmark/proxmark3/wiki/GettingStarted) and configured your development environment accordingly.
 
-DO NOT TRY TO RUN A PROXMARK DEVICE IN A VIRTUAL MACHINE ENVIRONMENT. THE USB WILL BE PROBLEMATIC.
+Note: Some have problems running the Proxmark3 in a virtual machine environment. The USB can be problematic.
 
 For Windows users - Everything in this document is done from the Minimalist GNU terminal window. Start by running "runme.bat".
 
