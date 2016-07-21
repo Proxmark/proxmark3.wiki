@@ -8,7 +8,7 @@
 1. Open a terminal: (Command-SPACE Terminal)
 
 2. Download and install components essential to build the Proxmark from  source:
-*Option 1) Usign MacPorts
+*Option 1) Using MacPorts
   sudo port install p7zip readline libusb libusb-compat perl5 wget qt5 arm-none-eabi-gcc pkgconfig
 *Option 2) Using HomeBrew
   brew tap nitsky/stm32
