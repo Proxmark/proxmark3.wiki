@@ -1,14 +1,18 @@
 ==Preparing Environment With MacPorts==
 *An apple computer running OSX with an available USB port.
 *This guide will most likely work with :  OSX 10.7 (Lion), 10.8 (Mountain Lion), 10.9 (Mavericks), 10.10 (Yosemite)
-*MacPorts installed: http://www.macports.org
+*MacPorts installed: http://www.macports.org or Homebrew installed: http://brew.sh
 *Xcode installed: https://developer.apple.com/technologies/tools/
 
 ===Preparing Proxmark3 Software===
 1. Open a terminal: (Command-SPACE Terminal)
 
-2. Use MacPorts to download (and install) components essential to build the Proxmark from  source: 
- sudo port install p7zip readline libusb libusb-compat perl5 wget qt5 arm-none-eabi-gcc pkgconfig
+2. Download and install components essential to build the Proxmark from  source:
+*Option 1) Usign MacPorts
+  sudo port install p7zip readline libusb libusb-compat perl5 wget qt5 arm-none-eabi-gcc pkgconfig
+*Option 2) Using HomeBrew
+  brew tap nitsky/stm32
+  brew install readline libusb p7zip libusb-compat wget qt5 pkgconfig arm-none-eabi-gcc
 
 3. Install Xcode from the AppStore, this will install the compiler and toolchain ; gcc, make, etc.
 
