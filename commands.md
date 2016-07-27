@@ -153,16 +153,22 @@ hf legic fill            |N       |<offset> <length> <value> -- Fill/Write tag w
 command                  |offline |description
 -------                  |------- |-----------
 hf iclass help           |Y       |This help
-hf iclass list           |N       |[Deprecated] List iClass history
-hf iclass snoop          |N       |Eavesdrop iClass communication
-hf iclass sim            |N       |Simulate iClass tag
-hf iclass reader         |N       |Read an iClass tag
-hf iclass replay         |N       |Read an iClass tag via Reply Attack
-hf iclass dump           |N       |Authenticate and Dump iClass tag
-hf iclass write          |N       |Authenticate and Write iClass block
-hf iclass loclass        |Y       |Use loclass to perform bruteforce of reader attack dump
-hf iclass eload          |N       |[experimental] Load data into iclass emulator memory
+hf iclass calcnewkey     |Y       |Calc Diversified keys (blocks 3 & 4) to write new keys
+hf iclass clone          |N       |Authenticate and Clone from iClass bin file
 hf iclass decrypt        |Y       |Decrypt tagdump
+hf iclass dump           |N       |Authenticate and Dump iClass tag
+hf iclass eload          |N       |Load data into iclass emulator memory
+hf iclass encryptblk     |Y       |Encrypt given block data
+hf iclass list           |N       |[Deprecated] List iClass history
+hf iclass loclass        |Y       |Use loclass to perform bruteforce of reader attack dump
+hf iclass managekeys     |Y       |Manage the keys to use with iClass
+hf iclass readblk        |N       |Authenticate and Read iClass block
+hf iclass reader         |N       |Read an iClass tag
+hf iclass readtagfile    |Y       |Display Content from tagfile
+hf iclass replay         |N       |Read an iClass tag via Reply Attack
+hf iclass sim            |N       |Simulate iClass tag
+hf iclass snoop          |N       |Eavesdrop iClass communication
+hf iclass writeblk       |N       |Authenticate and Write iClass block
 
 
 ### hf mf
@@ -335,11 +341,14 @@ lf t55xx help            |Y       |This help
 lf t55xx config          |Y       |Set/Get T55XX configuration (modulation, inverted, offset, rate)
 lf t55xx detect          |N       |[1] Try detecting the tag modulation from reading the configuration block.
 lf t55xx read            |N       |<block> [password] -- Read T55xx block data (page 0) [optional password]
+lf t55xx resetread       |N       |Send Reset chip Cmd then lf read the stream to attempt to identify the start of it (needs a demod and/or plot after)
 lf t55xx write           |N       |<block> <data> [password] -- Write T55xx block data (page 0) [optional password]
 lf t55xx trace           |N       |[1] Show T55xx traceability data (page 1/ blk 0-1)
 lf t55xx info            |N       |[1] Show T55xx configuration data (page 0/ blk 0)
 lf t55xx dump            |N       |[password] Dump T55xx card block 0-7. [optional password]
 lf t55xx special         |N       |Show block changes with 64 different offsets
+lf t55xx wakeup          |N       |Send AOR wakeup command
+lf t55xx wipe            |N       |[q] Wipe a T55xx tag and set defaults (will destroy any data on tag)
 
 ### lf pcf7931
 
