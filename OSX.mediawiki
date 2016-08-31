@@ -13,6 +13,13 @@
 *Option 2) Using HomeBrew
   brew tap nitsky/stm32
   brew install readline libusb p7zip libusb-compat wget qt5 pkgconfig arm-none-eabi-gcc
+If you choose to use HomeBrew, you need add QT to PKG_CONFIG_PATH so that pkg-config can find QT5.
+  export PKG_CONFIG_PATH=/usr/local/Cellar/qt5/5.6.1-1/lib/pkgconfig/
+And you need add moc_location in Qt5Core.pc file.
+  export QT_PKG_CONFIG_QT5CORE=`find /usr -name Qt5Core.pc 2>/dev/null`
+  chmod 666 $QT_PKG_CONFIG_QT5CORE
+  echo "moc_location=\${prefix}/bin/moc" >> $QT_PKG_CONFIG_QT5CORE
+  chmod 444 $QT_PKG_CONFIG_QT5CORE
 
 3. Install Xcode from the AppStore, this will install the compiler and toolchain ; gcc, make, etc.
 
