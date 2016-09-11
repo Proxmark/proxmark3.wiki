@@ -20,6 +20,8 @@ And you need add moc_location in Qt5Core.pc file.
   chmod 666 $QT_PKG_CONFIG_QT5CORE
   echo "moc_location=\${prefix}/bin/moc" >> $QT_PKG_CONFIG_QT5CORE
   chmod 444 $QT_PKG_CONFIG_QT5CORE
+In order to avoid any compilation error related to readline you must force link creation:
+  brew link --force readline
 
 3. Install Xcode from the AppStore, this will install the compiler and toolchain ; gcc, make, etc.
 
