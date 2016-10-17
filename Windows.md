@@ -101,7 +101,7 @@ old flasher exe with -b option).bat</span></i></p>
 115%;color:#00B050'>PROCEDURE</span></b><span lang=EN-US>:</span></p>
 
 <p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>1 –</span></b><span
-lang=EN-US>  Disconnect PM3 form USB</span></p>
+lang=EN-US>  Disconnect PM3 from USB</span></p>
 
 <p class=MsoNormal><b><span lang=EN-US style='color:#00B050'>2 –</span></b><span
 lang=EN-US> Launch <b>FLASH NEW Bootrom <i>(uses old flasher exe with -b
