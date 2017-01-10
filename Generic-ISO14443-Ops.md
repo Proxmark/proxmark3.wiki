@@ -74,7 +74,7 @@ End: 1345850804
 With this the Proxmark can emulate an ISO 14443 compliant RFID card. _No more information available, feel free to add some_
 
 ##### hf 14a snoop
-In this mode the Proxmark will log all traffic between RFID readers and devices in range until the hardware button is pressed. The logged traffic can then be printed with hf 14a list.
+In this mode the Proxmark will log all traffic between RFID readers and devices in range until the hardware button is pressed. The logged traffic can then be printed with hf list 14a
 
 ##### hf 14a raw
 This option allows to send standard ISO14443A or non-standard ISO14443A commands to a ISO14443A compatible tags. This command supports crc auto-calculation and also partial byte sending (useful in case of proprietary commands as happens with mifare of mifare-chinese-changeable-UID tags which uses some 7bits commands).
