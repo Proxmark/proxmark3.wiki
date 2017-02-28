@@ -263,7 +263,7 @@ lf snoop                 |N       |Snoop LF (use `lf config` to set parameters) 
 lf vchdemod              |Y       |['clone'] -- Demodulate samples for VeriChip (decimate first)
 
 
-### lf em4x
+### lf em
 
  { EM RFIDs... }
 
