@@ -265,22 +265,22 @@ lf vchdemod              |Y       |['clone'] -- Demodulate samples for VeriChip 
 
 ### lf em4x
 
- { EM4X RFIDs... }
+ { EM RFIDs... }
 
 command                  |offline |description
 -------                  |------- |-----------
-lf em4x help             |Y       |This help
-lf em4x em410xdemod      |N       |[findone] -- Extract ID from EM410x tag (option 0 for continuous loop, 1 for only 1 tag)
-lf em4x em410xread       |Y       |[clock rate] -- Extract ID from EM410x tag in GraphBuffer
-lf em4x em410xsim        |N       |<UID> -- Simulate EM410x tag
-lf em4x em410xwatch      |N       |['h'] -- Watches for EM410x 125/134 kHz tags (option 'h' for 134)
-lf em4x em410xspoof      |N       |['h'] --- Watches for EM410x 125/134 kHz tags, and replays them. (option 'h' for 134)
-lf em4x em410xwrite      |N       |<UID> <'0' T5555> <'1' T55x7> [clock rate] -- Write EM410x UID to T5555(Q5) or T55x7 tag, optionally setting clock rate
-lf em4x em4x50read       |Y       |Extract data from EM4x50 tag
-lf em4x readword         |Y       |<Word> -- Read EM4xxx word data
-lf em4x readwordPWD      |Y       |<Word> <Password> -- Read EM4xxx word data in password mode
-lf em4x writeword        |Y       |<Data> <Word> -- Write EM4xxx word data
-lf em4x writewordPWD     |Y       |<Data> <Word> <Password> -- Write EM4xxx word data in password mode
+lf em help               |Y       |This help
+lf em 410xdemod          |N       |[findone] -- Extract ID from EM410x tag (option 0 for continuous loop, 1 for only 1 tag)
+lf em 410xread           |Y       |[clock rate] -- Extract ID from EM410x tag in GraphBuffer
+lf em 410xsim            |N       |<UID> -- Simulate EM410x tag
+lf em 410xwatch          |N       |['h'] -- Watches for EM410x 125/134 kHz tags (option 'h' for 134)
+lf em 410xspoof          |N       |['h'] --- Watches for EM410x 125/134 kHz tags, and replays them. (option 'h' for 134)
+lf em 410xwrite          |N       |<UID> <'0' T5555> <'1' T55x7> [clock rate] -- Write EM410x UID to T5555(Q5) or T55x7 tag, optionally setting clock rate
+lf em 4x50read           |Y       |Extract data from EM4x50 tag
+lf em 4x05dump           |Y       |<PWD> -- Read all EM4x05/EM4x69 words
+lf em 4x05info           |Y       |<PWD> -- Read and output EM4x05/EM4x69 chip info
+lf em 4x05readword       |Y       |<Word> <PWD> -- Read EM4x05/EM4x69 word data
+lf em 4x05writeword      |Y       |<Data> <Word> <PWD> -- Write EM4x05/EM4x69 word data
 
 
 ### lf hid
