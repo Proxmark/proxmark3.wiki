@@ -13,7 +13,7 @@
   * [Linux (Ubuntu)](Ubuntu Linux)
   * [Linux (Gentoo)](Gentoo Linux)
   * [Windows](Windows)
-  * [OSX] (OSX)
+  * [MacOS] (MacOS)
  * *Usage*
   * [Running the PM3]
   * [Commands Reference Manual] (commands)
