@@ -1,6 +1,8 @@
 Proxmark3 command dump
 ======================
 
+When in doubt of how to use a command try the command with an h after it to see if it has a help.
+
 Some commands are available only if a Proxmark is actually connected.
 Check column "offline" for their availability.
 
