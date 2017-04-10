@@ -15,7 +15,6 @@
   * [Windows](Windows)
   * [MacOS](MacOS)
 ### *Usage*
-  * [Running the PM3](Running-the-PM3)
   * [Commands Reference Manual](commands)
   * [Supported Tags](Information-on-the-main-RFID-tags-supported-by-ProxmarkIII)
 #### Low Frequency(125-134kHz)
