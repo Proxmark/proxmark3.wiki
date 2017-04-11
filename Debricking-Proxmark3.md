@@ -1,9 +1,9 @@
-##Debricking Proxmark3 with a BusPirate
+## Debricking Proxmark3 with a BusPirate
 
-###Source
+### Source
 * http://umeahackerspace.se/2013/03/21/bus-pirate-saves-the-day-proxmark3-jtag-flashing/
 
-###Preparation
+### Preparation
 * You need a BusPirate that supports firmware v5.9+ 
   * [Bus-Pirate Firmware V6.1](http://code.google.com/p/dangerous-prototypes-open-hardware/downloads/detail?name=BusPirate.package.v6.1.zip&can=2&q=)
 * Download and install [OpenOCD](http://openocd.sourceforge.net/)
@@ -15,7 +15,7 @@ Once you have a bus pirate with the right firmware and Openocd compiled, navigat
 Download the following configuration file for opened, '''don't forget to change the Buspirate_Port''' to one that matches your system
 
 **at91sam7s512-buspirate.cfg** 
-<pre>
+```
 # Ports
 telnet_port 4444
 gdb_port 3333
@@ -67,41 +67,43 @@ gdb_memory_map enable
 sam7x.cpu configure -work-area-virt 0 -work-area-phys 0x00200000 -work-area-size 0x10000 -work-area-backup 0
 flash bank sam7x512.flash.0 at91sam7 0 0 0 0 sam7x.cpu 0 0 0 0 0 0 0 18432
 flash bank sam7x512.flash.1 at91sam7 0 0 0 0 sam7x.cpu 1 0 0 0 0 0 0 18432
-</pre>
-###Connecting the Bus-pirate to the Promxmark3
+```
+
+### Connecting the Bus-pirate to the Promxmark3
 Wire up the Bus-pirate to the proxmark as follows (assuming sparkfun cable):
 * Black - Pin 20 -GND
 * Brown - Pin 13- MISO/TDO
 * Yellow - Pin 9 - CLK
 * Red - Pin 7 - TMS
 * Orange - Pin 5 - MOSI/TDI
-####Pin locations
+
+#### Pin locations
 * Pin 1 = top-leftmost pin,
 * Pin 2 = top-rightmost pin (close to the button)
 * Pin 20 = bottom-rightmost pin
 
-![](http://cdn.umeahackerspace.se/wp-content/uploads/2013/03/Ulink_arm20pin_proxmark.gif)
+![](https://web-beta.archive.org/web/20160529190451/https://umeahackerspace.se/wp-content/uploads/2013/03/Ulink_arm20pin_proxmark.gif)
 
-###Time To Play in the JTAG State-Machine
+### Time To Play in the JTAG State-Machine
 Execute Openocd:
 `OpenOCD -f at91sam7s512-buspirate.cfg `
 then
 `telnet localhost 4444 `
 and you will get OpenOCD prompt
 
-####halting the proxmark
+#### halting the proxmark
 `halt`
 
-####Flash memory
+#### Flash memory
 * `flash erase_sector 0 0 15`
 * `flash erase_sector 1 0 15`
 
-####Write the new firmware
+#### Write the new firmware
 Assuming your in the root of the Proxmark source code repository, and have already compiled the firmware issuing the make command.
 * `flash write_image ./armsrc/obj/fullimage.elf`
 * `flash write_image ./bootrom/obj/bootrom.elf`
 
-####Troubleshooting
+#### Troubleshooting
 I can't overwrite my flash and get the error "Lock Error Bit Detected":
 ```
 > flash erase_sector 0 0 15
