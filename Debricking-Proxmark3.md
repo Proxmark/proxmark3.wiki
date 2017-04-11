@@ -1,12 +1,14 @@
-## Debricking Proxmark3 with a BusPirate
+# Debricking Proxmark3 with a BusPirate
 
-### Source
+## Source
 * http://umeahackerspace.se/2013/03/21/bus-pirate-saves-the-day-proxmark3-jtag-flashing/
 
-### Preparation
+## Preparation
 * You need a BusPirate that supports firmware v5.9+ 
   * [Bus-Pirate Firmware V6.1](http://code.google.com/p/dangerous-prototypes-open-hardware/downloads/detail?name=BusPirate.package.v6.1.zip&can=2&q=)
-* Download and install [OpenOCD](http://openocd.sourceforge.net/)
+* Download and install [OpenOCD](http://openocd.sourceforge.net/) _Note:_ OpenOCD is available in many Linux distributions.  Within these packages, OpenOCD will often ship with a number of sample configurations compatible with devices like the Segger J-Link (& compatible clones) and other JTAG interfaces.  
+
+The configuration below is annotated into "General", "Interface", and "Chipset" sections.  It should be noted that while the BusPirate is used in these directions, the directions have been proven to work with other interfaces as well. 
 
 Using OpenOCD with bus-pirate support allows us to very cheaply interact with the AT91SAM chipset that is the Proxmark's main Micro-controller.
 
@@ -16,10 +18,12 @@ Download the following configuration file for opened, '''don't forget to change 
 
 **at91sam7s512-buspirate.cfg** 
 ```
+## General OpenOCD configuration
 # Ports
 telnet_port 4444
 gdb_port 3333
 
+## Interface configuration section
 # Interface
 interface buspirate
 buspirate_port /dev/ttyUSB0
@@ -37,6 +41,7 @@ buspirate_mode normal
 # Pull-up state: enabled = 1 or disabled = 0
 buspirate_pullup 1
 
+## Chipset configuration section
 # use combined on interfaces or targets that can't set TRST/SRST separately
 reset_config srst_only srst_pulls_trst
 
@@ -71,13 +76,16 @@ flash bank sam7x512.flash.1 at91sam7 0 0 0 0 sam7x.cpu 1 0 0 0 0 0 0 18432
 
 ### Connecting the Bus-pirate to the Promxmark3
 Wire up the Bus-pirate to the proxmark as follows (assuming sparkfun cable):
-* Black - Pin 20 -GND
-* Brown - Pin 13- MISO/TDO
-* Yellow - Pin 9 - CLK
-* Red - Pin 7 - TMS
-* Orange - Pin 5 - MOSI/TDI
 
-#### Pin locations
+|Color|Pin #|Function|
+|-----|-----|--------|
+|Black|Pin 20|GND|
+|Brown|Pin 13|MISO/TDO|
+|Yellow|Pin 9|CLK|
+|Red|Pin 7|TMS|
+|Orange|Pin 5|MOSI/TDI|
+
+### Pin locations
 * Pin 1 = top-leftmost pin,
 * Pin 2 = top-rightmost pin (close to the button)
 * Pin 20 = bottom-rightmost pin
@@ -91,19 +99,22 @@ then
 `telnet localhost 4444 `
 and you will get OpenOCD prompt
 
-#### halting the proxmark
+### Halting the proxmark
 `halt`
 
-#### Flash memory
+## Working with flash memory
+
+### Erase flash contents
+_Note: On some chips, there is no "Bank 1"._
 * `flash erase_sector 0 0 15`
 * `flash erase_sector 1 0 15`
 
-#### Write the new firmware
+### Write the new firmware
 Assuming your in the root of the Proxmark source code repository, and have already compiled the firmware issuing the make command.
 * `flash write_image ./armsrc/obj/fullimage.elf`
 * `flash write_image ./bootrom/obj/bootrom.elf`
 
-#### Troubleshooting
+## Troubleshooting
 I can't overwrite my flash and get the error "Lock Error Bit Detected":
 ```
 > flash erase_sector 0 0 15
