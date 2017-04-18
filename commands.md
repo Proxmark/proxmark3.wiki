@@ -21,20 +21,20 @@ command                  |offline |description
 -------                  |------- |-----------
 data help                |Y       |This help
 data askedgedetect       |Y       |[threshold] Adjust Graph for manual ask demod using the length of sample differences to detect the edge of a wave (use 20-45, def:25)
-data askem410xdemod      |Y       |[clock] [invert<0 or 1>] [maxErr] -- Demodulate an EM410x tag from GraphBuffer (args optional)
-data askgproxiidemod     |Y       |Demodulate a G Prox II tag from GraphBuffer
+<s>data askem410xdemod      |Y       |[clock] [invert<0 or 1>] [maxErr] -- Demodulate an EM410x tag from GraphBuffer (args optional)</s>
+<s>data askgproxiidemod     |Y       |Demodulate a G Prox II tag from GraphBuffer</s>
 data autocorr            |Y       |[window length] [g] -- Autocorrelation over window - g to save back to GraphBuffer (overwrite)
 data biphaserawdecode    |Y       |[offset] [invert<0 or 1>] [maxErr] -- Biphase decode bin stream in DemodBuffer (offset = 0 or 1 bits to shift the decode start) (when inverted it is Diphase decode)
 data bitsamples          |N       |Get raw samples as bitstring
 data buffclear           |Y       |Clear sample buffer and graph window
 data dec                 |Y       |Decimate samples
 data detectclock         |Y       |[modulation] Detect clock rate of wave in GraphBuffer (options: 'a','f','n','p' for ask, fsk, nrz, psk respectively)
-data fdxbdemod           |Y       |Demodulate a FDX-B ISO11784/85 Diphase tag from GraphBuffer
-data fskawiddemod        |Y       |Demodulate an AWID FSK tag from GraphBuffer
-data fskhiddemod         |Y       |Demodulate a HID FSK tag from GraphBuffer
-data fskiodemod          |Y       |Demodulate an IO Prox FSK tag from GraphBuffer
-data fskpyramiddemod     |Y       |Demodulate a Pyramid FSK tag from GraphBuffer
-data fskparadoxdemod     |Y       |Demodulate a Paradox FSK tag from GraphBuffer
+<s>data fdxbdemod           |Y       |Demodulate a FDX-B ISO11784/85 Diphase tag from GraphBuffer</s>
+<s>data fskawiddemod        |Y       |Demodulate an AWID FSK tag from GraphBuffer</s>
+<s>data fskhiddemod         |Y       |Demodulate a HID FSK tag from GraphBuffer</s>
+<s>data fskiodemod          |Y       |Demodulate an IO Prox FSK tag from GraphBuffer</s>
+<s>data fskpyramiddemod     |Y       |Demodulate a Pyramid FSK tag from GraphBuffer</s>
+<s>data fskparadoxdemod     |Y       |Demodulate a Paradox FSK tag from GraphBuffer</s>
 data getbitstream        |Y       |Convert GraphBuffer's >=1 values to 1 and <1 to 0
 data grid                |Y       |<x> <y> -- overlay grid on graph window, use zero value to turn off either
 data hexsamples          |N       |<bytes> [<offset>] -- Dump big buffer as hex bytes
@@ -43,12 +43,13 @@ data hpf                 |Y       |Remove DC offset from trace
 data load                |Y       |<filename> -- Load trace (to graph window
 data ltrim               |Y       |<samples> -- Trim samples from left of trace
 data rtrim               |Y       |<location to end trace> -- Trim samples from right of trace
+data mtrim               |Y       |<start> <stop> -- Trim out samples from the specified start to the specified stop
 data manrawdecode        |Y       |[invert] [maxErr] -- Manchester decode binary stream in DemodBuffer
 data norm                |Y       |Normalize max/min to +/-128
 data plot                |Y       |Show graph window (hit 'h' in window for keystroke help)
 data printdemodbuffer    |Y       |[x] [o <offset>] -- print the data in the DemodBuffer - 'x' for hex output 'o' to shift binary by offset amount
-data pskindalademod      |Y       |[clock] [invert<0 or 1>] -- Demodulate an indala tag (PSK1) from GraphBuffer (args optional)
-data psknexwatchdemod    |Y       |Demodulate a NexWatch tag (nexkey, quadrakey) (PSK1) from GraphBuffer
+<s>data pskindalademod      |Y       |[clock] [invert<0 or 1>] -- Demodulate an indala tag (PSK1) from GraphBuffer (args optional)</s>
+<s>data psknexwatchdemod    |Y       |Demodulate a NexWatch tag (nexkey, quadrakey) (PSK1) from GraphBuffer</s>
 data rawdemod            |Y       |[modulation] ... <options> -see help (h option) -- Demodulate the data in the GraphBuffer and output binary
 data samples             |N       |[512 - 40000] -- Get raw samples for graph window (GraphBuffer)
 data save                |Y       |<filename> -- Save trace (from graph window)
@@ -264,39 +265,72 @@ lf simbidir              |N       |Simulate LF tag (with bidirectional data tran
 lf snoop                 |N       |Snoop LF (use `lf config` to set parameters) (needs a demod and/or plot after)
 lf vchdemod              |Y       |['clone'] -- Demodulate samples for VeriChip (decimate first)
 
+### lf awid
+
+ { AWID RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf awid help             |Y       |This help
+lf awid demod            |Y       |Demodulate an AWID FSK tag from the GraphBuffer
+lf awid read             |N       |['1'] Realtime AWID FSK read from the antenna (option '1' for one tag only)
+lf awid sim              |N       |<Facility-Code> <Card Number> -- AWID tag simulator
+lf awid clone            |N       |<Facility-Code> <Card Number> <Q5> -- Clone AWID to T55x7 (tag must be in range of antenna)
+
+
+### lf cotag
+
+ { COTAG CHIPs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf cotag help            |Y       |This help
+lf cotag demod           |Y       |Tries to decode a COTAG signal
+lf cotag read            |N       |Attempt to read and extract tag data
+
 
 ### lf em
 
- { EM RFIDs... }
+ { EM4X CHIPs & RFIDs... }
 
 command                  |offline |description
 -------                  |------- |-----------
 lf em help               |Y       |This help
-lf em 410xdemod          |N       |[findone] -- Extract ID from EM410x tag (option 0 for continuous loop, 1 for only 1 tag)
-lf em 410xread           |Y       |[clock rate] -- Extract ID from EM410x tag in GraphBuffer
+lf em 410xread           |N       |[clock rate] -- Extract ID from EM410x tag in GraphBuffer
+lf em 410xdemod          |Y       |[findone] -- Extract ID from EM410x tag (option 0 for continuous loop, 1 for only 1 tag)
 lf em 410xsim            |N       |<UID> -- Simulate EM410x tag
 lf em 410xwatch          |N       |['h'] -- Watches for EM410x 125/134 kHz tags (option 'h' for 134)
 lf em 410xspoof          |N       |['h'] --- Watches for EM410x 125/134 kHz tags, and replays them. (option 'h' for 134)
 lf em 410xwrite          |N       |<UID> <'0' T5555> <'1' T55x7> [clock rate] -- Write EM410x UID to T5555(Q5) or T55x7 tag, optionally setting clock rate
-lf em 4x50read           |Y       |Extract data from EM4x50 tag
 lf em 4x05dump           |N       |<PWD> -- Read all EM4x05/EM4x69 words
 lf em 4x05info           |N       |<PWD> -- Read and output EM4x05/EM4x69 chip info
 lf em 4x05readword       |N       |<Word> <PWD> -- Read EM4x05/EM4x69 word data
 lf em 4x05writeword      |N       |<Data> <Word> <PWD> -- Write EM4x05/EM4x69 word data
+lf em 4x50read           |Y       |Extract data from EM4x50 tag
 
 
-### lf indala
+### lf fdx
 
- { HID RFIDs... }
+ { FDX-B RFIDs... }
 
 command                  |offline |description
 -------                  |------- |-----------
-lf incala help              |Y       |This help
-lf indala demod             |Y       |[clock] [invert<0|1>]  -- Demodulate an indala tag (PSK1) from GraphBuffer (args optional)
-lf indala read              |N       |Read an Indala Prox tag from the antenna
-lf indala clone             |N       |<ID> ['l'] -- Clone HID to T55x7 (tag must be in antenna)(option 'l' for 84bit ID)
-lf indala altdemod          |T       |['224'] -- Alternative method to Demodulate samples for Indala 64 bit UID (option '224' for 224 bit)
+lf fdx help              |Y       |This help
+lf fdx demod             |Y       |Attempt to extract FDX-B ISO11784/85 data from the GraphBuffer
+lf fdx read              |N       |Attempt to read and extract FDX-B ISO11784/85 data
+lf fdx sim               |N       |<countryID> <animalID> Animal ID tag simulator
+lf fdx clone             |N       |<countryID> <animalID> Clone animal ID tag to T55x7 (or to q5/T5555)
 
+
+### lf gproxii
+
+ { G Prox II RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf gproxii help          |Y       |This help
+lf gproxii demod         |Y       |Demodulate a G Prox II tag from the GraphBuffer
+lf gproxii read          |N       |Attempt to read and Extract tag data from the antenna
 
 
 ### lf hid
@@ -306,20 +340,169 @@ lf indala altdemod          |T       |['224'] -- Alternative method to Demodulat
 command                  |offline |description
 -------                  |------- |-----------
 lf hid help              |Y       |This help
-lf hid fskdemod          |N       |['1'] Realtime HID FSK demodulator (option '1' for one tag only)
+lf hid demod             |Y       |Demodulate HID Prox from GraphBuffer
+lf hid read              |N       |['1'] Realtime HID FSK demodulator (option '1' for one tag only)
 lf hid sim               |N       |<ID> -- HID tag simulator
 lf hid clone             |N       |<ID> ['l'] -- Clone HID to T55x7 (tag must be in antenna)(option 'l' for 84bit ID)
 
 
+### lf hitag
+
+ { Hitag tags and transponders... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf hitag help            |Y       |This help
+lf hitag list            |N       |<outfile> List Hitag trace history
+lf hitag reader          |N       |Act like a Hitag Reader
+lf hitag sim             |N       |<infile> Simulate Hitag transponder
+lf hitag snoop           |N       |Eavesdrop Hitag communication
+lf hitag writer          |N       |Act like a Hitag Writer
+lf hitag simS            |N       |<hitagS.hts> Simulate HitagS transponder
+lf hitag checkCallenges  |Y       |<challenges.cc> test all challenges
+
+
 ### lf io
 
- { ioProx tags... }
+ { ioProx RFIDs... }
 
 command                  |offline |description
 -------                  |------- |-----------
 lf io help               |Y       |This help
-lf io fskdemod           |N       |['1'] Realtime IO FSK demodulator (option '1' for one tag only)
+lf io demod              |Y       |Demodulate IO Prox tag from the GraphBuffer
+lf io read               |N       |['1'] Realtime IO FSK demodulator (option '1' for one tag only)
 lf io clone              |N       |Clone ioProx Tag
+
+
+### lf indala
+
+ { INDALA RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf indala help              |Y       |This help
+lf indala demod             |Y       |[clock] [invert<0|1>]  -- Demodulate an indala tag (PSK1) from GraphBuffer (args optional)
+lf indala read              |N       |Read an Indala Prox tag from the antenna
+lf indala clone             |N       |<ID> ['l'] -- Clone HID to T55x7 (tag must be in antenna)(option 'l' for 84bit ID)
+lf indala altdemod          |T       |['224'] -- Alternative method to Demodulate samples for Indala 64 bit UID (option '224' for 224 bit)
+
+
+### lf jablotron
+
+ { JABLOTRON RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf jablotron help        |Y       |This help
+lf jablotron demod       |Y       |Attempt to read and extract tag data from the GraphBuffer
+lf jablotron read        |N       |Attempt to read and extract tag data from the antenna
+lf jablotron clone       |N       |<fullcode> clone jablotron tag
+lf jablotron sim         |N       |<fullcode> simulate jablotron tag
+
+
+### lf nexwatch
+
+ { NexWatch RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf nexwatch help         |Y       |This help
+lf nexwatch demod        |Y       |Demodulate a NexWatch tag (nexkey, quadrakey) from the GraphBuffer
+lf nexwatch read         |N       |Attempt to read and extract tag data from the antenna
+
+
+### lf noralsy
+
+ { Noralsy RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf noralsy help          |Y       |This help
+lf noralsy demod         |Y       |Attempt to read and extract tag data from the GraphBuffer
+lf noralsy read          |N       |Attempt to read and extract tag data from the antenna
+lf noralsy clone         |N       |<ID> <year> clone Noralsy tag
+lf noralsy sim           |N       |<ID> <year> simulate Noralsy tag
+
+
+### lf paradox
+
+ { Paradox RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf paradox help          |Y       |This help
+lf paradox demod         |Y       |Attempt to read and extract tag data from the GraphBuffer
+lf paradox read          |N       |Attempt to read and extract tag data from the antenna
+
+
+### lf pcf7931
+
+ {PCF7931 CHIPs...}
+
+command                  |offline |description
+-------                  |------- |-----------
+lf pcf7931 help          |Y       |This help
+lf pcf7931 read          |N       |Read content of a PCF7931 transponder
+lf pcf7931 write         |N       |Write data on a PCF7931 transponder.
+lf pcf7931 config        |N       |Configure the password, the tags initialization delay and time offsets (optional)
+
+
+### lf presco
+
+ { Presco RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf presco help           |Y       |This help
+lf presco read           |N       |Attempt to read and extract tag data from the antenna
+lf presco clone          |Y       |d <9 digit ID> or h <hex> [Q5] clone presco tag
+lf presco sim            |Y       |d <9 digit ID> or h <hex> simulate presco tag
+
+
+### lf pyramid
+
+ { Pyramid RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf pyramid help          |Y       |This help
+lf pyramid demod         |Y       |Attempt to read and extract tag data from the GraphBuffer
+lf pyramid read          |N       |Attempt to read and extract tag data from the antenna
+lf pyramid clone         |N       |<Facility-Code> <Card Number>  clone pyramid tag
+lf pyramid sim           |N       |<Facility-Code> <Card Number>  simulate pyramid tag
+
+
+### lf securakey
+
+ { Securakey RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf securakey help        |Y       |This help
+lf securakey demod       |Y       |Attempt to read and extract tag data from the GraphBuffer
+lf securakey read        |N       |Attempt to read and extract tag data from the antenna
+
+
+### lf t55xx
+
+ { T55xx RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf t55xx help            |Y       |This help
+lf t55xx bruteforce      |Y       |<start password> <end password> [i <*.dic>] Simple bruteforce attack to find password
+lf t55xx config          |Y       |Set/Get T55XX configuration (modulation, inverted, offset, rate)
+lf t55xx detect          |N       |[1] Try detecting the tag modulation from reading the configuration block.
+lf t55xx p1detect        |N       |[1] Try detecting if this is a t55xx tag by reading page 1
+lf t55xx read            |N       |<block> [password] -- Read T55xx block data (page 0) [optional password]
+lf t55xx resetread       |N       |Send Reset chip Cmd then lf read the stream to attempt to identify the start of it (needs a demod and/or plot after)
+lf t55xx write           |N       |b <block> d <data> p [password] [t] [1] -- Write T55xx block data ([1] for page 1) 
+lf t55xx trace           |N       |[1] Show T55xx traceability data (page 1/ blk 0-1)
+lf t55xx info            |N       |[1] Show T55xx configuration data (page 0/ blk 0)
+lf t55xx dump            |N       |[password] Dump T55xx card block 0-7. [optional password]
+lf t55xx special         |N       |Show block changes with 64 different offsets
+lf t55xx wakeup          |N       |Send AOR wakeup command
+lf t55xx wipe            |N       |[q] Wipe a T55xx tag and set defaults (will destroy any data on tag)
 
 
 ### lf ti
@@ -334,46 +517,30 @@ lf ti read               |N       |Read and decode a TI 134 kHz tag
 lf ti write              |N       |Write new data to a r/w TI 134 kHz tag
 
 
-### lf hitag
+### lf viking
 
- { Hitag tags and transponders... }
-
-command                  |offline |description
--------                  |------- |-----------
-lf hitag help            |Y       |This help
-lf hitag list            |Y       |List Hitag trace history
-lf hitag reader          |Y       |Act like a Hitag Reader
-lf hitag sim             |Y       |Simulate Hitag transponder
-lf hitag snoop           |Y       |Eavesdrop Hitag communication
-
-
-### lf t55xx
-
- { T55xx RFIDs... }
+ { Pyramid RFIDs... }
 
 command                  |offline |description
 -------                  |------- |-----------
-lf t55xx help            |Y       |This help
-lf t55xx config          |Y       |Set/Get T55XX configuration (modulation, inverted, offset, rate)
-lf t55xx detect          |N       |[1] Try detecting the tag modulation from reading the configuration block.
-lf t55xx read            |N       |<block> [password] -- Read T55xx block data (page 0) [optional password]
-lf t55xx resetread       |N       |Send Reset chip Cmd then lf read the stream to attempt to identify the start of it (needs a demod and/or plot after)
-lf t55xx write           |N       |<block> <data> [password] -- Write T55xx block data (page 0) [optional password]
-lf t55xx trace           |N       |[1] Show T55xx traceability data (page 1/ blk 0-1)
-lf t55xx info            |N       |[1] Show T55xx configuration data (page 0/ blk 0)
-lf t55xx dump            |N       |[password] Dump T55xx card block 0-7. [optional password]
-lf t55xx special         |N       |Show block changes with 64 different offsets
-lf t55xx wakeup          |N       |Send AOR wakeup command
-lf t55xx wipe            |N       |[q] Wipe a T55xx tag and set defaults (will destroy any data on tag)
+lf viking help           |Y       |This help
+lf viking demod          |Y       |Attempt to read and extract tag data from the GraphBuffer
+lf viking read           |N       |Attempt to read and extract tag data from the antenna
+lf viking clone          |N       |<8 digit ID number> clone viking tag
+lf viking sim            |N       |<8 digit ID number> simulate viking tag
 
-### lf pcf7931
 
- {PCF7931 RFIDs...}
+### lf visa2000
+
+ { Visa2000 RFIDs... }
 
 command                  |offline |description
 -------                  |------- |-----------
-lf pcf7931 help          |Y       |This help
-lf pcf7931 read          |Y       |Read content of a PCF7931 transponder
+lf visa2000 help         |Y       |This help
+lf visa2000 demod        |Y       |Attempt to read and extract tag data from the GraphBuffer
+lf visa2000 read         |N       |Attempt to read and extract tag data from the antenna
+lf visa2000 clone        |N       |<Hex ID number> clone Visa2000 tag
+lf visa2000 sim          |N       |<Hex ID number> simulate Visa2000 tag
 
 
 ### script
