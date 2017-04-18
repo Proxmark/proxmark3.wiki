@@ -252,8 +252,8 @@ lf help                  |Y       |This help
 lf cmdread               |N       |<off period> <'0' period> <'1' period> <command> ['h'] -- Modulate LF reader field to send command before read (all periods in microseconds) (option 'h' for 134)
 lf config                |N       |Set config for LF sampling, bit/sample, decimation, frequency
 lf flexdemod             |Y       |Demodulate samples for FlexPass
-lf indalademod           |Y       |['224'] -- Demodulate samples for Indala 64 bit UID (option '224' for 224 bit)
-lf indalaclone           |N       |<UID> ['l']-- Clone Indala to T55x7 (tag must be in antenna)(UID in HEX)(option 'l' for 224 UID
+<s>lf indalademod</s>          |Y       |['224'] -- Demodulate samples for Indala 64 bit UID (option '224' for 224 bit)
+<s>lf indalaclone</s>          |N       |<UID> ['l']-- Clone Indala to T55x7 (tag must be in antenna)(UID in HEX)(option 'l' for 224 UID
 lf read                  |N       |['s' silent] Read 125/134 kHz LF ID-only tag. Do 'lf read h' for help
 lf search                |Y       |[offline 1 or 0] ['u'] Read and Search for valid known tag (in offline mode it you can load first then search) - 'u' to search for unknown tags
 lf sim                   |N       |[GAP] -- Simulate LF tag from buffer with optional GAP (in microseconds)
@@ -283,6 +283,20 @@ lf em 4x05dump           |N       |<PWD> -- Read all EM4x05/EM4x69 words
 lf em 4x05info           |N       |<PWD> -- Read and output EM4x05/EM4x69 chip info
 lf em 4x05readword       |N       |<Word> <PWD> -- Read EM4x05/EM4x69 word data
 lf em 4x05writeword      |N       |<Data> <Word> <PWD> -- Write EM4x05/EM4x69 word data
+
+
+### lf indala
+
+ { HID RFIDs... }
+
+command                  |offline |description
+-------                  |------- |-----------
+lf incala help              |Y       |This help
+lf indala demod             |Y       |[clock] [invert<0|1>]  -- Demodulate an indala tag (PSK1) from GraphBuffer (args optional)
+lf indala read              |N       |Read an Indala Prox tag from the antenna
+lf indala clone             |N       |<ID> ['l'] -- Clone HID to T55x7 (tag must be in antenna)(option 'l' for 84bit ID)
+lf indala altdemod          |T       |['224'] -- Alternative method to Demodulate samples for Indala 64 bit UID (option '224' for 224 bit)
+
 
 
 ### lf hid
