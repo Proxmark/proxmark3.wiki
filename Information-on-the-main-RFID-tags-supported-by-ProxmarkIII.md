@@ -20,18 +20,21 @@ With RAW COMMANDS (pass-through) almost any 13.56 tag using the ISO14443A, 14443
 
 ### 125 / 134 kHz
 * AWID
+* Cotag R/O
 * EM410x R/O
 * EM4x05 R/W
 * FDX-B
 * FlexPass
 * HID
-* HiTAG
+* HiTAG R/W
 * Indala
 * Kantech ioProx
 * Paradox
-* PCF7931 (read functions only)
+* PCF7931 R/W
+* Presco
 * Pyramid (Farpointe Data)
-* T55xx
-* TI
+* T55xx R/W
+* TI R/O
+* Visa2000
 
 An extended tag list with specific features can be found [here](https://docs.google.com/spreadsheet/ccc?key=0AhSppbiz67RGdDZlSWlBQnF5RDN5Nm1HckRBU1VtQ3c#gid=0). Please note that many of them have never been tested with Proxmark III hardware.
