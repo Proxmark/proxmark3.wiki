@@ -7,7 +7,7 @@
   * [Antennas](antennas)
   * [De-Bricking](Debricking-Proxmark3)
 ### *Software / firmware*
-  * [Flashing](compiling)
+  * [Flashing](flashing)
   * [Android](android)
   * [Linux (Kali)](Kali-Linux)
   * [Linux (Ubuntu)](Ubuntu-Linux)
