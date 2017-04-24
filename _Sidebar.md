@@ -24,4 +24,4 @@
   * [Generic ISO14443 Operations](Generic-ISO14443-Ops)
   * [Mifare Tag Operations](Mifare-Tag-Ops)
   * [Mifare Short HOW-TO](Mifare-HowTo)
-  
+  * [Generic ISO15693 Operations](Generic-ISO15693-Ops)
