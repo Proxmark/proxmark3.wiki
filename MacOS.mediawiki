@@ -19,7 +19,7 @@ for latest non-stable from GitHub (use this if previous command fails)
 
 For more information go to https://github.com/Proxmark/homebrew-proxmark3
 
-==Compilling from source manually (Legacy)==
+==Compiling from source manually (Legacy)==
 ===Preparing Environment With MacPorts or HomeBrew===
 *An apple computer running OSX with an available USB port.
 *This guide will most likely work with :  OSX 10.7 (Lion), 10.8 (Mountain Lion), 10.9 (Mavericks), 10.10 (Yosemite)
