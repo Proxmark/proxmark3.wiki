@@ -42,15 +42,15 @@ Jump to ''Upgrading Proxmark3 Firmware''.
 Unplug the Proxmark3.
 
 Make sure you are in the "proxmark3" directory and issue the following commands.
- cd client/hid-flasher
+ cd client
  make
 
 Hold down the button on the Proxmark3 and continue to hold it down.
 Attach the Proxmark3 to an empty USB port still holding down the button and issue the following command:
- ./flasher -b ../../bootrom/obj/bootrom.elf
+ ./flasher /dev/ttyACM0 -b ../bootrom/obj/bootrom.elf
 
 Release the button.  And go back to the main Proxmark3 directory.
- cd ../..
+ cd ../
 
 Note: This can be a real chore to upgrade to the CDC bootloader when using a virtual machine.  I recommend using a real install or booting from a live DVD or USB drive.
 
