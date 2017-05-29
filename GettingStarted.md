@@ -8,7 +8,7 @@ Documentation has been created specifically for newcomers. Please check out the 
 
 * [Windows users](https://github.com/Proxmark/proxmark3/wiki/Windows)
 * [Ubuntu Linux users](https://github.com/Proxmark/proxmark3/wiki/Ubuntu-Linux)
-* [Gentoo Linux users](https://github.com/Proxmark/proxmark3/wiki/Gentoo Linux)
+* [Gentoo Linux users](https://github.com/Proxmark/proxmark3/wiki/Gentoo-Linux)
 * [Kali Linux users](https://github.com/Proxmark/proxmark3/wiki/Kali-Linux)
 
 ### **Details**
