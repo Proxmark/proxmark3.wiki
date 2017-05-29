@@ -7,7 +7,7 @@ The proxmark3 is a powerful general purpose RFID tool, the size of a deck of car
 Documentation has been created specifically for newcomers. Please check out the available documentation in the [download section](http://code.google.com/p/proxmark3/downloads/list).
 
 * [Windows users](https://github.com/Proxmark/proxmark3/wiki/Windows)
-* [Linux users](https://github.com/Proxmark/proxmark3/wiki/Ubuntu)
+* [Linux users](https://github.com/Proxmark/proxmark3/wiki/Ubuntu-Linux)
 * [Gentoo Linux](https://github.com/Proxmark/proxmark3/wiki/Gentoo Linux) users
 
 ### **Details**
