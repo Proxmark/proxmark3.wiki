@@ -1,4 +1,4 @@
-* [settings.xml](https://github.com/Proxmark/proxmark3/wiki/[win]-Proxmark-Client-GUI#settings.xml)
+* [settings.xml](https://github.com/Proxmark/proxmark3/wiki/%5Bwin%5D-Proxmark-Client-GUI#settingsxml)
 
 Now that you have your proxmark3 up and running you can easily manage it with the [Windows Client GUI](http://proxmark.org/forum/viewtopic.php?id=1562) (built up from scratch by the dev **Gaucho**). Here is a screenshot:
 
