@@ -1,4 +1,3 @@
-## Proxmark Client GUI
 Now that you have your proxmark3 up and running you can easily manage it with the [Windows Client GUI](http://proxmark.org/forum/viewtopic.php?id=1562) (built up from scratch by the dev **Gaucho**). Here is a screenshot:
 
 ![](http://i.imgur.com/Ma6IxBf.png)
