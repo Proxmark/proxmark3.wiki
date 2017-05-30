@@ -1,9 +1,13 @@
+* [settings.xml](https://github.com/Proxmark/proxmark3/wiki/[win]-Proxmark-Client-GUI#settings.xml)
+
 Now that you have your proxmark3 up and running you can easily manage it with the [Windows Client GUI](http://proxmark.org/forum/viewtopic.php?id=1562) (built up from scratch by the dev **Gaucho**). Here is a screenshot:
 
 ![](http://i.imgur.com/Ma6IxBf.png)
 
 The GUI "connects" to proxmark3.exe Windows client and directly sends commands using a simple xml-style file (settings.xml) to generate boxes, buttons, etc.
 All client commands and parameters are made ready-to-use with simple button presses.    
+
+## settings.xml
 Here is a description of some settings.xml syntax parameters:
 <pre>
 XML file "settings.xml" can have many <section> in cascade and at the same level.
