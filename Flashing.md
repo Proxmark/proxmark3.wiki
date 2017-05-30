@@ -11,7 +11,7 @@
 ***
 
 ### Before you start
-This document has been created assuming that you have read the relevant [GettingStarted guide](https://github.com/Proxmark/proxmark3/wiki/GettingStarted) and configured your development environment accordingly.
+This document has been created assuming that you have read the relevant [Getting Started guide](https://github.com/Proxmark/proxmark3/wiki/Getting-Started) and configured your development environment accordingly.
 
 Note: Some have problems running the Proxmark3 in a virtual machine environment. The USB can be problematic.
 
