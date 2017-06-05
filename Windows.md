@@ -211,11 +211,8 @@ software” (keep the button pressed):</span><br>
 id="Image7" src="http://i.imgur.com/LDcvawq.jpg"
 ></p>
 
-<p class=MsoNormal><span lang=EN-US>G – Browse to your compiled PM3 folder and
-select <b>proxmark3.inf; </b>you can also find that file in </span><span
-lang=EN-US style='font-size:8.5pt;line-height:115%;font-family:"Verdana","sans-serif";
-color:#333333;background:#DEDFDF'>../trunk/driver/proxmark3.inf</span><b><span
-lang=EN-US> </span></b><span lang=EN-US> (keep the button pressed)</span></p>
+<p class=MsoNormal><span lang=EN-US>G – Browse to your ProxSpace folder and
+select <b>pm3\driver\proxmark3.inf</b><span lang=EN-US> (keep the button pressed)</span></p>
 
 <p class=MsoNormal><span lang=EN-US>H – You can now finally release the button</span></p>
 
