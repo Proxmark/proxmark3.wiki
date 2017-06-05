@@ -30,6 +30,7 @@ It is assumed that the reader of this document is the local administrator of a m
 8. Click on the right arrow next to "Proxmark/proxmark3" name and let it sync with the repository; source code will be downloaded here: "C:\\Users\\*USERNAME*\\Documents\\GitHub\\proxmark3".
 9. Rename the "C:\\Users\\*USERNAME*\\Documents\\GitHub\\proxmark3" folder to "C:\\Users\\*USERNAME*\\Documents\\GitHub\\pm3" and copy it in the ProxSpace folder overwriting the existing one.
 10. Test the configuration by running "runme.bat". You should see a Minimalist GNU terminal window.
+11. Build the proxmark executable and firmware files by typing "make clean && make all"
 11. Type "exit" to close the window.
 
 ## Proxmark Driver Installation
