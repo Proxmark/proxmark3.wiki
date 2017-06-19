@@ -41,7 +41,7 @@ Then do a `data plot` to open the graph
 ```
 proxmark3> data plot
 ```
-Move around in the graph with the arrow keys until you find the blue lines (where lf search got it's data within the repeating waveform)
+Move around in the graph with the arrow keys until you find the blue lines (where lf search got it's data within the repeating waveform) (NOTE: for more details on the graph press h while on the graph then look back at the normal pm3 window, additional details are a topic for another time)
 
 Results:
 
