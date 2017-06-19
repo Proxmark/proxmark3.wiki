@@ -24,7 +24,7 @@ Try lf t55xx ... commands
 ```
 NOTE: a lot is happening in the `lf search` but that is a topic for another time.  For now we are content to know it found the tag we want to see.
 
-**Next let us see the full raw binary for the tag we just read, so issue a **`data printdemod`** to output the demodulated tag buffer from the previous demodulation command (lf search)**
+**Next let us see the full raw binary for the tag we just read, so issue a** `data printdemod` **to output the demodulated tag buffer from the previous demodulation command (lf search)**
 ```
 proxmark3> data printdemod
 DemodBuffer:
