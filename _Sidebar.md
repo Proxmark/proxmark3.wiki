@@ -21,7 +21,7 @@
 #### Low Frequency (125-134kHz)
   * [LF Tag Operations](lf-tag-operations)
   * [EM4102 Walk through](EM4102-1.pm3-Walkthrough)
-  * [LF New Graph Demodulation Walk through](lf-modulation-walk-through-with-new-graph)
+  * [LF New Graph Demodulation Walk through](lf-demodulation-walk-through-with-the-new-graph)
 #### High Frequency (13.56MHz)
   * [Generic ISO14443 Operations](Generic-ISO14443-Ops)
   * [Mifare Tag Operations](Mifare-Tag-Ops)
