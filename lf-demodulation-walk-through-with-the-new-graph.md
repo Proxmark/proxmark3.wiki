@@ -37,7 +37,7 @@ DemodBuffer:
 ```
 NOTE: How the raw binary ties to the FC 1 and Card# 1 of our tag is dependent on the format definition of this particular tag, and is a topic for another time.  (or see the forum as there is much documented there)
 
-**Then do a `data plot` to open the graph**
+**Then do a** `data plot` **to open the graph**
 ```
 proxmark3> data plot
 ```
