@@ -35,6 +35,8 @@ DemodBuffer:
 0101010101010101
 0101010101011001
 ```
+NOTE: How the raw binary ties to the FC 1 and Card# 1 of our tag is dependent on the format definition of this particular tag, and is a topic for another time.  (or see the forum as there is much documented there)
+
 Then do a `data plot` to open the graph
 ```
 proxmark3> data plot
@@ -51,7 +53,5 @@ Looking at the graph and the how waves translate to 1s and 0s we notice that for
 ![graph zoomed in](http://i.imgur.com/vD61J9q.png)
 
 That along with the note at the bottom of the screen that tells you that the gridX is 50 (or data rate = RF/50 or 50 samples at 125khz equals one binary bit, but this is another subject) we learn all we need to know to be able to manually demodulate this type of tag from the graph in the future. (granted we have automatic tools for this particular tag type)
-
-How that binary ties to the FC 1 and Card# 1 of our tag is dependent on the format definition of this particular tag, and is a topic for another time.  (or see the forum as there is much documented there)
 
 Now try other modulations, let the graph be your guide!
