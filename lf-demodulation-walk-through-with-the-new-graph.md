@@ -54,6 +54,7 @@ Now the binary we got from the `data printdemod` matches the binary in blue on t
 **Looking at the graph and the how waves translate to 1s and 0s we notice that for this "FSK2a modulation" wider spaced waves (often taller), translate into a 1 bit, while narrower spaced waves (often shorter) translate into a 0 bit.  **
 ![graph zoomed in](http://i.imgur.com/vD61J9q.png)
 **This is the frequency changing, thus FSK = Frequency Shifting Key.**
+Note: "FSK2 modulation" (no a) would be the opposite, wider spaced waves = 0, while narrower = 1
 
 That along with the note at the bottom of the screen that tells you that the gridX is 50 (or data rate = RF/50 or 50 samples at 125khz equals one binary bit, but this too is another subject) we learn all we need to know to be able to manually demodulate this type of tag from the graph in the future. (granted we have automatic tools for this particular tag type)
 
