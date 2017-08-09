@@ -72,4 +72,8 @@ Make sure you are in the "proxmark3" directory.
 If all went well you should get some information about the firmware and memory usage as well as the following prompt:
   proxmark3>
 
+Now run the following commands to verfiy functionality
+  proxmark3>hw status
+  proxmark3>hw version
+  proxmark3>hw tune
 You are now ready to use your newly upgraded Proxmark3!
