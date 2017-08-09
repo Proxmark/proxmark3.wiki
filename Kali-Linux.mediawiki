@@ -76,4 +76,8 @@ Now run the following commands to verfiy functionality
   proxmark3>hw status
   proxmark3>hw version
   proxmark3>hw tune
+
 You are now ready to use your newly upgraded Proxmark3!
+
+Quit Proxmark Program.
+ Quit
