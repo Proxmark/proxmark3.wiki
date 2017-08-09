@@ -104,4 +104,4 @@ Now run the following commands to verfiy functionality
 You are now ready to use your newly upgraded Proxmark3!
 
 Quit Proxmark Program:
- Quit
+ proxmark3>quit
