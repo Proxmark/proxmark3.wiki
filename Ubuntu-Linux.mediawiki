@@ -36,7 +36,7 @@ Clean and complete compilation:
 
 ==Plug in the Proxmark3==
 Insert the Proxmark and check “dmesg”, you will get one of the following outputs that will affect the next few steps.
-<pre>tail dmesg</pre>
+<pre>dmesg | grep -i usb</pre>
 
 ===HID device===
 Remember this is very rare today, to find a device with HID firmware installed.
