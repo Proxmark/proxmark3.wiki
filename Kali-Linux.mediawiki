@@ -11,12 +11,12 @@ Open the recently cloned Proxmark3 repository
   cd proxmark3
 
 Now compile the bootrom, OS and software.
-  make clean && make
+  make clean && make all
 
 ==Plug in the Proxmark3==
 Connect the Proxmark3 to an empty USB port.
 Open a terminal and run:
-  dmesg|grep -i usb
+  dmesg | grep -i usb
 You will get similar to one of the two following outputs that will affect the next few steps.
 
 ===HID device===
