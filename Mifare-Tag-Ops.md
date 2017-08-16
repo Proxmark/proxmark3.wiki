@@ -31,15 +31,17 @@ ekeyprn          Print keys from simulator memory
 ```
 Short MIFARE HOWTO can be found here: [MIFARE HOW-TO](https://github.com/Proxmark/proxmark3/wiki/Mifare-HowTo) 
  
-///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////  
-**THERE ARE MORE COMMANDS IN THE LATEST PROXMARK3 EXECUTABLE WHICH ARE NOT DESCRIBED HERE**: they are mainly used to interact with Chinese Changeable UID Mifare cards and with Mifare Ultralight/C cards  
-///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////  
+******
+
+**THERE ARE MORE COMMANDS IN THE LATEST PROXMARK3 EXECUTABLE WHICH ARE NOT DESCRIBED HERE**: they are mainly used to interact with Chinese Changeable UID Mifare cards and with Mifare Ultralight/C cards
+
+******
 
 ### Command set 'hf 14a'
-####hf 14a list
+#### hf 14a list
 It displays the log of communication between the card and either proxmark or reader in 'hf 14a snoop'
 
-sample:
+Sample:
 ```ruby
 proxmark3> hf mf rdbl 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff
@@ -68,7 +70,7 @@ recorded activity:
 #### hf 14a reader
 It employs anticollision and reads several parameters from the card
 
-sample:
+Sample:
 ```ruby
 proxmark3> hf 14a reader
 ATQA : 04 00
@@ -84,13 +86,14 @@ Simulator up to end of anticollision state of the card.
 #### hf 14a snoop
 It sniffs communication between the card and the reader.
 
-sample of reading card from another reader:
+Sample of reading card from another reader:
 
 * anticollision
 * select [WUPA]
 * authenticate sector 1 with key A and key ffffffffffff
 * read block 4 (<09090909090909090909090909090909>)
 * halt
+
 ```ruby
 proxmark3> hf 14a snoop
 #db# cancelled_a
@@ -123,8 +126,7 @@ iClass    - Timings are not as accurate
 #### hf mf dbg   
 It sets debug level of commands in "hf mf" menu.
 
-debug levels:
-
+Debug levels:
 0 - no debug messages  
 1 - error messages  
 2 - all messages  
@@ -132,7 +134,7 @@ debug levels:
  
 Level 1 or 0 is recommended. With advanced debugging, some commands may work abnormally (because of the time required to print debug message).
 
-##### hf mf rdbl  
+#### hf mf rdbl  
 It reads block from a mifare card.
 
 `hf mf rdbl <block number> <key A/B> <key (12 hex symbols)>`
@@ -148,9 +150,9 @@ proxmark3> hf mf rdbl 0 a ffffffffffff
 --block no:00 key type:00 key:ff ff ff ff ff ff
 #db# READ BLOCK FINISHED
 isOk:01 data:e6 84 87 f3 16 88 04 00 46 8e 45 55 4d 70 41 04
-
-'isOk:01' - the command is executed correctly 'data:...' - block data
 ```
+
+`isOk:01` - the command is executed correctly 'data:...' - block data
 
 **incorrect execution**
 ```ruby
@@ -160,9 +162,9 @@ proxmark3> hf mf rdbl 0 a ffffffffffff
 #db# READ BLOCK FINISHED
 isOk:00
 ```
-'Can't select card' - text error.
 
-'isOk:00' - the command is not executed.
+`Can't select card` - text error.  
+`isOk:00` - the command is not executed.
 
 #### hf mf rdsc  
 It reads sector from a mifare card.
@@ -188,9 +190,8 @@ data:00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 data:00 00 00 00 00 00 ff 07 80 69 ff ff ff ff ff ff
 ```
 
-'isOk:01' - the command is executed correctly.
-
-'data:...' - sector data. blocks 0-4 of sector.
+`isOk:01` - the command is executed correctly.  
+`data:...` - sector data. blocks 0-4 of sector.
 
 
 **incorrect execution**
@@ -203,9 +204,9 @@ Key must include 12 HEX symbols
 
 isOk:00
 ```
-'Key is not correct' - text error.
 
-'isOk:00' the command is not executed.
+`Key is not correct` - text error.  
+`isOk:00` the command is not executed.
 
 #### hf mf wrbl  
 It writes block onto mifare card.  
@@ -227,8 +228,8 @@ proxmark3> hf mf wrbl 4 a ffffffffffff 01010101010101010101010101010101
 #db# WRITE BLOCK FINISHED
 isOk:01
 ```
-'isOk:01' - the command is executed correctly.  
 
+`isOk:01` - the command is executed correctly.  
 
 After that, I have issued the read command to check:  
 
@@ -248,12 +249,12 @@ proxmark3> hf mf wrbl 0 a ffffffffffff 01010101010101010101010101010101
 #db# WRITE BLOCK FINISHED
 isOk:00
 ```
-'Can't select card' - text error.
 
-'isOk:00' the command is not executed.
+`Can't select card` - text error.  
+`isOk:00` the command is not executed.
 
 
-####hf mf chk  
+#### hf mf chk  
 It checks several keys (up to 8) in specific card sector.  
 
 `hf mf chk <block number> <key A/B> [<key (12 hex symbols)>]`
@@ -261,16 +262,15 @@ It checks several keys (up to 8) in specific card sector.
 * block number must be between 0x00 and 0xFF  
 * key type must be either 'A' or 'B' (authentication command is 0x60 for 'A' and 0x61 for 'B')  
 * key must be 12 hex symbols (8 bytes) (for example: FFFFFFFFFFFF)  
-sample:  
+
+Sample:  
 ```ruby
  proxmark3> hf mf chk 0 A FFFFFFFFFFFF a0a1a2a3a4a5 b0b1b2b3b4b5
 --block no:00 key type:00 key count:3
 isOk:01 valid key:ffffffffffff
 ```
-'isOk:01' - the command is executed correctly.
-
-
-'valid key' - the correct key
+`isOk:01` - the command is executed correctly.  
+`valid key` - the correct key
 
 #### hf mf mifare  
 It implements mifare "darkside" attack.  
@@ -280,9 +280,9 @@ It implements mifare "darkside" attack.
 * wrong Nt - it dont use this Nt to collect statistical information.  
 It is recommended that if 'hf mf mifare' found wrong key then run hf mf mifare <Nt>, where Nt - from previous run of the command.
 
-After executing of the attack it tests key. If it found an invalid key it prints "Found invalid key. ( Nt=XXXXXXXX".
+After executing of the attack it tests key. If it found an invalid key it prints `Found invalid key. ( Nt=XXXXXXXX`.
 
-example of a correct execution:
+Example of a correct execution:
 
 ```ruby
 proxmark3>  hf mf mifare
