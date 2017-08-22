@@ -35,7 +35,7 @@ It is assumed that the reader of this document is the local administrator of a m
 
 ## Proxmark Driver Installation
 1. Find the driver file in the "ProxSpace\\pm3\\driver" folder you created in the Development environment setup   
-[**NOTE**: if your proxmark has a firmware older than r655 (old google code naming) you will need the old HID drivers contained in **pm3-bin-756 (cdc+lua).rar** found here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list) - more info in [this paragraph](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)
+[**NOTE**: if your proxmark has VERY OLD firmware, older than r655 (old google code naming), you will need the old HID drivers contained in **pm3-bin-756 (cdc+lua).rar** found here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list) - more info in [this paragraph](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)
 2. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected:
 ![installing device driver software](http://i.imgur.com/2jAnRnO.jpg)
 3. For windows 8 and above you are done, the auto installed Microsoft driver should be fine.
