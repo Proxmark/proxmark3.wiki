@@ -31,7 +31,7 @@ It is assumed that the reader of this document is the local administrator of a m
 9. Rename the "C:\\Users\\*USERNAME*\\Documents\\GitHub\\proxmark3" folder to "C:\\Users\\*USERNAME*\\Documents\\GitHub\\pm3" and copy it in the ProxSpace folder overwriting the existing one.
 10. Test the configuration by running "runme.bat". You should see a Minimalist GNU terminal window.
 11. Build the proxmark executable and firmware files by typing "make clean && make all"
-11. Type "exit" to close the window.
+12. Type "exit" to close the window.
 
 ## Proxmark Driver Installation
 1. Find the driver file in the "ProxSpace\\pm3\\driver" folder you created in the Development environment setup   
@@ -50,6 +50,15 @@ It is assumed that the reader of this document is the local administrator of a m
 * [Possible driver solution for Windows XP](http://www.proxmark.org/forum/viewtopic.php?pid=4584#p4584)
 * [Possible driver solution for Windows Vista](http://www.proxmark.org/forum/viewtopic.php?pid=4581#p4581)
 * [Possible driver solution for Windows 8 and 8.1](http://www.proxmark.org/forum/viewtopic.php?pid=9470#p9470)
+
+## Flashing your Proxmark3 to the latest firmware
+
+1. Follow [Development environment installation](https://github.com/Proxmark/proxmark3/wiki/Windows#development-environment-installation)] through to step 11 (don't do step 12) 
+2. if you get any errors on step 11 post on the forum to get this resolved before going forward.
+3. Flash the bootrom by typing "./client/flasher comx -b ./bootrom/obj/bootrom.elf" (replace comx with your device's com port number i.e. com3)
+4. Flash the firmware by typing "./client/flasher comx ./armsrc/obj/fullimage.elf" (replace comx with your device's com port number i.e. com3)
+5. if successful you are done, if not try unplugging your pm3 hold the button on the pm3 down and reconnect the pm3 (let it get detected) then re-run the flasher command all while holding the button down until it is done.
+6. if that still doesn't work check that the driver is properly installed and your device is detected in device manager.
 
 ## Update Proxmark to the new CDC Serial Interface
 Since r655 (included) proxmark uses the new CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online have newer firmware so you will probably NOT need to update your firmware!  But if your PM3 has been in a drawer for the last 5 years you might...
