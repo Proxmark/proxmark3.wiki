@@ -61,7 +61,7 @@ It is assumed that the reader of this document is the local administrator of a m
 6. if that still doesn't work check that the driver is properly installed and your device is detected in device manager.
 
 ## Update Proxmark to the new CDC Serial Interface
-Since r655 (included) proxmark uses the new CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online have newer firmware so you will probably NOT need to update your firmware!  But if your PM3 has been in a drawer for the last 5 years you might...
+Since r655 (included) proxmark uses the new CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online have newer firmware so you will probably NOT need to update your device to the CDC interface as it will already be on it!  But if your PM3 has been in a drawer for the last 5 years you might...
 
 <dl>
 <html>
