@@ -34,31 +34,25 @@ It is assumed that the reader of this document is the local administrator of a m
 11. Type "exit" to close the window.
 
 ## Proxmark Driver Installation
-1. Download the Proxmark drivers ("ProxSpace-Driver-Current.7z") from here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list)    
-[**NOTE**: if your proxmark has a firmware greater than r654 (old google code naming) you will need the new CDC serial drivers contained in **pm3-bin-756 (cdc+lua).rar** that is also available in the above link - more info in [this paragraph](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)]
-2. Assuming you installed 7-ZIP using all of the default options (Development Environment Installation Step 1.), you should have 7-ZIP context menu items.
-3. Right-click "ProxMark-Driver.7z" and select 7-Zip > Extract Here.
-4. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected:
+1. Find the driver file in the "ProxSpace\\pm3\\driver" folder you created in the Development environment setup   
+[**NOTE**: if your proxmark has a firmware greater than r654 (old google code naming) you will need the old HID drivers contained in **pm3-bin-756 (cdc+lua).rar** found here: [http://code.google.com/p/proxmark3/downloads/list](http://code.google.com/p/proxmark3/downloads/list) - more info in [this paragraph](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)]
+2. Attach the Proxmark to the computer. A notification in the tray should appear indicating the ProxMark has been detected:
 ![installing device driver software](http://i.imgur.com/2jAnRnO.jpg)
-
-5. Open the Device Manager:    
+3. For windows 8 and above you are done, the auto installed Microsoft driver should be fine.
+5. For windows 7 Open the Device Manager:    
 ` Start > Control Panel > System > Hardware > Device Manager `    
  or    
 `Win + Pause / Break > Hardware > Device Manager`.
-    1. Expand out the "Human Interface Devices" and double-click the last "USB Input Device" in the tree.
-    2. In the window that appears, verify the device selected is the Proxmark by checking the "Bus reported device description" value under the "Details" tab.
-If the "Bus reported device description" value does not contain "ProxMark-3 RFID Instrument", close the window and try another "USB Input Device" in the tree.
-    3. Click Driver > Update Driver... > Browse my computer for driver software > Let me pick from a list of device drivers on my computer > Have Disk... > Browse.
-    4. In the Locate File window, navigate to the Proxmark Driver folder created at step 3. Select "ProxMark-3_RFID_Instrument.inf" then click Open > Ok > Next > Close.
+    1. Expand out the "Human Interface Devices" and right-click the "USB Serial Device (COMx)" in the tree and click Update Driver... > Browse my computer for driver software > Let me pick from a list of device drivers on my computer > Have Disk... > Browse.
+    4. In the Locate File window, navigate to the Proxmark Driver folder found at step 1. Select "proxmark3.inf" then click Open > Ok > Next > Close.
         1. Installing this driver may require a restart.
-        2. If you go back in to the Device Manager you should see "ProxMark-3 RFID Instrument" under the "LibUSB-Win32 Devices" node.
 
 * [Possible driver solution for Windows XP](http://www.proxmark.org/forum/viewtopic.php?pid=4584#p4584)
 * [Possible driver solution for Windows Vista](http://www.proxmark.org/forum/viewtopic.php?pid=4581#p4581)
 * [Possible driver solution for Windows 8 and 8.1](http://www.proxmark.org/forum/viewtopic.php?pid=9470#p9470)
 
 ## Update Proxmark to the new CDC Serial Interface
-Since r655 (included) proxmark uses the new CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online have r486 or r650 firmware so you will probably need to update your firmware if you want to use the latest code revisions !
+Since r655 (included) proxmark uses the new CDC/Serial interface; it is very fast if compared to old libusb one. Usually proxmark boards bought online have newer firmware so you will probably NOT need to update your firmware!  But if your PM3 has been in a drawer for the last 5 years you might...
 
 <dl>
 <html>
