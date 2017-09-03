@@ -1,1 +1,0 @@
-zypper install git wget
