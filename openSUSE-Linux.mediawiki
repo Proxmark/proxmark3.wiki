@@ -10,9 +10,9 @@ Download and install the essentials to build Proxmark3 from source:
 Frank Kunz has a page where you can download different ARM build chains, according to your version of openSUSE. 
 https://software.opensuse.org/download.html?project=home%3Afrank_kunz&package=arm-none-eabi-gcc
 
-sudo zypper addrepo http://download.opensuse.org/repositories/home:frank_kunz/openSUSE_Leap_42.2/home:frank_kunz.repo
-sudo zypper refresh
-sudo zypper install arm-none-eabi-gcc
+ sudo zypper addrepo http://download.opensuse.org/repositories/home:frank_kunz/openSUSE_Leap_42.2/home:frank_kunz.repo
+ sudo zypper refresh
+ sudo zypper install arm-none-eabi-gcc
 
 Check out the latest revision of the Proxmark project:
   git clone https://github.com/Proxmark/proxmark3.git
