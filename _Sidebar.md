@@ -12,6 +12,7 @@
   * [Linux (Kali)](Kali-Linux)
   * [Linux (Ubuntu)](Ubuntu-Linux)
   * [Linux (Gentoo)](Gentoo-Linux)
+  * [Linux (OpenSuse)](OpenSuse-Linux)
   * [Windows](Windows)
   * [MacOS](MacOS)
   * [Windows GUI](%5Bwin%5D-Proxmark-Client-GUI)
