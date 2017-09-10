@@ -64,6 +64,7 @@ Anyway the right one (the one marked with "wrong") should work with both female 
 Plug it into the Proxmark and you should get an antenna with 12V+. 
 
 You can even optimize this value by adjusting the length of the wires. Note that small changes (1 cm) can already have a big impact. If you found out better values than we describe, please drop a note so we update this manual.    
+
 ![](http://i.imgur.com/ecG6TYr.jpg)
 
 ####D18c7db's LF Antenna
@@ -71,12 +72,12 @@ Take an old CD case and cut four rectangles out of it by using a ruler and a box
 * Two of the cut rectangles are the size of the proxmark3 PCB **80x50mm** while the other two rectangles are **70x40mm**. 
 * Epoxy the two smaller rectangles together 
 * Then epoxy the resulting block between the larger two rectangles in the approximate centre as in the picture below. This makes up the coil former with a groove approximately 5mm deep and 2mm wide.
+
 ![](http://farm4.static.flickr.com/3273/3056644879_bd14b5a2a5.jpg)
 * Use 40AWG / 0.125mm enamelled wire to built a coil
-* The theory for a rectangular multilayer coil 40x70mm with a coil cross-section of 2x1mm comes out with 107 turns so I started with 120 turns as in the picture below
+* The theory for a rectangular multilayer coil 40x70mm with a coil cross-section of 2x1mm comes out with 107 turns so I started with 120 turns as in the picture below.
 
 ![](http://farm4.static.flickr.com/3220/3056644865_eee5435d0e.jpg)
-
 * REPEAT - Hook it up to a hirose cable by soldering / connecting the two ends to each of the red & white wires
 * Test the antenna with  `hw tune`
 * If the optimal frequency is not between 125 - 134 KHz
