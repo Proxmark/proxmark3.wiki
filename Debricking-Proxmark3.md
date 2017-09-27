@@ -111,8 +111,16 @@ _Note: On some chips, there is no "Bank 1"._
 
 ### Write the new firmware
 Assuming your in the root of the Proxmark source code repository, and have already compiled the firmware issuing the make command.
-* `flash write_image ./armsrc/obj/fullimage.elf`
-* `flash write_image ./bootrom/obj/bootrom.elf`
+
+You can do it from recovery binary
+```
+> flash write_image ./recovery/proxmark3_recovery.bin 0x100000
+```
+or you can do it this way
+```
+> flash write_image ./armsrc/obj/fullimage.elf
+> flash write_image ./bootrom/obj/bootrom.elf
+```
 
 ## Troubleshooting
 I can't overwrite my flash and get the error "Lock Error Bit Detected":
