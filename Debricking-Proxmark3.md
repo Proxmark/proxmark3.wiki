@@ -1,5 +1,9 @@
 # Debricking Proxmark3 with a BusPirate
 
+--------------- User @joanbono did a blog using buspirate on OSX
+https://joanbono.github.io/PoC/Flashing_Proxmark3.html
+
+--------------- Below is the guideline from Umeå hackerspace blog.
 ## Source
 * http://umeahackerspace.se/2013/03/21/bus-pirate-saves-the-day-proxmark3-jtag-flashing/
 
