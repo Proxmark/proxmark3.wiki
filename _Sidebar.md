@@ -6,6 +6,7 @@
   * [Building](building)
   * [Antennas](antennas)
   * [De-Bricking](Debricking-Proxmark3)
+  * [De-Bricking segger](De-Bricking-Segger)
 ### *Software / firmware*
   * [Flashing](flashing)
   * [Android](android)
