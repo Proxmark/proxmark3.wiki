@@ -5,7 +5,7 @@
   * [Technical Specs](Hardware-Description)
   * [Building](building)
   * [Antennas](antennas)
-  * [De-Bricking](Debricking-Proxmark3)
+  * [De-Bricking](Debricking-Proxmark3-with-buspirate)
   * [De-Bricking segger](De-Bricking-Segger)
 ### *Software / firmware*
   * [Flashing](flashing)
