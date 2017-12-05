@@ -58,11 +58,11 @@ In order to avoid any compilation error related to readline you must force link 
  system_profiler SPUSBDataType
 7. in the output, you will find Proxmark3's Vendor ID and Product ID
 
-CDC Proxmark3:
+CDC Proxmark3 (pre-2017-04-24):
  Product ID: 0x504d
  Vendor ID: 0x2d2d
 
-HID Proxmark3:
+HID Proxmark3, or CDC Proxmark3 (since USB descriptor fix on 2017-04-24):
  Product ID: 0x4b8f
  Vendor ID: 0x9ac4
 
@@ -72,14 +72,15 @@ Example of a full USB device from system_profiler output (Proxmark3 with CDC boo
 <pre>
         Communication Device:
 
-          Product ID: 0x504d
-          Vendor ID: 0x2d2d
+          Product ID: 0x4b8f
+          Vendor ID: 0x9ac4
           Version:  0.01
           Speed: Up to 12 Mb/sec
           Manufacturer: proxmark.org
           Location ID: 0x14200000 / 21
           Current Available (mA): 500
-          Current Required (mA): 0
+          Current Required (mA): 500
+          Extra Operating Current (mA): 0
 </pre>
 
 ==Upgrading Proxmark3 from HID to CDC==
