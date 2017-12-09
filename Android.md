@@ -15,7 +15,7 @@ Since r774 it was updated to support the new CDC/Serial interface.
 
 ### Links
 
-[Latest proxdroid compiled releases](http://www.proxmark.org/forum/viewtopic.php?id=1750&p=1)  
-[Proxdroid source code and compiling instructions](http://www.proxmark.org/forum/viewtopic.php?pid=8902#p8902)   
-[Old proxdroid repository (supporting the old libusb communication)](https://github.com/marcv81/proxdroid)   
-
+- [Latest proxdroid compiled releases](http://www.proxmark.org/forum/viewtopic.php?id=1750&p=1)  
+- [Proxdroid source code and compiling instructions](http://www.proxmark.org/forum/viewtopic.php?pid=8902#p8902)   
+- [Old proxdroid repository (supporting the old libusb communication)](https://github.com/marcv81/proxdroid)   
+- [AndProx (alternative Android port)](https://github.com/AndProx/AndProx)
