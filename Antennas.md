@@ -67,7 +67,7 @@ You can even optimize this value by adjusting the length of the wires. Note that
 
 ![](http://i.imgur.com/ecG6TYr.jpg)
 
-####D18c7db's LF Antenna
+#### D18c7db's LF Antenna
 Take an old CD case and cut four rectangles out of it by using a ruler and a box cutter. Scour a line on the CD case and bend along it so the CD case snaps along the line, this is similar to cutting glass.
 * Two of the cut rectangles are the size of the proxmark3 PCB **80x50mm** while the other two rectangles are **70x40mm**. 
 * Epoxy the two smaller rectangles together 
