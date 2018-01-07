@@ -1,7 +1,12 @@
 #### How can I read a card contents?  
-* 'hf mf rdbl 0 a ffffffffffff', where 0 - block number, a - key type, ffffffffffff - key  
-or:
-* 'hf mf rdsc 0 a ffffffffffff', where 0 - sector number, a - key type, ffffffffffff - key  
+* `hf mf rdbl 0 a ffffffffffff`
+ - `0`: block number
+ - `a`: key type
+ - `ffffffffffff`: key
+* `hf mf rdsc 0 a ffffffffffff`
+ - `0`: sector number
+ - `a`: key type
+ - `ffffffffffff`: key  
 
 #### How can I write a block into a card?  
 * 'hf mf wrbl 0 a ffffffffffff 000102030405060708090a0b0c0d0e0f', where 0 - block number, a - key type, ffffffffffff - key,  
