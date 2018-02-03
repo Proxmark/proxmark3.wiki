@@ -7,8 +7,9 @@
   * [Antennas](antennas)
   * [De-Bricking](Debricking-Proxmark3-with-buspirate)
   * [De-Bricking segger](De-Bricking-Segger)
-### *Software / firmware*
+### *Firmware Upgrade*
   * [Flashing](flashing)
+### *Client Software*
   * [Android](android)
   * [Linux (Kali)](Kali-Linux)
   * [Linux (Ubuntu)](Ubuntu-Linux)
