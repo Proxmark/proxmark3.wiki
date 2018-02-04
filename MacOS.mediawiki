@@ -1,6 +1,6 @@
 == GUI Requirements ==
 
-In order to get the data plotting GUI working, you will need an X server installed on Mac OS. [Download and install XQuartz from here](https://www.xquartz.org/), which should work out of the box after logging out & back in to your account. 
+In order to get the data plotting GUI working, you will need an X server installed on Mac OS. Download and install XQuartz from here: https://www.xquartz.org/, which should work out of the box after logging out & back in to your account. 
 
 ==Installing from HomeBrew tap==
 The easiest way to build Proxmark3 project on macOS is to use official homebrew tap.  
