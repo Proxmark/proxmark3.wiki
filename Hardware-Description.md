@@ -9,6 +9,9 @@
 
 Basically, the idea is that the FPGA is just powerful enough to do the low level modulation/demodulation (-A, -B, ASK, OOK, etc), whereas the CPU should handle the coding/decoding of the frames (Manchester, Miller, etc) as well as more advanced functions.
 
+# Datasheets for ARM
+[AT91SAM7x512 Datasheet / Documentation](http://www.microchip.com/wwwproducts/en/at91sam7x512)
+
 # Proxmark3 hardware description
 
 This hardware description was borrowed with the kind authorization of the author, from the thesis of Gerhard de Koning Gans, called "Analysis of the Mifare Classic used in the OV-chipkaart project
