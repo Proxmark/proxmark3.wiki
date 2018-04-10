@@ -79,11 +79,8 @@ Jump to ''==Running the proxmark3 client==''.
 
 ==Flashing CDC==
 
-Flash the BOOTROM: 
-<pre>client/flasher /dev/ttyACM0 -b bootrom/obj/bootrom.elf</pre>
-
-Flash the FULLIMAGE: 
-<pre>client/flasher /dev/ttyACM0 armsrc/obj/fullimage.elf</pre>
+Flash the BOOTROM,  FULLIMAGE:
+<pre>client/flasher /dev/ttyACM0 -b bootrom/obj/bootrom.elf armsrc/obj/fullimage.elf</pre>
 
 ==Running the proxmark3 client==
 
