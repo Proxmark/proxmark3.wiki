@@ -134,6 +134,7 @@ You should see a device named "/dev/cu.usbmodem####" where the #### is a number.
 If you already have the new CDC Bootrom, but want to update it to the current Version:
 
 Enter your Proxmark3 directory.
+
 22. Update the bootrom, FPGA and OS:
 
  ./client/flasher /dev/cu.usbmodem#### -b bootrom/obj/bootrom.elf armsrc/obj/fullimage.elf 
@@ -150,7 +151,7 @@ You should see a device named "/dev/cu.usbmodem####" where the #### is a number.
 If this is no device,  try reseting the kernal extensions by:
  sudo rm -rf /System/Library/Extensions/Proxmark3.kext
  sudo make install_kext
-
+ sudo kextcache -system-caches
 
 26. Run the proxmark client and output the versions:
   cd proxmark3/client
