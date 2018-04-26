@@ -158,7 +158,7 @@ Here are some HF and LF homemade antennas examples:
 ![](http://i.imgur.com/fXtZXKX.jpg)
 
 ### Antenna and tag orientation
-From [http://www.proxmark.org/forum/viewtopic.php?id=119](forum)
+From [proxmark.org/forum/viewtopic.php?id=119](http://www.proxmark.org/forum/viewtopic.php?id=119)
 
 What works for me is the plane of the PM3 antenna is right next to the plane of the RFID card but the long side of the RFID card is rotated about 45 degrees relative to the long side of the antenna. If you look [here](http://www.proxmark.org/forum/viewtopic.php?id=90) at the first two pictures, where the green wire rectangle is the PM3 antenna you get an idea of the setup.
 
