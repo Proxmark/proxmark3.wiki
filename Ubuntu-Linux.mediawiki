@@ -11,6 +11,8 @@ Download (and install) p7zip, and components essential to build the Proxmark fro
 sudo apt-get install p7zip git build-essential libreadline5 libreadline-dev libusb-0.1-4 libusb-dev libqt4-dev perl pkg-config wget libncurses5-dev gcc-arm-none-eabi libstdc++-arm-none-eabi-newlib
 </pre>
 
+--- Note: if you get an error make sure you're linux is up to date - sudo apt update + sudo apt upgrade ---
+
 Check out the latest revision of the Proxmark project: 
 <pre>git clone https://github.com/proxmark/proxmark3.git</pre>
 
