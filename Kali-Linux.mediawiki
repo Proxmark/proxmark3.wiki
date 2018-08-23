@@ -19,6 +19,10 @@ Open a terminal and run:
   dmesg | grep -i usb
 You will get similar to one of the two following outputs that will affect the next few steps.
 
+===possible error===
+if device gets disconnected while getting enumerated,  it is usally the modem-manager which are spooking.
+Some users has tried killing it with some success. A more permanent solution must be found for Kali users.
+
 ===HID device===
 <pre>
 [ 5414.961137] usb 2-2.2: new full speed USB device number 11 using uhci_hcd
