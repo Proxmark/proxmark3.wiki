@@ -5,6 +5,7 @@ Name           | PM3 version         | UI Interface | Device Interface | Needs r
 [Proxdroid][0] | Mainline 2.0        | Linux CLI    | Linux cdc_acm    | Yes        | No         | Cross-compiled Linux client adapted to work in Android NDK build system.
 [angelsl][1]   | iceman 1.7.0 (2017) | Android      | Linux cdc_acm    | Yes        | ???        |
 [AndProx][2]   | Mainline 3.0.1      | Android      | Android USB Host | No         | [Yes][3]   | Incompatible with `usb_acm` kernel module.
+[Walrus][4]    | Mainline            | Android      | Android USB Host | No         | [Yes][5]   |
 
 There are multiple methods that an Android device can communicate with the Proxmark3's CDC ACM interface:
 
@@ -14,7 +15,7 @@ There are multiple methods that an Android device can communicate with the Proxm
 
 * **Android USB**: Uses [Android's USB Host APIs](https://developer.android.com/guide/topics/connectivity/usb/host.html). Does _not_ require rooting your device or loading custom kernels, provided the device complies with the [Android CDD](https://source.android.com/compatibility/android-cdd#7_7_usb).
 
-In any case, you would need a USB-C to A or USB-OTG cable to connect Proxmark3 to your Android device.
+In any case, you would need a USB-C to A or USB-OTG cable to connect Proxmark3 to your Android device. With Proxmark3 RDV4.0 the power over USB may not be enough, that an external power source may be necessary.
 
 > **Note:** While ChromeOS can run some Android applications, [the current runtime does not support USB Host](https://developer.android.com/topic/arc/manifest.html#incompat-entries). As a result, it is not possible to use the Android ports here to use Proxmark3 on ChromeOS.
 
@@ -41,3 +42,5 @@ Proxdroid is the first port of Proxmark3 to Android, by _marcv81_.  It is suppor
 [1]: https://github.com/angelsl/proxmark3-android
 [2]: https://github.com/AndProx/AndProx
 [3]: https://play.google.com/apps/testing/au.id.micolous.andprox
+[4]: https://walrus.app/
+[5]: https://play.google.com/store/apps/details?id=com.bugfuzz.android.projectwalrus
