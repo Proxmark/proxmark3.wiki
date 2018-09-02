@@ -15,7 +15,7 @@ There are multiple methods that an Android device can communicate with the Proxm
 
 * **Android USB**: Uses [Android's USB Host APIs](https://developer.android.com/guide/topics/connectivity/usb/host.html). Does _not_ require rooting your device or loading custom kernels, provided the device complies with the [Android CDD](https://source.android.com/compatibility/android-cdd#7_7_usb).
 
-In any case, you would need a USB-C to A or USB-OTG cable to connect Proxmark3 to your Android device. With Proxmark3 RDV4.0 the power over USB may not be enough, that an external power source may be necessary.
+In any case, you would need a USB-C to A or USB-OTG cable to connect Proxmark3 to your Android device. Some Android devices may not supply enough power (USB-OTG = 100mA), and need a USB Y-cable and external battery, otherwise they will get strange failures.
 
 > **Note:** While ChromeOS can run some Android applications, [the current runtime does not support USB Host](https://developer.android.com/topic/arc/manifest.html#incompat-entries). As a result, it is not possible to use the Android ports here to use Proxmark3 on ChromeOS.
 
