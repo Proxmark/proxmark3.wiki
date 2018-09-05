@@ -52,7 +52,7 @@ It is assumed that the reader of this document is the local administrator of a m
 * [Possible driver solution for Windows 8 and 8.1](http://www.proxmark.org/forum/viewtopic.php?pid=9470#p9470)
 
 ## Flashing your Proxmark3 to the latest firmware
-
+*Update your Proxmark3 to the latest version before using.*
 1. Follow [Development environment installation](https://github.com/Proxmark/proxmark3/wiki/Windows#development-environment-installation) through step 11 (don't do step 12) 
 2. if you get any errors on step 11 post on the forum to get this resolved before going forward.
 3. Flash the bootrom by typing `./client/flasher comx -b ./bootrom/obj/bootrom.elf` (replace comx with your device's com port number i.e. com3)
