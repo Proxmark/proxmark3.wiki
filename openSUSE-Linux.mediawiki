@@ -25,7 +25,9 @@ Check out the latest revision of the Proxmark project:
 Open the recently cloned Proxmark3 repository
   cd proxmark3
 
+Make sure the folder containing `arm-none-eabi-gcc` binary is in your path. Run this if you installed Frank Kunz's packages:
 
+ export PATH=/opt/arm-tools/arm-none-eabi/bin:$PATH
 
 Now compile the bootrom, OS and software.
   make clean && make all
