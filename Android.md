@@ -4,7 +4,7 @@ Name           | PM3 version         | UI Interface | Device Interface | Needs r
 ---------------|---------------------|--------------|------------------|------------|------------|-----------
 [Proxdroid][0] | Mainline 2.0        | Linux CLI    | Linux cdc_acm    | Yes        | No         | Cross-compiled Linux client adapted to work in Android NDK build system.
 [angelsl][1]   | iceman 1.7.0 (2017) | Android      | Linux cdc_acm    | Yes        | ???        |
-[AndProx][2]   | Mainline 3.0.1      | Android      | Android USB Host | No         | [Yes][3]   | Incompatible with `usb_acm` kernel module.
+[AndProx][2]   | Mainline 3.1.0      | Android      | Android USB Host | No         | [Yes][3]   | Incompatible with `usb_acm` kernel module.
 [Walrus][4]    | Compatible with Mainline 3.0.1, but [using a re-implementation of PM3 protocol in Java][6]                  | Android      | Android USB Host | No         | [Yes][5]   | Does not support all PM3 features.
 
 There are multiple methods that an Android device can communicate with the Proxmark3's CDC ACM interface:
