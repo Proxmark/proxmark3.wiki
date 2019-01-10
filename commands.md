@@ -433,6 +433,7 @@ command                  |offline |description
 lf paradox help          |Y       |This help
 lf paradox demod         |Y       |Attempt to read and extract tag data from the GraphBuffer
 lf paradox read          |N       |Attempt to read and extract tag data from the antenna
+lf paradox clone         |N       |<ID> -- Clone Paradox to T55x7 (tag must be in antenna)
 
 
 ### lf pcf7931
