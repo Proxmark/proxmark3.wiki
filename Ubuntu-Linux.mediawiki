@@ -1,6 +1,6 @@
 ==Setup and build for UBUNTU==
 
-This is the instructions to build easily on Ubuntu 14.04.2 LTS, 15.10, 16.04 or 17.04
+This is the instructions to build easily on Ubuntu 14.04.2 LTS, 15.10, 16.04, 17.04 and 18.04
 
 A nice and cool install script made by @daveio is found here:
 https://github.com/daveio/attacksurface/blob/master/proxmark3/pm3-setup.sh
