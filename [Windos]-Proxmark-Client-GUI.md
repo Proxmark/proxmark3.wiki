@@ -2,6 +2,10 @@
 
 Now that you have your proxmark3 up and running you can easily manage it with the [Windows Client GUI](http://proxmark.org/forum/viewtopic.php?id=1562) (built up from scratch by the dev **Gaucho**).
 
+This GUI needs an updated settings.xml file to work properly with the last source code in this repo. 
+An alternative GUI is found here: [the universal GUI](https://github.com/burma69/PM3UniversalGUI)
+
+
 Here is a screenshot:
 
 ![](http://i.imgur.com/Ma6IxBf.png)
