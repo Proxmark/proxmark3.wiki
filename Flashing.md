@@ -117,7 +117,7 @@ The steps below will upgrade the Proxmark bootloader to the version you checked 
 
 1. Optional: Update your working copy to the latest revision. (Refer to the getting started documentation).
 1. Open up a terminal and go to the proxmark3 directory.
-1. Press and hold the button on the Proxmark while connecting it to your computer. Continue to hold the button until the yellow and red LEDs stay lit, then release the button.
+1. Press and hold the button on the Proxmark while connecting it to your computer. Continue to hold the button until the yellow and red LEDs stay lit, then release the button.  [sidenote: on RDV4 the LED's A and C lights up]
 1. Upgrade the Proxmark bootrom by executing the following command:    
 `./client/flasher /dev/ttyACM0 -b bootrom/obj/bootrom.elf`
 
