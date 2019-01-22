@@ -57,7 +57,9 @@ It is assumed that the reader of this document is the local administrator of a m
 2. if you get any errors on step 11 post on the forum to get this resolved before going forward.
 3. Flash the bootrom by typing `./client/flasher comx -b ./bootrom/obj/bootrom.elf` (replace comx with your device's com port number i.e. com3)
 4. Flash the firmware by typing `./client/flasher comx ./armsrc/obj/fullimage.elf` (replace comx with your device's com port number i.e. com3)
-5. if successful you are done, if not try unplugging your pm3 hold the button on the pm3 down and reconnect the pm3 (let it get detected) then re-run the flasher command all while holding the button down until it is done.
+5. if successful you are done, if not try unplugging your pm3 hold the button on the pm3 down and reconnect the pm3 
+The Proxmark3 LED's RED & YELLOW lights up [sidenote: on RDV4 the LED's A and C lights up]
+(let it get detected) then re-run the flasher command all while holding the button down until it is done.
 6. if that still doesn't work check that the driver is properly installed and your device is detected in device manager.
 
 ## Update Proxmark to the new CDC Serial Interface
