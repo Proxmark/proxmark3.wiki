@@ -49,7 +49,8 @@ Make sure you are in the "proxmark3" directory and issue the following commands.
  cd client
  make
 
-Hold down the button on the Proxmark3 and continue to hold it down.
+Hold down the button on the Proxmark3 and continue to hold it down. The Proxmark3 LED's RED & YELLOW lights up
+[sidenote: on RDV4 the LED's A and C lights up]
 Attach the Proxmark3 to an empty USB port still holding down the button and issue the following command:
  ./flasher /dev/ttyACM0 -b ../bootrom/obj/bootrom.elf
 
