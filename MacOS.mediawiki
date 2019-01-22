@@ -101,13 +101,15 @@ Example of a full USB device from system_profiler output (Proxmark3 with CDC boo
  sudo kextcache -system-caches
 (reboot may be required if step 13 fails)
 
-12. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. After five seconds you can release the button.
+12. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB.
+The Proxmark3 LED's RED & YELLOW lights up.[sidenote: on RDV4 the LED's A and C lights up] After five seconds you can release the button.
 
 13. Use the HID flasher to upgrade the bootrom:
  ./flasher -b ../../bootrom/obj/bootrom.elf
 14. Return to the root of the source code:
  cd ../..
-15. Disconnect the Proxmark3 from USB. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. KEEP THE BUTTON PRESSED! You should see orange and red LED lit side by side.
+15. Disconnect the Proxmark3 from USB. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. KEEP THE BUTTON PRESSED! The Proxmark3 LED's RED & YELLOW lights up
+[sidenote: on RDV4 the LED's A and C lights up]
 
 16. While keeping the button pressed, figure out the device name of the Proxmark3:
  ls /dev/cu*
@@ -123,7 +125,7 @@ Skip to ''Testing'', as your software is compiled and up to date.
 ==Compiling==
 19. Compile the bootrom, OS and software
  make clean; make
-20. Disconnect the Proxmark3 from USB. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. You can release the button when you see orange and red LED lit side by side.
+20. Disconnect the Proxmark3 from USB. Press the button on Proxmark3 and KEEP IT PRESSED while you reconnect the Proxmark3 to USB. You can release the button when you see orange and red LED lit side by side. [sidenote: on RDV4 the LED's A and C lights up]
 *For Elechouse v2 Proxmark3 or Elechouse v3 Proxmark3 Easy you do not need to press button
 
 21. Figure out the device name of the Proxmark3:
