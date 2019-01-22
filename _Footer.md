@@ -1,1 +1,1 @@
-~ Contribute to the community! ~
+~ Sharing is caring! ~
