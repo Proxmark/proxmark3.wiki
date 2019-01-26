@@ -24,7 +24,7 @@
   * [Supported Tags](Information-on-the-main-RFID-tags-supported-by-ProxmarkIII)
 #### Low Frequency (125-134kHz)
   * [LF Tag Operations](lf-tag-operations)
-  * [EM4102 Walk through](EM4102-1.pm3-Walkthrough)
+  * [EM4102 Walk through](Walkthrough-of-a-EM4102-tag)
   * [LF Graph Walk through](lf-demodulation-walk-through-with-the-new-graph)
 #### High Frequency (13.56MHz)
   * [Generic ISO14443 Operations](Generic-ISO14443-Ops)
