@@ -1,6 +1,7 @@
 # Proxmark Wiki
  * [Home](Home)
  * [Getting Started](Getting-Started)
+ * [Using IDE (Windows)](Using-IDE---Windows)
 ### *Hardware*
   * [Technical Specs](Hardware-Description)
   * [Building](building)
