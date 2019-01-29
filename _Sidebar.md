@@ -18,7 +18,7 @@
   * [Linux (openSUSE)](openSUSE-Linux)
   * [Windows](Windows)
   * [MacOS](MacOS)
-  * [Windows GUI](%5Bwin%5D-Proxmark-Client-GUI)
+  * [Windows GUI]([Windows]-Proxmark-Client-GUI)
 ### *Usage*
   * [Commands Reference Manual](commands)
   * [Supported Tags](Information-on-the-main-RFID-tags-supported-by-ProxmarkIII)
