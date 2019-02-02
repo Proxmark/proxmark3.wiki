@@ -1,7 +1,7 @@
 ==Preparing Proxmark3 Software==
 Open a terminal: Konsole (KDE) / Terminal (GNOME)
 Download (and install) git, p7zip, and components essential to build the Proxmark from  source: 
- sudo emerge git p7zip make gcc readline dev-libs/libusb perl wget dev-qt/qt-meta:4
+ sudo emerge git p7zip make gcc readline dev-libs/libusb perl wget dev-qt/qt-meta:4 sys-apps/pcsc-lite
 ==Plug in the Proxmark3==
 Insert the Proxmark and check “dmesg”, you will get one of the following outputs that will affect the next few steps.
 
