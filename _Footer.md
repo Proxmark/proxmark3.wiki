@@ -1,1 +1,1 @@
-~ Sharing is caring! ~
+Is there a user manual for the new Proxmark3 rdv4 ?  We just got one and it came with no instructions what so ever.  Also, when I hook to my USB port I can't access it for some reason.  
