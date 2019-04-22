@@ -12,5 +12,3 @@ Documentation has been created specifically for newcomers. Please check out the 
 * [Kali Linux users](https://github.com/Proxmark/proxmark3/wiki/Kali-Linux)
 * [Mac OS users](https://github.com/Proxmark/proxmark3/wiki/MacOS)
 * [Android users](https://github.com/Proxmark/proxmark3/wiki/android)
-
-You can now head over to [http://proxmark.org/](http://proxmark.org/) for the forum & various downloads.
