@@ -18,7 +18,7 @@ From the [original website](http://www.cq.cx/proxmark3.pl) :<br/>
 It should be pointed out quite early that the proxmark3 is not really for beginners. If you are not already fairly familiar with electronics, embedded programming, some RF design and ISO standards, this device will probably bring you more frustration than anything else ! Users that do not understand the basic principles behind RFID may have difficulty using the device.
 
 If you are reasonably hard core, you could build one yourself. The Eagle PCB designs, gerber files, etc are freely available. There is an updated component list which can help you source the components from any of the major suppliers. Alternatively you could buy a ready-made board from somewhere like 
-* [Sneaktechnology(ASIA/OCEANIA)](https://www.sneaktechnology.com/)
+* [Sneaktechnology (ASIA/OCEANIA)](https://www.sneaktechnology.com/)
 * [RFx Secure (SG)](https://www.rfxsecure.com/) 
 * [Elechouse (HK)](http://www.elechouse.com/)
 * [Lab401 (FR)](https://www.lab401.com/)
