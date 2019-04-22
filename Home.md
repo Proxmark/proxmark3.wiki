@@ -18,15 +18,14 @@ From the [original website](http://www.cq.cx/proxmark3.pl) :<br/>
 It should be pointed out quite early that the proxmark3 is not really for beginners. If you are not already fairly familiar with electronics, embedded programming, some RF design and ISO standards, this device will probably bring you more frustration than anything else ! Users that do not understand the basic principles behind RFID may have difficulty using the device.
 
 If you are reasonably hard core, you could build one yourself. The Eagle PCB designs, gerber files, etc are freely available. There is an updated component list which can help you source the components from any of the major suppliers. Alternatively you could buy a ready-made board from somewhere like 
+* [Sneaktechnology(ASIA/OCEANIA)](https://www.sneaktechnology.com/)
+* [RFx Secure (SG)](https://www.rfxsecure.com/) 
 * [Elechouse (HK)](http://www.elechouse.com/)
 * [Lab401 (FR)](https://www.lab401.com/)
-* [RFx Secure (SG)](https://www.rfxsecure.com/) 
 * [RyscCorp (US)](http://www.proxmark3.com)
-* [IceSQL (SE)](http://proxmark3.tictail.com/)
 
 **Store reviews**
 You find reviews of these online stores here [forum section for online store reviews](http://www.proxmark.org/forum/viewforum.php?id=17)
-
 
 The Proxmark III is a RFID development tool. Typically, an "out of the box" proxmark3 with the latest firmware can run acquisitions in LF and HF mode and output traces, quite useful already, decode a number of different tag types, do some operations in ISO 15693 and ISO 14443 a and b modes, but if you really want to get the most out of this device, you will need to start enhancing the firmware yourself to suit your needs.
 
