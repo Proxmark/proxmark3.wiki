@@ -4,7 +4,7 @@ Open a terminal:
 Download and install the essentials to build Proxmark3 from source:
 
  sudo zypper install -t pattern devel_basis
- sudo zypper install git libreadline7 libusb-1_0-0 libusb-1_0-devel perl libqt4-devel readline7-devel termcap wget
+ sudo zypper install git libreadline7 libusb-1_0-0 libusb-1_0-devel perl libqt4-devel readline7-devel termcap wget pcsc-lite
 
 ==gcc-arm-none-eabi==
 Frank Kunz has a page where you can download different ARM build chains, according to your version of openSUSE. 
