@@ -1,1 +1,1 @@
-~ Sharing is caring! ~
+Struggling with this manual? Do you miss some explanation or found something wrong or ambigious? Then please post in the [Manual Feedback](http://proxmark.org/forum/viewforum.php?id=27) section of the forum. Any feedback is appreciated.
