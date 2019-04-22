@@ -10,5 +10,6 @@ Documentation has been created specifically for newcomers. Please check out the 
 * [Ubuntu Linux users](https://github.com/Proxmark/proxmark3/wiki/Ubuntu-Linux)
 * [Gentoo Linux users](https://github.com/Proxmark/proxmark3/wiki/Gentoo-Linux)
 * [Kali Linux users](https://github.com/Proxmark/proxmark3/wiki/Kali-Linux)
+* [openSUSE Linux users](https://github.com/Proxmark/proxmark3/wiki/openSUSE-Linux)
 * [Mac OS users](https://github.com/Proxmark/proxmark3/wiki/MacOS)
 * [Android users](https://github.com/Proxmark/proxmark3/wiki/android)
