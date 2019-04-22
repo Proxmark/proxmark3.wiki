@@ -34,5 +34,5 @@ As long as you only want to add higher level functions over the RF layers that a
 
 Now you should have a pretty good idea on whether this tool is for you or not !<br/>
 
-# Details
-If you notice something that requires a change please post in the [Manual Feedback](http://proxmark.org/forum/viewforum.php?id=27) section of the forum. Any feedback is appreciated.
+Still interested? You may continue with the [Getting Started](https://github.com/Proxmark/proxmark3/wiki/Getting-Started) section of the Wiki.
+
