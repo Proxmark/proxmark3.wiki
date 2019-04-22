@@ -13,7 +13,4 @@ Documentation has been created specifically for newcomers. Please check out the 
 * [Mac OS users](https://github.com/Proxmark/proxmark3/wiki/MacOS)
 * [Android users](https://github.com/Proxmark/proxmark3/wiki/android)
 
-### **Details**
-If you notice something that requires a change please post in the [Manual Feedback](http://proxmark.org/forum/viewforum.php?id=27) section of the forum. Any feedback is appreciated.
-
 You can now head over to [http://proxmark.org/](http://proxmark.org/) for the forum & various downloads.
