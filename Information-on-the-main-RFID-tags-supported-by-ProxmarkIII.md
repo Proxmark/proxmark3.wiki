@@ -4,7 +4,7 @@ The ProxmarkIII device has the capability of reading and writing almost any RFID
 Note the following list can be out of date...    
 
 ### 13.56MHz
-* iClass (legacy cards) 
+* iClass (legacy cards)
 * Legic
 * Mifare Classic (officials and changeable UID)
 * Mifare Ultralight (officials and changeable UID)
