@@ -22,12 +22,10 @@ Download the following configuration file for opened, '''don't forget to change 
 
 **at91sam7s512-buspirate.cfg** 
 ```
-## General OpenOCD configuration
 # Ports
 telnet_port 4444
 gdb_port 3333
 
-## Interface configuration section
 # Interface
 interface buspirate
 buspirate_port /dev/ttyUSB0
@@ -45,27 +43,26 @@ buspirate_mode normal
 # Pull-up state: enabled = 1 or disabled = 0
 buspirate_pullup 1
 
-## Chipset configuration section
 # use combined on interfaces or targets that can't set TRST/SRST separately
 reset_config srst_only srst_pulls_trst
 
-jtag newtap sam7x cpu -irlen 4 -ircapture 0x1 -irmask 0xf -expected-id 0x3f0f0f0f 
+jtag newtap sam7x cpu -irlen 4 -ircapture 0x1 -irmask 0xf -expected-id 0x3f0f0f0f
 
-target create sam7x.cpu arm7tdmi -endian little -chain-position sam7x.cpu -variant arm7tdmi
+target create sam7x.cpu arm7tdmi -endian little -chain-position sam7x.cpu
 
-sam7x.cpu configure -event reset-init {	
-	soft_reset_halt
-	mww 0xfffffd00 0xa5000004	# RSTC_CR: Reset peripherals
-	mww 0xfffffd44 0x00008000	# WDT_MR: disable watchdog
-	mww 0xfffffd08 0xa5000001	# RSTC_MR enable user reset
-	mww 0xfffffc20 0x00005001	# CKGR_MOR : enable the main oscillator
-	sleep 10
-	mww 0xfffffc2c 0x000b1c02	# CKGR_PLLR: 16MHz * 12/2 = 96MHz
-	sleep 10
-	mww 0xfffffc30 0x00000007	# PMC_MCKR : MCK = PLL / 2 = 48 MHz
-	sleep 10
-	mww 0xffffff60 0x00480100	# MC_FMR: flash mode (FWS=1,FMCN=72)
-	sleep 100
+sam7x.cpu configure -event reset-init {
+    soft_reset_halt
+    mww 0xfffffd00 0xa5000004   # RSTC_CR: Reset peripherals
+    mww 0xfffffd44 0x00008000   # WDT_MR: disable watchdog
+    mww 0xfffffd08 0xa5000001   # RSTC_MR enable user reset
+    mww 0xfffffc20 0x00005001   # CKGR_MOR : enable the main oscillator
+    sleep 10
+    mww 0xfffffc2c 0x000b1c02   # CKGR_PLLR: 16MHz * 12/2 = 96MHz
+    sleep 10
+    mww 0xfffffc30 0x00000007   # PMC_MCKR : MCK = PLL / 2 = 48 MHz
+    sleep 10
+    mww 0xffffff60 0x00480100   # MC_FMR: flash mode (FWS=1,FMCN=72)
+    sleep 100
 
 }
 
