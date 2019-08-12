@@ -17,3 +17,44 @@ for flashing either the bootrom or firmware, these are the files and addresses:
 `fullimage.bin = 0x102000`
 
 Now un-plug the proxmark USB and JTAG and re-plug the Proxmark USB to the computer.
+
+
+
+### Alternative: 
+Connect ERASE pin AT91SAM7S256(55 pin, show in datasheet) to VCC+3 on second, connect ERASE pin to GND on second.   
+  
+Make bin file:  
+>git clone https://github.com/Proxmark/proxmark3.git && cd proxmark3  
+>cd bootrom && make clean && make all  
+>cd ..  
+>cd armsrc && make clean && make  
+>cd ..  
+>cd recovery && make clean && make  
+
+Flash:  
+Run J-link Commander(JLinkExe):
+``` 
+J-Link>exec device = AT91SAM7S256  
+J-Link>exec EnableFlashDL  
+J-Link>erase  
+(target interface: J) JTAG, position in JTAG chain : -1,-1 => Auto-detect, target interface speed: 4000 kHz)  
+JTAG chain detection found 1 devices:   
+#0 Id: 0x3F0F0F0F, IRLen: 04, ARM7TDMI Core  
+ARM7 identified.  
+Erasing device...  
+Comparing flash   [100%] Done.  
+Erasing flash     [100%] Done.  
+J-Link: Flash download: Total time needed: 6.309s (Prepare: 0.034s, Compare: 0.000s, Erase: 6.270s, Program: 0.000s, Verify: 0.000s, Restore: 0.004s)  
+Erasing done.  
+  
+J-Link>loadbin "/tmp/proxmark/proxmark3/recovery/proxmark3_recovery.bin" 0x100000  
+Downloading file [/tmp/proxmark/proxmark3/recovery/proxmark3_recovery.bin]...  
+Comparing flash   [100%] Done.  
+Erasing flash     [100%] Done.  
+Programming flash [100%] Done.  
+Verifying flash   [100%] Done.  
+J-Link: Flash download: Bank 0 @ 0x00100000: 2 ranges affected (204288 bytes)  
+J-Link: Flash download: Total time needed: 3.702s (Prepare: 0.132s, Compare: 0.123s, Erase: 0.000s, Program: 3.278s, Verify: 0.098s, Restore: 0.068s)  
+O.K.  
+J-Link>q  
+```
