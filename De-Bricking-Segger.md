@@ -21,8 +21,9 @@ Now un-plug the proxmark USB and JTAG and re-plug the Proxmark USB to the comput
 
 
 ### Alternative: 
-Connect ERASE pin AT91SAM7S256(55 pin, show in datasheet) to VCC+3 on second, connect ERASE pin to GND on second.   
+In some cases, the JTAG will be locked. To unlock, connect ERASE pin AT91SAM7S256(55 pin, show in datasheet) to VCC+3 one second, connect ERASE pin to GND one second.   
   
+
 Make bin file:  
 >git clone https://github.com/Proxmark/proxmark3.git && cd proxmark3  
 >cd bootrom && make clean && make all  
@@ -58,3 +59,7 @@ J-Link: Flash download: Total time needed: 3.702s (Prepare: 0.132s, Compare: 0.1
 O.K.  
 J-Link>q  
 ```
+
+### Alternative instructions (openocd)
+
+http://wiki.yobi.be/wiki/Proxmark
