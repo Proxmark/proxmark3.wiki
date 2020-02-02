@@ -1,6 +1,15 @@
 ### JTAG Recovery Procedure
 If for whatever reason the USB upgrade procedure (section above) failed and the Proxmark will no longer boot, you will need to load the bootrom on to the Proxmark using the JTAG interface. This procedure assumes that you have a Segger J-LINK (or clones) for the recovery process and J-link commander installed.
 
+The following hardware is known to work
+#### Segger J-Link EDU Mini
+- [Segger J-Link EDU Mini](https://www.amazon.com/dp/B0758XRMTF/ref=cm_sw_r_tw_dp_U_x_wfLnEb20HS9HP)  
+- [SWD Cable](https://www.amazon.com/dp/B01D0YSTBE/ref=cm_sw_r_tw_dp_U_x_5gLnEbX34NEAA)  
+- [Breakout Board](https://www.amazon.com/dp/B01GQFVGXW/ref=cm_sw_r_tw_dp_U_x_6gLnEbXZ65PAR)  
+
+Alternative JTAG (Untested)
+- [ST-Link V2](https://www.amazon.com/dp/B01J7N3RE6/ref=cm_sw_r_tw_dp_U_x_AiLnEbTRWBA7X)  
+
 Plug both the Proxmark and the Segger J-LINK in to the computer. Attach the J-LINK to the Proxmark JTAG port.
 
 Run J-link commander. Then:    
@@ -19,9 +28,10 @@ for flashing either the bootrom or firmware, these are the files and addresses:
 Now un-plug the proxmark USB and JTAG and re-plug the Proxmark USB to the computer.
 
 
-
 ### Alternative: 
-In some cases, the JTAG will be locked. To unlock, connect ERASE pin AT91SAM7S256(55 pin, show in datasheet) to VCC+3 one second, connect ERASE pin to GND one second.   
+In some cases, the JTAG will be locked (more common on Proxmark clones). To unlock, connect ERASE pin AT91SAM7S256(55 pin, show in datasheet) to VCC+3 for one second, then to GND for one second.   
+
+![](https://i.imgur.com/nJZwlW5.jpg)
   
 
 Make bin file:  
