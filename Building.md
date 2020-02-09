@@ -4,7 +4,7 @@ Some people sell ready-made and tested Proxmark3's, such as http://proxmark3.com
 
 You can also try to do everything yourself : all the sources including HW design are Open Source, so you can send gerber files to your favorite online PCB manufacturer & get a quotation. Then you will either need **advanced soldering skills** to solder everything onto the Proxmark3 yourself - remember, we are talking full CMS and narrow pin spacing chips - or send the boards + components to specialized fab houses who will populate them for you. How expensive ? No experience with this.
 
-Very good examples of building a Proxmark3 yourself are shown on this and [this page](https://www.kumari.net/index.php/projects/building-a-proxmark-3) and some pics can be found [here](http://www.flickr.com/photos/d18c7db/sets/72157609491761790/detail/). Read it and then decide how you want to play it ! What tools do I need ?
+Very good examples of building a Proxmark3 yourself are shown on this and [this page](https://www.kumari.net/index.php/projects/proximity-card-access-systems/building-a-proxmark-3) and some pics can be found [here](http://www.flickr.com/photos/d18c7db/sets/72157609491761790/detail/). Read it and then decide how you want to play it ! What tools do I need ?
 
 If you want to build a proxmark3 yourself, then you should not need any explanation on the tools needed to do this. If you do, you are probably out of your depth already, no offense :-)
 
