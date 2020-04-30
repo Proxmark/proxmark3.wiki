@@ -2,6 +2,7 @@
 * [Requirements](https://github.com/Proxmark/proxmark3/wiki/Windows#requirements)
 * [Development environment installation](https://github.com/Proxmark/proxmark3/wiki/Windows#development-environment-installation)
 * [Proxmark Driver Installation](https://github.com/Proxmark/proxmark3/wiki/Windows#proxmark-driver-installation)
+* [Flashing your Proxmark3 to the latest firmware](https://github.com/Proxmark/proxmark3/wiki/Windows#flashing-your-proxmark3-to-the-latest-firmware)
 * [Update Proxmark to the new CDC Serial Interface](https://github.com/Proxmark/proxmark3/wiki/Windows#update-proxmark-to-the-new-cdc-serial-interface)
 * [Testing the proxmark](https://github.com/Proxmark/proxmark3/wiki/Windows#testing-the-proxmark)
 * [Compiled firmware with Windows Client](https://github.com/Proxmark/proxmark3/wiki/Windows#compiled-firmware-with-windows-client)
