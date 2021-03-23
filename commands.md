@@ -359,7 +359,7 @@ lf hitag sim             |N       |<infile> Simulate Hitag transponder
 lf hitag snoop           |N       |Eavesdrop Hitag communication
 lf hitag writer          |N       |Act like a Hitag Writer
 lf hitag simS            |N       |<hitagS.hts> Simulate HitagS transponder
-lf hitag checkCallenges  |Y       |<challenges.cc> test all challenges
+lf hitag checkChallenges  |Y       |<challenges.cc> test all challenges
 
 
 ### lf io
