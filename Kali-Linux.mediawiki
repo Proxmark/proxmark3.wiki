@@ -2,7 +2,8 @@ This is a guide for compiling the Proxmark3 firmware on the Linux Distribution: 
 ==Preparing Proxmark3 Software==
 Open a terminal:
 Download and install the essentials to build Proxmark3 from source:
-  sudo apt install git build-essential libreadline5 libreadline-dev gcc-arm-none-eabi libusb-0.1-4 libusb-dev libqt4-dev ncurses-dev perl pkg-config libpcsclite-dev pcscd
+  sudo apt install git build-essential readline-common libreadline-dev gcc-arm-none-eabi libusb-0.1-4 libusb-dev libncurses-dev perl pkg-config libpcsclite-dev pcscd
+
 
 Check out the latest revision of the Proxmark project:
   git clone https://github.com/Proxmark/proxmark3.git
