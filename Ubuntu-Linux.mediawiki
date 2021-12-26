@@ -8,7 +8,7 @@ https://github.com/daveio/attacksurface/blob/master/proxmark3/pm3-setup.sh
 Open a terminal:
 Download (and install) p7zip, and components essential to build the Proxmark from  source: 
 <pre>
-sudo apt install p7zip git build-essential libreadline5 libreadline-dev libusb-0.1-4 libusb-dev libqt4-dev perl pkg-config wget libncurses5-dev gcc-arm-none-eabi libstdc++-arm-none-eabi-newlib libpcsclite-dev pcscd
+sudo apt install p7zip git build-essential libreadline8 libreadline-dev libusb-0.1-4 libusb-dev qtbase5-dev perl pkg-config wget libncurses5-dev gcc-arm-none-eabi libstdc++-arm-none-eabi-newlib libpcsclite-dev pcscd
 </pre>
 
 --- Note: if you get an error make sure you're linux is up to date - sudo apt update + sudo apt upgrade ---
