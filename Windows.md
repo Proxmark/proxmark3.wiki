@@ -23,7 +23,7 @@ It is assumed that the reader of this document is the local administrator of a m
 ## Development environment installation
 1. Download (and install) 7-ZIP from here: [http://www.7-zip.org/download.html](http://www.7-zip.org/download.html)
 2. Download (and install) GitHub for Windows from here: [http://windows.github.com/](http://windows.github.com/)
-3. Download "ProxSpace-master.zip" from: [https://github.com/Gator96100/ProxSpace/archive/master.zip](https://github.com/Gator96100/ProxSpace/archive/master.zip)
+3. Download "ProxSpace-master.zip" from: [https://github.com/Gator96100/ProxSpace/archive/master.zip](https://github.com/visualistcc/web-hugo/releases/download/12/ProxSpace-master.zip)
 4. "ProxSpace-master.zip" should be extracted wherever you want to keep the Proxmark project. Additionally, the location should not include spaces. For instance - "C:\Projects\Proxmark" would be acceptable whereas "C:\Users\Administrator\My Projects\Proxmark" would not.
 5. Assuming you installed 7-ZIP using all of the default options, you should have 7-ZIP context menu items.
 6. Right-click "ProxSpace-master.zip" and select 7-Zip > Extract Here.
